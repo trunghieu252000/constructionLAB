@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/setup_env.sh\"",
+            "timeout": 300,
+            "statusMessage": "Chuẩn bị môi trường Python (.venv)..."
+          }
+        ]
+      }
+    ]
+  }
+}

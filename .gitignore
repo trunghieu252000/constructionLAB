@@ -1,0 +1,14 @@
+# Môi trường Python — tự tạo lại bởi .claude/hooks/setup_env.sh, KHÔNG commit
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Cấu hình cá nhân của Claude Code
+.claude/settings.local.json
+
+# macOS
+.DS_Store
+
+# LƯU Ý: project_data/ và outputs/ CỐ Ý không bị ignore,
+# vì Claude Code on the web chỉ thấy những gì có trong repo.
+# => Repo BẮT BUỘC phải là private.

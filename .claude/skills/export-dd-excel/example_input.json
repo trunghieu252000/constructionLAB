@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "project_name": "DỰ ÁN MINH HOẠ (dữ liệu giả lập, không phải dự án thật)",
+    "issue": "Có nên nhận chuyển nhượng 100% cổ phần công ty dự án khu dân cư - thương mại 5 ha với giá chào 800 tỷ?",
+    "report_date": "2026-11-30",
+    "clarification_status": "worst_case_ordered",
+    "deal_structure": "Mua 100% cổ phần công ty dự án (giả định)",
+    "seller": "Chủ đầu tư hiện hữu (ẩn danh)",
+    "asking_price_vnd": 800000000000
+  },
+  "verdict": {
+    "decision": "NO-GO",
+    "confidence": "Trung bình",
+    "summary": "Tiền sử dụng đất chưa được xác định và tiền khách hàng đã đặt cọc trước khi đủ điều kiện bán khiến giá trị thực có thể âm. Bên mua chưa có đội ngũ triển khai.",
+    "conditions": [
+      "Có quyết định phê duyệt giá đất & thông báo nộp tiền sử dụng đất chính thức trước khi ký SPA",
+      "Bên bán giải chấp toàn bộ tài sản đảm bảo trước khi nhận đợt thanh toán thứ 2",
+      "Kiểm định chất lượng độc lập phần móng và kết cấu đã thi công"
+    ]
+  },
+  "risks": [
+    {
+      "id": "L-01",
+      "domain": "Pháp lý",
+      "title": "Tiền sử dụng đất chưa xác định",
+      "description": "Chưa có quyết định giá đất; nghĩa vụ có thể bị xác định theo bảng giá đất mới.",
+      "evidence": "KHÔNG CÓ TÀI LIỆU",
+      "legal_basis": "Luật Đất đai 31/2024/QH15 [CẦN XÁC MINH điều khoản]",
+      "likelihood": 4,
+      "impact": 5,
+      "worst_case": "Phải nộp bổ sung vài trăm tỷ + tiền chậm nộp, dự án lỗ.",
+      "financial_exposure_vnd": 250000000000,
+      "mitigation": "Yêu cầu hồ sơ xác định giá đất; thuê tư vấn thẩm định giá độc lập.",
+      "deal_protection": "CP + escrow 30% giá + bồi hoàn",
+      "owner": "Pháp chế"
+    },
+    {
+      "id": "C-01",
+      "domain": "Kỹ thuật",
+      "title": "Thiếu biên bản thí nghiệm cọc",
+      "description": "Không có kết quả nén tĩnh/PDA cho block B.",
+      "evidence": "project_data/02_ho_so_ky_thuat/ (không có)",
+      "likelihood": 3,
+      "impact": 4,
+      "worst_case": "Phải gia cố hoặc làm lại móng.",
+      "financial_exposure_vnd": 40000000000,
+      "mitigation": "Kiểm định độc lập trước khi ký."
+    },
+    {
+      "id": "P-01",
+      "domain": "Triển khai",
+      "title": "Bên mua không có đội ngũ phát triển dự án",
+      "description": "Chưa có GĐ dự án, QS, pháp chế BĐS.",
+      "evidence": "Trả lời của User",
+      "likelihood": 5,
+      "impact": 3,
+      "worst_case": "Chậm 24 tháng, chi phí vốn tăng mạnh.",
+      "mitigation": "Thuê tư vấn QLDA + tuyển GĐ dự án trước khi ký."
+    }
+  ],
+  "deal_breakers": [
+    {
+      "item": "Tiền sử dụng đất chưa xác định",
+      "reason": "Không thể định giá khi nghĩa vụ lớn nhất chưa biết",
+      "condition_to_clear": "Có thông báo nộp tiền chính thức"
+    }
+  ],
+  "assumptions_challenged": [
+    {
+      "assumption": "Pháp lý dự án đã sạch",
+      "challenge": "Chưa thấy quyết định giá đất, GCN đang thế chấp.",
+      "worst_case": "Không chuyển nhượng được, mất cọc.",
+      "agent": "legal-advisor"
+    }
+  ],
+  "price_adjustments": [
+    { "item": "Tiền SDĐ bổ sung (worst-case)", "amount_vnd": -250000000000, "basis": "Ước tính L-01" },
+    { "item": "Gia cố móng block B", "amount_vnd": -40000000000, "basis": "Ước tính C-01" }
+  ],
+  "data_requests": [
+    { "document": "Quyết định giá đất / thông báo nộp tiền SDĐ", "reason": "Xác định nghĩa vụ lớn nhất", "priority": "Cao" }
+  ],
+  "sources": [
+    { "ref": "Luật Đất đai 31/2024/QH15", "location": "knowledge_base/01_legal_laws/", "verified": false }
+  ],
+  "open_issues": []
+}
