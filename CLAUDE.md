@@ -105,6 +105,8 @@ Thang mức độ (Điểm = Khả năng × Tác động): **≥15 NGHIÊM TRỌ
 - `knowledge_base/` — Luật, Nghị định, Thông tư, Tiêu chuẩn, quy định thuế/tài chính. Mục lục: `knowledge_base/INDEX.md`.
 - `project_data/` — Data Room của dự án mục tiêu (xem `project_data/README.md` cho danh mục hồ sơ bắt buộc).
 - `outputs/` — File Excel kết quả và JSON trung gian. Không sửa tay JSON đã xuất; chạy lại pipeline.
+- `outputs/_events/<session_id>.jsonl` — log hoạt động agent (tool call, giao việc, báo cáo nguyên văn) do hook `.claude/hooks/agent_events.py` ghi tự động. Không sửa tay. Commit cùng `outputs/` để xem lại phiên web.
+- `dashboard/` — dashboard realtime đọc log trên: bảng 2D (`/`, chạy offline) và văn phòng 3D (`/3d`, nhân vật ngồi bàn làm việc, xem theo từng bước pipeline; Three.js tải từ CDN nên cần internet). Logic suy ra trạng thái dùng chung ở `dashboard/static/live-common.js`. Server chỉ dùng stdlib, bind 127.0.0.1.
 - `.venv/` — Python env (KHÔNG commit, đã gitignore). Tự tạo/cập nhật mỗi đầu phiên bởi SessionStart hook `.claude/hooks/setup_env.sh` từ `requirements.txt` — chạy được cả local lẫn Claude Code on the web. Chạy script bằng `.venv/bin/python`. Nếu thiếu: `bash .claude/hooks/setup_env.sh`.
 - Thêm thư viện Python: sửa `requirements.txt` (ghim phiên bản) → hook tự cài lại ở phiên sau.
 
@@ -112,6 +114,9 @@ Thang mức độ (Điểm = Khả năng × Tác động): **≥15 NGHIÊM TRỌ
 
 - Cập nhật mục lục: gọi skill `kb-indexer`.
 - Xuất Excel từ JSON: `.venv/bin/python .claude/skills/export-dd-excel/generate_report.py <input.json> <output.xlsx>`
-- Chạy toàn bộ test (Excel + kb-indexer): `.venv/bin/python -m pytest .claude/skills -q`
+- Chạy toàn bộ test (Excel + kb-indexer + dashboard): `.venv/bin/python -m pytest .claude/skills dashboard -q` và `node --test "dashboard/*.test.mjs"`
+- Xem phiên MẪU đủ 5 agent (không tốn token, gitignored): `python3 dashboard/demo_session.py`
+- Đo token thực tế theo từng agent (chạy SAU khi phiên kết thúc): `python3 dashboard/token_report.py <session_id|latest>`
+- Xem agent chạy realtime (local): `python3 dashboard/server.py` → mở http://127.0.0.1:8765 (bảng 2D) hoặc http://127.0.0.1:8765/3d (văn phòng 3D, có nút ▶ Phát lại). Trên web không mở được port: sau khi push, `git pull` về máy rồi mở dashboard và chọn phiên để xem lại.
 - Kiểm kê Data Room: `.venv/bin/python .claude/skills/kb-indexer/inventory.py`
 - Trích text hồ sơ: `.venv/bin/python .claude/skills/kb-indexer/extract_text.py <file>`

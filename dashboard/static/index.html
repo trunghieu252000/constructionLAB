@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hội đồng thẩm định · Live</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --panel: #ffffff; --line: #e3e6ea; --text: #1c2026; --muted: #6b7380;
+    --severe: #c8302c; --high: #e07a1f; --medium: #c9a31a; --low: #6b7380;
+    --running: #2f6fde; --done: #23955a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #111418; --panel: #1a1e24; --line: #2a3039; --text: #e6e9ee; --muted: #8d95a1; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 13px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); }
+  header { display: flex; align-items: center; gap: 12px; padding: 10px 18px; border-bottom: 1px solid var(--line); background: var(--panel); position: sticky; top: 0; z-index: 2; }
+  header h1 { font-size: 15px; margin: 0; font-weight: 600; }
+  header .spacer { flex: 1; }
+  select { font: inherit; padding: 4px 6px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); color: var(--text); max-width: 420px; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--muted); display: inline-block; }
+  .dot.live { background: var(--done); box-shadow: 0 0 0 3px color-mix(in srgb, var(--done) 25%, transparent); }
+  main { padding: 14px 18px; display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; min-width: 0; }
+  .panel h2 { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 0 0 10px; font-weight: 600; display: flex; justify-content: space-between; }
+  .full { grid-column: 1 / -1; }
+  .muted { color: var(--muted); }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; }
+
+  .pipeline { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; }
+  .stage { border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; position: relative; }
+  .stage .num { font-weight: 700; color: var(--muted); }
+  .stage .name { font-weight: 600; }
+  .stage .who { color: var(--muted); font-size: 12px; }
+  .stage.running { border-color: var(--running); box-shadow: inset 3px 0 0 var(--running); }
+  .stage.running .num { color: var(--running); }
+  .stage.done { border-color: color-mix(in srgb, var(--done) 50%, var(--line)); box-shadow: inset 3px 0 0 var(--done); }
+  .stage.done .num { color: var(--done); }
+
+  .agents { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 8px; }
+  .agent { border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 8px; padding: 8px 10px; cursor: pointer; }
+  .agent.selected { outline: 2px solid var(--c); }
+  .agent .top { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+  .agent .label { font-weight: 600; }
+  .agent .now { margin-top: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--muted); }
+  .agent .stats { margin-top: 4px; color: var(--muted); font-size: 12px; }
+  .badge { font-size: 11px; padding: 1px 7px; border-radius: 10px; border: 1px solid var(--line); color: var(--muted); white-space: nowrap; }
+  .badge.running { color: var(--running); border-color: var(--running); }
+  .badge.done { color: var(--done); border-color: var(--done); }
+
+  .feed { max-height: 420px; overflow: auto; }
+  .row { display: grid; grid-template-columns: 62px 128px 110px minmax(0, 1fr) 58px; gap: 8px; padding: 3px 0; border-bottom: 1px dashed var(--line); align-items: baseline; }
+  .row .target, .row .tool { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .chip { font-size: 11px; font-weight: 600; color: var(--c); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .ok { color: var(--done); text-align: right; }
+  .wait { color: var(--running); text-align: right; }
+
+  .flow { max-height: 420px; overflow: auto; display: flex; flex-direction: column; gap: 8px; }
+  .msg { border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; }
+  .msg summary { cursor: pointer; list-style: none; display: flex; gap: 8px; align-items: baseline; }
+  .msg summary::-webkit-details-marker { display: none; }
+  .msg .arrow { font-weight: 600; white-space: nowrap; }
+  .msg pre { white-space: pre-wrap; word-break: break-word; max-height: 360px; overflow: auto; margin: 8px 0 0; padding: 8px; background: var(--bg); border-radius: 6px; }
+
+  .verdict { font-size: 20px; font-weight: 700; margin-bottom: 8px; }
+  .verdict.NO-GO { color: var(--severe); } .verdict.CONDITIONAL-GO { color: var(--high); } .verdict.GO { color: var(--done); }
+  .levels { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+  .level { border-radius: 6px; padding: 4px 10px; color: #fff; font-weight: 600; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; padding: 5px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; font-size: 12px; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .sev { font-weight: 700; white-space: nowrap; }
+  .empty { color: var(--muted); padding: 12px 0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Hội đồng thẩm định · Live</h1>
+  <span id="status" class="muted"><span class="dot" id="dot"></span> <span id="statusText">đang kết nối…</span></span>
+  <span class="spacer"></span>
+  <a href="/3d" class="muted">Xem văn phòng 3D →</a>
+  <label class="muted" for="session">Phiên</label>
+  <select id="session"><option value="auto">Tự theo phiên mới nhất</option></select>
+</header>
+
+<main>
+  <section class="panel full">
+    <h2>Pipeline <span id="elapsed" class="mono"></span></h2>
+    <div class="pipeline" id="pipeline"></div>
+  </section>
+
+  <section class="panel full">
+    <h2>Agents <span class="muted" id="filterHint">bấm vào agent để lọc luồng tool call</span></h2>
+    <div class="agents" id="agents"></div>
+  </section>
+
+  <section class="panel">
+    <h2>Tool call realtime <span id="toolCount" class="mono"></span></h2>
+    <div class="feed" id="feed"><div class="empty">Chưa có tool call.</div></div>
+  </section>
+
+  <section class="panel">
+    <h2>Luồng trao đổi giữa agent <span class="muted">bấm để xem nguyên văn</span></h2>
+    <div class="flow" id="flow"><div class="empty">Chưa có agent nào được giao việc.</div></div>
+  </section>
+
+  <section class="panel full">
+    <h2>Bảng rủi ro <span id="exposure" class="mono"></span></h2>
+    <div id="verdict" class="verdict"></div>
+    <div class="levels" id="levels"></div>
+    <div id="risks"><div class="empty">Chưa có phát hiện nào. Bảng tự cập nhật khi từng agent trả báo cáo.</div></div>
+  </section>
+</main>
+
+<script type="module">
+import { AGENTS, STAGES, LEVELS, AGENT_TOOLS, agentMeta, shortToolName, clock, fmtDuration, fmtVnd, el, startLiveSession, freshState, applyEvent, verdictLabel, verdictMeaning, findingDomain, findingTooltip, DOMAIN_LEGEND } from "/static/live-common.js";
+
+const FEED_LIMIT = 500;
+
+// ---- Trạng thái (logic suy ra nằm ở live-common.js, file này chỉ lo phần vẽ) ----
+let state;
+let feedFilter = null;
+
+function handle(ev) {
+  applyEvent(state, ev);
+  if (ev.event === "PreToolUse") {
+    if (AGENT_TOOLS.includes(ev.tool_name)) addHandoff(ev);
+    addFeedRow(ev);
+  } else if (ev.event === "PostToolUse") {
+    updateFeedRow(ev.tool_use_id);
+  } else if (ev.event === "SubagentStop") {
+    addReport(ev);
+  }
+}
+
+// ---- Render: luồng tool call ----
+function addFeedRow(ev) {
+  const feed = document.getElementById("feed");
+  if (feed.firstChild && feed.firstChild.classList.contains("empty")) feed.textContent = "";
+  const meta = agentMeta(ev.agent_type);
+  const row = el("div", { class: "row", id: "t-" + ev.tool_use_id },
+    el("span", { class: "mono muted" }, clock(ev.ts)),
+    el("span", { class: "chip", style: `--c:${meta.color}`, title: ev.agent_type }, meta.label),
+    el("span", { class: "tool mono", title: ev.tool_name }, shortToolName(ev.tool_name)),
+    el("span", { class: "target mono", title: ev.target || "" }, ev.description ? `${ev.description} · ${ev.target || ""}` : (ev.target || "")),
+    el("span", { class: "wait mono" }, "…"));
+  row.dataset.agent = ev.agent_type;
+  row.hidden = feedFilter && feedFilter !== ev.agent_type;
+  feed.prepend(row);
+  while (feed.childElementCount > FEED_LIMIT) feed.lastChild.remove();
+}
+
+function updateFeedRow(toolUseId) {
+  const row = document.getElementById("t-" + toolUseId);
+  const tool = state.tools[toolUseId];
+  if (!row || !tool) return;
+  const cell = row.lastChild;
+  cell.className = "ok mono";
+  cell.textContent = tool.duration_ms != null ? fmtDuration(tool.duration_ms / 1000) : "✓";
+}
+
+// ---- Render: luồng trao đổi ----
+function addMessage(arrowText, color, summaryText, body) {
+  const flow = document.getElementById("flow");
+  if (flow.firstChild && flow.firstChild.classList.contains("empty")) flow.textContent = "";
+  const details = el("details", { class: "msg" },
+    el("summary", {}, el("span", { class: "arrow", style: `color:${color}` }, arrowText), el("span", { class: "muted" }, summaryText)),
+    el("pre", { class: "mono" }, body || "(trống)"));
+  flow.prepend(details);
+}
+
+function addHandoff(ev) {
+  const to = agentMeta(ev.target);
+  addMessage(`${agentMeta(ev.agent_type).label} → ${to.label}`, to.color, `${clock(ev.ts)} · giao việc: ${ev.description || ""}`, ev.prompt);
+}
+
+function addReport(ev) {
+  const from = agentMeta(ev.agent_type);
+  const findings = ev.findings || [];
+  const severe = findings.filter((f) => f.level === "NGHIÊM TRỌNG").length;
+  const parts = [`${clock(ev.ts)} · báo cáo ${(ev.report || "").length.toLocaleString("vi-VN")} ký tự`];
+  if (findings.length) parts.push(`${findings.length} phát hiện (${severe} nghiêm trọng)`);
+  if (ev.verdict) parts.push(`kết luận: ${verdictLabel(ev.verdict)}`);
+  addMessage(`${from.label} → Main session`, from.color, parts.join(" · "), ev.report);
+}
+
+// ---- Render: pipeline, agent, bảng rủi ro ----
+function renderPipeline() {
+  const box = document.getElementById("pipeline");
+  box.textContent = "";
+  STAGES.forEach((s, i) => box.append(el("div", { class: "stage " + state.stages[i] },
+    el("div", {}, el("span", { class: "num" }, `[${s.num}] `), el("span", { class: "name" }, s.name)),
+    el("div", { class: "who" }, s.who))));
+  const end = Object.values(state.agents).some((a) => a.status === "running") ? Date.now() / 1000 : state.lastTs;
+  document.getElementById("elapsed").textContent = state.firstTs ? "tổng " + fmtDuration(end - state.firstTs) : "";
+}
+
+function renderAgents() {
+  const box = document.getElementById("agents");
+  box.textContent = "";
+  const types = [...new Set([...Object.keys(AGENTS), ...Object.keys(state.agents)])];
+  for (const type of types) {
+    const a = state.agents[type] || { status: "idle", runs: 0, tools: 0, now: "" };
+    const meta = agentMeta(type);
+    const elapsed = a.start ? fmtDuration((a.status === "running" ? Date.now() / 1000 : (a.end || a.start)) - a.start) : "";
+    const statusText = { idle: "chờ", running: "đang chạy", done: "xong" }[a.status];
+    const stats = [`${a.tools} tool call`, elapsed, a.tokens ? `${a.tokens.toLocaleString("vi-VN")} token` : "", a.runs > 1 ? `chạy ${a.runs} lần` : ""].filter(Boolean).join(" · ");
+    const card = el("div", { class: "agent" + (feedFilter === type ? " selected" : ""), style: `--c:${meta.color}`, title: type },
+      el("div", { class: "top" }, el("span", { class: "label" }, meta.label), el("span", { class: "badge " + a.status }, statusText)),
+      el("div", { class: "now", title: a.now }, a.now || "—"),
+      el("div", { class: "stats" }, stats));
+    card.onclick = () => setFilter(feedFilter === type ? null : type);
+    box.append(card);
+  }
+  document.getElementById("toolCount").textContent = state.toolCount ? `${state.toolCount} call` : "";
+}
+
+function setFilter(type) {
+  feedFilter = type;
+  for (const row of document.querySelectorAll("#feed .row")) row.hidden = type && row.dataset.agent !== type;
+  renderAgents();
+}
+
+function renderRisks() {
+  const findings = Object.values(state.findings).sort((a, b) => (b.score || 0) - (a.score || 0));
+  const verdictBox = document.getElementById("verdict");
+  verdictBox.textContent = state.verdict ? `Kết luận: ${verdictLabel(state.verdict).toUpperCase()} · ${state.verdict}` : "";
+  verdictBox.title = state.verdict ? verdictMeaning(state.verdict) : "";
+  verdictBox.className = "verdict " + (state.verdict || "").replace(" ", "-");
+  const levels = document.getElementById("levels");
+  levels.textContent = "";
+  for (const lv of LEVELS) {
+    const count = findings.filter((f) => f.level === lv.name).length;
+    levels.append(el("span", { class: "level", style: `background:${lv.color}` }, `${lv.name} (${lv.range}): ${count}`));
+  }
+  const total = findings.reduce((sum, f) => sum + (f.financial_exposure_vnd || 0), 0);
+  document.getElementById("exposure").textContent = (total ? "thiệt hại tối đa ước tính " + fmtVnd(total) + " · " : "") + "Mã: " + DOMAIN_LEGEND;
+  const box = document.getElementById("risks");
+  if (!findings.length) return;
+  box.textContent = "";
+  const table = el("table", {}, el("thead", {}, el("tr", {}, ...["ID", "Lĩnh vực", "Rủi ro", "Khả năng (1–5)", "Tác động (1–5)", "Điểm = K×T", "Mức độ", "Thiệt hại tối đa", "Agent tìm ra"].map((h) => el("th", {}, h)))));
+  const body = el("tbody");
+  for (const f of findings) {
+    const lv = LEVELS.find((l) => l.name === f.level);
+    body.append(el("tr", {},
+      el("td", { class: "mono", title: findingTooltip(f), style: "cursor:help" }, f.id), el("td", {}, findingDomain(f)),
+      el("td", { title: f.worst_case || "" }, f.title || ""),
+      el("td", { class: "num" }, f.likelihood ?? ""), el("td", { class: "num" }, f.impact ?? ""),
+      el("td", { class: "num" }, f.score ?? ""),
+      el("td", { class: "sev", style: lv ? `color:${lv.color}` : "" }, f.level || ""),
+      el("td", { class: "num" }, fmtVnd(f.financial_exposure_vnd)),
+      el("td", { class: "chip", style: `--c:${agentMeta(f.agent).color}` }, agentMeta(f.agent).label)));
+  }
+  table.append(body);
+  box.append(table);
+}
+
+function renderAll() { renderPipeline(); renderAgents(); renderRisks(); }
+
+// ---- Kết nối SSE & chọn phiên ----
+function setStatus(live, text) {
+  document.getElementById("dot").className = "dot" + (live ? " live" : "");
+  document.getElementById("statusText").textContent = text;
+}
+
+function resetView() {
+  state = freshState();
+  feedFilter = null;
+  document.getElementById("feed").replaceChildren(el("div", { class: "empty" }, "Chưa có tool call."));
+  document.getElementById("flow").replaceChildren(el("div", { class: "empty" }, "Chưa có agent nào được giao việc."));
+  document.getElementById("risks").replaceChildren(el("div", { class: "empty" }, "Chưa có phát hiện nào. Bảng tự cập nhật khi từng agent trả báo cáo."));
+  renderAll();
+}
+
+setInterval(() => { if (state && Object.values(state.agents).some((a) => a.status === "running")) { renderPipeline(); renderAgents(); } }, 1000);
+resetView();
+startLiveSession({
+  selectEl: document.getElementById("session"),
+  onReset: resetView,
+  onEvent: (ev) => { handle(ev); renderAll(); },
+  onStatus: setStatus,
+});
+</script>
+</body>
+</html>
