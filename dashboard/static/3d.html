@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Văn phòng Hội đồng 3D · Live</title>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"
+} }
+</script>
+<style>
+  :root { --bg: #e9edf0; --panel: rgba(255, 255, 255, .9); --line: #d9dee3; --text: #1f2530; --muted: #6b7380;
+          --running: #2f6fde; --done: #23955a; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: var(--bg); color: var(--text);
+               font: 13px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  #scene { position: fixed; inset: 0; }
+  #scene canvas { display: block; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; }
+  .muted { color: var(--muted); }
+  a { color: var(--muted); }
+
+  header { position: fixed; top: 0; left: 0; right: 0; display: flex; align-items: center; gap: 12px; padding: 10px 16px; z-index: 3; }
+  header h1 { font-size: 15px; margin: 0; font-weight: 700; }
+  header .spacer { flex: 1; }
+  select, button { font: inherit; padding: 4px 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: var(--text); }
+  select { max-width: 360px; }
+  button { cursor: pointer; font-weight: 600; }
+  button:disabled { opacity: .5; cursor: default; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--muted); display: inline-block; }
+  .dot.live { background: var(--done); box-shadow: 0 0 0 3px rgba(35, 149, 90, .25); }
+
+  #pipeline { position: fixed; top: 48px; left: 16px; display: flex; gap: 6px; z-index: 3; flex-wrap: wrap; max-width: calc(100% - 380px); }
+  .stage { padding: 4px 10px; border-radius: 14px; border: 1px solid var(--line); background: var(--panel); color: var(--muted); white-space: nowrap; font-weight: 500; }
+  .stage:disabled { opacity: .6; }
+  .stage.focus { outline: 2px solid #262c36; outline-offset: 1px; }
+  .stage.running { color: #fff; border-color: var(--running); background: var(--running); }
+  .stage.done { color: #17663e; border-color: #9fd8b6; background: #e3f5ea; }
+
+  #panel { position: fixed; top: 48px; right: 12px; bottom: 12px; width: 340px; overflow: auto; z-index: 3;
+           background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px;
+           backdrop-filter: blur(6px); box-shadow: 0 6px 24px rgba(31, 37, 48, .08); }
+  #panel h2 { font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin: 14px 0 6px; font-weight: 600; }
+  #panel h2:first-child { margin-top: 0; }
+  .who { font-size: 17px; font-weight: 700; display: flex; align-items: center; }
+  .who .who-name i { width: 11px; height: 11px; }
+  .stats { color: var(--muted); margin: 2px 0 6px; }
+  .badge { font-size: 11px; padding: 1px 7px; border-radius: 10px; border: 1px solid var(--line); color: var(--muted); margin-left: 6px; vertical-align: middle; }
+  .badge.running { color: var(--running); border-color: var(--running); }
+  .badge.done { color: var(--done); border-color: var(--done); }
+  .recent div { display: grid; grid-template-columns: 58px 74px minmax(0, 1fr); gap: 6px; padding: 2px 0; border-bottom: 1px dashed var(--line); }
+  .recent span:last-child { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  pre.report { white-space: pre-wrap; word-break: break-word; max-height: 220px; overflow: auto; margin: 0; padding: 8px; background: #f3f5f7; border-radius: 6px; }
+  .verdict { font-size: 16px; font-weight: 700; }
+  .verdict-code { margin-left: 8px; font-size: 10.5px; font-weight: 700; padding: 1px 6px; border: 1px solid currentColor; border-radius: 4px; opacity: .8; vertical-align: middle; }
+  .verdict-meaning { font-size: 12px; font-weight: 400; color: #444b57; margin-top: 2px; }
+  .levels { display: flex; gap: 6px; flex-wrap: wrap; margin: 6px 0; }
+  .level { border-radius: 6px; padding: 2px 8px; color: #fff; font-weight: 600; font-size: 12px; }
+  .risk-help { font-size: 12px; color: #444b57; margin: 6px 0; line-height: 1.5; }
+  .risk-legend { margin-top: 4px; padding: 4px 8px; background: #f3f5f7; border-radius: 6px; }
+  .board-legend { font-size: 10.5px; font-weight: 600; color: #6b7380; }
+  .risk-exposure { font-size: 12.5px; margin: 4px 0 2px; }
+  .risk-item { border-bottom: 1px solid var(--line); }
+  .risk-item summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 58px minmax(0, 1fr) 26px;
+                       gap: 2px 6px; padding: 5px 0; align-items: baseline; }
+  .risk-item summary::-webkit-details-marker { display: none; }
+  .risk-item summary:hover .risk-title { text-decoration: underline; }
+  .risk-id { display: flex; flex-direction: column; line-height: 1.2; cursor: help; }
+  .risk-id small { font-size: 10px; color: var(--muted); font-weight: 600; }
+  .risk-title { font-weight: 600; }
+  .risk-score { text-align: right; font-weight: 800; }
+  .risk-meta { grid-column: 2 / 4; font-size: 11.5px; color: var(--muted); }
+  .risk-detail { font-size: 12px; color: #444b57; padding: 0 0 8px 64px; display: grid; gap: 4px; }
+  .empty { color: var(--muted); }
+
+  /* Thẻ "Bước N/6": giải thích bước đang xem + điều hướng từng bước */
+  #step { position: fixed; left: 16px; bottom: 14px; z-index: 3; width: min(600px, calc(100% - 390px));
+          background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px 10px;
+          box-shadow: 0 6px 24px rgba(31, 37, 48, .10); }
+  .step-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  .step-head b { font-size: 15px; }
+  .step-status { font-size: 11px; font-weight: 700; padding: 2px 9px; border-radius: 10px; background: #eef1f4; color: var(--muted); white-space: nowrap; }
+  .step-status.running { background: var(--running); color: #fff; }
+  .step-status.done { background: #e3f5ea; color: #17663e; }
+  .step-status.review { background: #fff4d6; color: #8a5a00; }
+  .step-text { color: #444b57; margin: 4px 0 8px; }
+  .step-agent { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 2px 10px; align-items: center; padding: 5px 0; border-top: 1px solid #eef1f4; }
+  .step-stats { color: var(--muted); font-size: 12.5px; }
+  .step-stats.running { color: var(--running); font-weight: 600; }
+  .step-stats.done { color: #17663e; font-weight: 600; }
+  .step-now { grid-column: 2; font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+              font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+  .step-verdict { font-weight: 800; font-size: 16px; padding: 6px 0 2px; border-top: 1px solid #eef1f4; }
+  .step-nav { display: flex; align-items: center; gap: 8px; margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+  .step-nav .spacer { flex: 1; }
+  .step-nav button.primary { background: var(--running); color: #fff; border-color: var(--running); }
+  .step-nav button.on { background: #262c36; color: #fff; border-color: #262c36; }
+  .dots { display: flex; gap: 5px; }
+  .dot-step { width: 10px; height: 10px; padding: 0; border-radius: 50%; border: 1.5px solid #c3c9d0; background: #fff; }
+  .dot-step.reached { background: #c3c9d0; }
+  .dot-step.current { background: var(--running); border-color: var(--running); box-shadow: 0 0 0 3px rgba(47, 111, 222, .2); }
+  /* Trình tự gọi agent (góc trên bên trái) */
+  #calls { position: fixed; left: 16px; top: 92px; z-index: 3; width: 340px; max-height: calc(100% - 92px - 270px); overflow: auto;
+           background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; box-shadow: 0 6px 24px rgba(31, 37, 48, .10); }
+  .calls-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 6px; }
+  .calls-head b { font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+  .calls-empty { color: var(--muted); font-size: 12.5px; padding: 4px 0; }
+  .calls-list { display: flex; flex-direction: column; gap: 4px; }
+  .call { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 8px; align-items: center; text-align: left; width: 100%;
+          padding: 6px 8px; border: 1px solid transparent; border-radius: 8px; background: #f6f8fa; }
+  .call:hover { border-color: var(--line); }
+  .call.active { background: #eaf1ff; border-color: #c7d8fb; }
+  .call-no { width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; font-size: 12px;
+             color: #fff; background: var(--c); }
+  .call.done .call-no { opacity: .75; }
+  .call.running .call-no { box-shadow: 0 0 0 3px rgba(47, 111, 222, .25); }
+  .call-body { display: flex; flex-direction: column; min-width: 0; }
+  .call-route { font-size: 12.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .call-route .arrow { color: var(--muted); }
+  .call-route .tag { margin-left: 6px; font-size: 10px; font-weight: 700; padding: 0 6px; border-radius: 8px; background: #fff4d6; color: #8a5a00; }
+  .call-meta { font-size: 11.5px; color: var(--muted); }
+  .call.running .call-result { color: var(--running); font-weight: 600; }
+  .call.done .call-result { color: #17663e; font-weight: 600; }
+  .call-badge { pointer-events: none; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center;
+                font: 800 13px -apple-system, sans-serif; color: #fff; background: var(--c); border: 2px solid #fff;
+                box-shadow: 0 2px 6px rgba(0, 0, 0, .25); }
+  .call-badge.done { opacity: .8; }
+  .who-name { display: flex; align-items: center; gap: 7px; font-weight: 600; white-space: nowrap; overflow: hidden; }
+  .who-name i { flex: none; width: 9px; height: 9px; border-radius: 50%; background: var(--c); }
+  #loadError { position: fixed; inset: 0; display: none; align-items: center; justify-content: center; z-index: 5; text-align: center; padding: 24px; background: var(--bg); }
+
+  /* Nhãn gắn trong cảnh 3D (CSS2DRenderer) */
+  /* Bảng tên: chữ trắng trên nền tối (tương phản cao), màu agent chỉ dùng cho chấm tròn */
+  .name-tag { pointer-events: none; display: flex; align-items: center; gap: 7px; background: #262c36; color: #fff;
+              padding: 4px 11px; border-radius: 8px; font-weight: 700; font-size: 13px; white-space: nowrap;
+              box-shadow: 0 2px 8px rgba(0, 0, 0, .25); }
+  .name-tag .count { font-weight: 600; font-size: 12px; opacity: .85; }
+  .name-tag .count:empty { display: none; }
+  .name-tag i { width: 9px; height: 9px; border-radius: 50%; background: var(--c); box-shadow: 0 0 0 2px rgba(255, 255, 255, .25); }
+  .name-tag.selected { outline: 2px solid #fff; outline-offset: 1px; }
+  .bubble { pointer-events: none; position: relative; background: #fff; color: #1f2530; padding: 5px 12px; border-radius: 10px;
+            font-weight: 700; font-size: 13px; white-space: nowrap; box-shadow: 0 3px 10px rgba(31, 37, 48, .18); transform: translateY(-50%); }
+  .bubble::after { content: ""; position: absolute; left: 50%; bottom: -6px; margin-left: -6px;
+                   border: 6px solid transparent; border-top-color: #fff; border-bottom: 0; }
+  .bubble.done { color: #17663e; }
+  .bubble:empty { display: none; }
+  .note-label small { display: block; font: 600 8px -apple-system, sans-serif; text-align: center; opacity: .95; }
+  .note-label { pointer-events: none; font: 700 10px ui-monospace, Menlo, monospace; color: #fff; text-shadow: 0 1px 2px rgba(0, 0, 0, .4); }
+  .room-label { pointer-events: none; font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase;
+                color: #3b4250; background: rgba(255, 255, 255, .75); padding: 3px 10px; border-radius: 6px; white-space: nowrap; }
+  .place-label.clickable { pointer-events: auto; cursor: pointer; border: 1px solid #c3c9d0; }
+  .place-label.clickable:hover { background: #fff; border-color: #262c36; }
+  .place-label.selected { background: #262c36; color: #fff; border-color: #262c36; }
+  .place-label b { font-weight: 800; }
+  .res-row { padding: 5px 0; border-bottom: 1px solid var(--line); }
+  .res-target { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-weight: 600; }
+  .res-meta { font-size: 11.5px; color: var(--muted); }
+  .who-name.inline { display: inline-flex; gap: 4px; font-weight: 600; color: var(--text); }
+  .who-name.inline i { width: 7px; height: 7px; }
+  .place-label { pointer-events: none; font-size: 12px; font-weight: 600; color: #4b5360; background: rgba(255, 255, 255, .8); padding: 2px 8px; border-radius: 6px; }
+  .board-title { pointer-events: none; font-size: 13px; font-weight: 700; color: #4b5360; }
+  .verdict-label { pointer-events: none; font-size: 24px; font-weight: 800; background: #fff; padding: 4px 16px; border-radius: 10px;
+                   box-shadow: 0 4px 14px rgba(31, 37, 48, .2); }
+  .verdict-label:empty { display: none; }
+</style>
+</head>
+<body>
+<div id="scene"></div>
+
+<header>
+  <h1>Văn phòng Hội đồng 3D</h1>
+  <span class="muted"><span class="dot" id="dot"></span> <span id="statusText">đang kết nối…</span></span>
+  <span class="spacer"></span>
+  <button id="replay" title="Phát lại toàn bộ phiên với hiệu ứng">▶ Phát lại</button>
+  <select id="session"><option value="auto">Tự theo phiên mới nhất</option></select>
+  <a href="/">← Bảng 2D</a>
+</header>
+
+<div id="pipeline"></div>
+<aside id="panel"></aside>
+<section id="calls"></section>
+<section id="step"></section>
+<div id="loadError"><div>
+  <p><b>Không tải được Three.js</b> từ cdn.jsdelivr.net.</p>
+  <p class="muted">Trang 3D cần internet để tải thư viện. Bảng 2D vẫn chạy offline: <a href="/">mở bảng 2D</a></p>
+</div></div>
+
+<script type="module" src="/static/room-3d.js"></script>
+<script>
+  // Lỗi tải module (mất mạng, CDN chặn) không hiện ra màn hình, nên tự kiểm tra sau một khoảng chờ.
+  setTimeout(() => { if (!window.__room3dReady) document.getElementById("loadError").style.display = "flex"; }, 10000);
+</script>
+</body>
+</html>

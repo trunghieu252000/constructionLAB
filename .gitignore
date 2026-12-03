@@ -12,3 +12,6 @@ __pycache__/
 # LƯU Ý: project_data/ và outputs/ CỐ Ý không bị ignore,
 # vì Claude Code on the web chỉ thấy những gì có trong repo.
 # => Repo BẮT BUỘC phải là private.
+
+# Phiên MẪU của dashboard (python3 dashboard/demo_session.py), không phải kết quả thẩm định thật
+outputs/_events/demo-*.jsonl
