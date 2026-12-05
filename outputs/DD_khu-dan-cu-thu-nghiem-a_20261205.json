@@ -1,0 +1,1420 @@
+{
+  "meta": {
+    "project_name": "Khu dân cư Thử Nghiệm A (dự án GIẢ ĐỊNH, chạy thử pipeline)",
+    "issue": "Thẩm định dự án giả định \"Khu dân cư Thử Nghiệm A\" (5 ha, 120 căn liền kề + 1 khối thương mại 9 tầng; khối TM mới xong móng và 3 tầng, liền kề mới hoàn thiện thô 40 căn). Có nên mua 100% phần vốn góp Công ty TNHH Dự án Thử Nghiệm A với giá chào 1.200 tỷ, trả 30% khi ký, 70% sau khi sang tên phần vốn góp? Bên bán nói đã nộp 70% tiền SDĐ (chưa đưa chứng từ); QSDĐ đang thế chấp cho khoản vay 300 tỷ; đã nhận khoảng 90 tỷ của 35 khách hàng qua hợp đồng góp vốn; Data Room trống (0 file). User ra lệnh chạy ngay với giả định rủi ro cao nhất.",
+    "report_date": "2026-12-05",
+    "clarification_status": "worst_case_ordered",
+    "deal_structure": "Mua 100% phần vốn góp của Công ty TNHH Dự án Thử Nghiệm A (công ty dự án); Bên bán chào trả 30% khi ký, 70% sau khi sang tên phần vốn góp",
+    "seller": "Chủ đầu tư cũ, chủ sở hữu phần vốn góp Công ty TNHH Dự án Thử Nghiệm A (chưa rõ là tổ chức hay cá nhân)",
+    "asking_price_vnd": 1200000000000
+  },
+  "verdict": {
+    "decision": "NO-GO",
+    "confidence": "Cao",
+    "summary": "NO-GO cho giao dịch theo đúng chào giá của Bên bán: 1.200 tỷ, trả 30% khi ký, 70% sau khi sang tên vốn góp. Mức tin cậy theo project-director: Cao (về giá và cơ cấu) / Thấp (về chất lượng thật của dự án). Kết luận về giá đúng ở mọi kịch bản đã chạy: kể cả khi mọi lời Bên bán là thật và dự án \"sạch\" (không nợ, đã nộp đủ tiền SDĐ, chưa bán căn nào), giá trị cũng chỉ 713–1.039 tỷ, thấp hơn 1.200 tỷ. Giá trị hợp lý phần vốn góp khi thay C2C của QC vào mô hình CFO: kịch bản cơ sở của CFO 492 tỷ; cơ sở thực tế (C2C 822 tỷ, chậm 12 tháng) 208 tỷ; nếu tiền SDĐ thực tế chưa nộp khoảng 0; xấu nhất âm 1.046 tỷ (mua với giá 0 đồng vẫn lỗ). Ba lý do không sửa được bằng điều khoản hợp đồng: (1) rủi ro thu hồi đất (L-05), kê biên/hình sự (L-01, L-08) và mua phải vỏ pháp nhân (L-07), trong khi Bên bán có dấu hiệu kiệt tiền nên bồi hoàn không giới hạn mức từ họ không có giá trị; (2) User chưa có bộ máy phát triển dự án (P-01); (3) User chưa chứng minh được nguồn vốn đỉnh 2,2–3,2 nghìn tỷ ở kịch bản xấu nhất (P-04). Lối mở duy nhất: không chuyển đồng nào; ký LOI không ràng buộc, 0 đồng cọc, độc quyền 90 ngày; xác minh theo kế hoạch 30/60/90 ngày (04_project_director.md mục 9); chỉ xem xét lại thành CONDITIONAL GO khi đạt toàn bộ điều kiện tiên quyết và giá vốn góp theo công thức ≤ 200 tỷ. Không có thông tin nào làm 1.200 tỷ trở thành hợp lý: ở kịch bản cơ sở thực tế, liền kề phải bán 30,97 tỷ/căn (gấp 2,06 lần giả định) mới hoà vốn ở giá chào. Phán quyết dựa trên giả định bất lợi nhất (worst_case_ordered, Data Room 0 file, mọi số tiền là [GIẢ ĐỊNH]). Thông tin có thể làm thay đổi phán quyết: (a) văn bản cơ quan thuế xác nhận nghĩa vụ tiền SDĐ (biến lớn nhất: chênh 0 ↔ 208 tỷ giá trị); (b) chủ trương đầu tư còn hiệu lực, tiến độ còn đủ thời gian; (c) ngân hàng chấp thuận đổi chủ và xác nhận dư nợ; (d) 35 hợp đồng góp vốn có ngày ký và điều khoản rõ ràng; (e) kết quả kiểm định móng/cọc khối TM; (f) giá giao dịch thực tế khu vực (liền kề ≥ 17–18 tỷ/căn thì giá trị lên 350–400 tỷ); (g) User có đối tác phát triển có kinh nghiệm và cam kết tín dụng.\nTOP 5 RỦI RO HỢP NHẤT (04 mục 7): 1) Tiền SDĐ không chứng từ: biến lớn nhất của giá trị (208 ↔ 0 tỷ), chặn GCN và chặn mở bán [L-02, F-03, cùng L-10, F-13 về NOXH; điểm 25; 103,5 / 345 / 524 tỷ, cộng NOXH 60–75 tỷ]. 2) 35 (có thể 45) hợp đồng góp vốn: nợ thực, nguy cơ vô hiệu, hình sự, kê biên; dòng tiền huy động có thể đã rò rỉ [L-01, F-04, C-11, L-08, F-11; 25; 373,8 tỷ worst; kê biên = mất dự án]. 3) Giá chào vượt xa giá trị sau khi dùng C2C thật: giá trị 208 tỷ (thực tế), 435 tỷ (tốt nhất), −1.046 tỷ (xấu nhất) [F-01, C-02, F-08, F-12, C-01, C-03; 25; NPV ở giá chào −968 tỷ thực tế / −2.179,5 tỷ xấu nhất]. 4) Năng lực triển khai và vốn đỉnh của User: không bộ máy, không mô hình triển khai, peak 2,2–3,2 nghìn tỷ chưa có nguồn [P-01, P-04, P-02, F-05, L-14, P-08; 25; nhu cầu vốn 2.212–3.212 tỷ, không phải lỗ]. 5) QSDĐ thế chấp 300 tỷ, change of control, giải chấp theo căn chưa được ngân hàng cam kết [L-03, F-06, L-12; 25; 344,3 tỷ trả ngay nếu ngân hàng đòi nợ trước hạn]. Ngay sau Top 5: cơ cấu 30/70 (L-04, F-02, điểm 25), không vào Top 5 vì xử lý được hoàn toàn bằng việc từ chối, nhưng là deal-breaker số 1 của giao dịch; tiến độ/thu hồi đất (L-05, 20).\nTHIỆT HẠI TỐI ĐA HỢP NHẤT (không cộng cột phơi nhiễm vì các phát hiện chồng lấn): NPV ở giá chào, kịch bản Xấu nhất chạy lại = −2.179.500.000.000 VNĐ. Peak funding 3.212.200.000.000 (ở giá chào) / 2.212.200.000.000 (ở giá 200 tỷ) là nhu cầu vốn, không phải lỗ.",
+    "conditions": [
+      "Lối mở duy nhất: không chuyển đồng nào; ký LOI không ràng buộc, 0 đồng cọc, độc quyền 90 ngày; xác minh theo mục 9; chỉ xem xét lại thành CONDITIONAL GO khi đạt toàn bộ điều kiện dưới đây VÀ giá vốn góp theo công thức ≤ 200 tỷ.",
+      "Cổng 0 (trước khi ký bất kỳ văn bản ràng buộc nào hoặc chuyển bất kỳ khoản tiền nào) - 1: LOI ghi rõ: không ràng buộc, 0 đồng cọc, độc quyền ≤ 90 ngày.",
+      "Cổng 0 - 2: Bên bán cho kiểm định độc lập hiện trường và chịu hoặc chia chi phí kiểm định (deal-breaker 1 của QC).",
+      "Cổng 0 - 3: Bên bán nộp ≥ 80% hồ sơ ưu tiên Cao trong 30 ngày: 1.1–1.10, 1.13, 2.1–2.6, 3.1–3.6 theo project_data/README.md. Không đạt thì dừng. Chi phí chìm lúc đó ≤ 1 tỷ.",
+      "Cổng 0 - 4: Bên bán cam kết vận hành trong thời gian độc quyền: không ký hợp đồng khách hàng mới; không vay thêm; không chuyển tiền cho bên liên quan; không di dời vật tư/thiết bị; duy trì bảo vệ và bảo hiểm công trường.",
+      "Cổng 0 - 5: HĐQT User phê duyệt nội bộ trần giá (walk-away), ngân sách thẩm định và mô hình triển khai (P-07).",
+      "Trước khi ký SPA - S-1: Đồng nhất chủ thể: chủ trương đầu tư, quyết định giao đất, GCN, GPXD đều đứng tên Công ty TNHH Dự án Thử Nghiệm A. Bên bán sở hữu 100% vốn góp, không cầm cố, không tranh chấp, không có BCC/hợp tác với bên thứ ba (L-07, L-13).",
+      "Trước khi ký SPA - S-2: Chủ trương đầu tư còn hiệu lực, tiến độ còn ≥ 36 tháng, không có quyết định xử lý chậm tiến độ/thu hồi (L-05).",
+      "Trước khi ký SPA - S-3: Tra cứu sạch: đăng ký biện pháp bảo đảm, toà án, thi hành án, ghi chú ngăn chặn tại văn phòng đăng ký đất đai, cổng trái phiếu, CIC (L-08, F-11).",
+      "Trước khi ký SPA - S-4: Báo cáo kiểm định độc lập (PDA/nén tĩnh cọc TM, khoan lõi, ăn mòn), đo đạc khối lượng, thẩm tra C2C. Giá được tính lại trên C2C đã thẩm tra (C-01, C-02, C-03).",
+      "Trước khi ký SPA - S-5: Đối chiếu nguồn và sử dụng vốn: 300 tỷ vay + 90 tỷ khách + vốn chủ so với khoảng 108 tỷ giá trị thi công (QC) và số tiền SDĐ đã nộp. Có sao kê ngân hàng (F-11, L-02).",
+      "Trước khi ký SPA - S-6: User có: GĐ phát triển dự án đã bổ nhiệm; mô hình triển khai đã chọn; thư cam kết tín dụng có điều kiện; nguồn vốn ≥ peak funding Xấu + 15% (P-01, P-02, P-04, F-05).",
+      "Thanh toán theo mốc - Cọc 2%: ký SPA; tiền vào tài khoản phong toả tại ngân hàng do User chọn; hoàn 100% kèm phạt cọc nếu CP không đạt trước long-stop (6–9 tháng).",
+      "Thanh toán theo mốc - Đợt 1 (20%, TRẢ THẲNG cho NSNN / ngân hàng / khách hàng thay Bên bán): cơ quan thuế xác nhận nghĩa vụ đất (L-02/F-03); ngân hàng chấp thuận đổi chủ, có xác nhận dư nợ (payoff letter) và cam kết giải chấp theo căn (L-03/F-06); 35 hợp đồng khách hàng đã thanh lý hoặc chuyển đổi có xác nhận từng khách (L-01/F-04); nhà thầu cũ đã thanh lý, bàn giao hồ sơ và công trường (C-04); bring-down tra cứu ngăn chặn.",
+      "Thanh toán theo mốc - Đợt 2 (15%, Bên bán): đăng ký thay đổi chủ sở hữu; bàn giao con dấu, tài khoản, hồ sơ gốc, công trường; ký TSA.",
+      "Thanh toán theo mốc - Đợt 3 (15%, Bên bán): văn bản xác nhận đã hoàn thành nghĩa vụ đất, gồm cả NOXH.",
+      "Thanh toán theo mốc - Đợt 4 (15%, Bên bán): văn bản đủ điều kiện bán nhà hình thành trong tương lai, đã giải chấp căn đầu tiên.",
+      "Thanh toán theo mốc - Holdback 33% (escrow): giữ 36 tháng, giải toả 50% ở tháng 18 nếu không có khiếu nại; bù trừ bồi hoàn thuế, khách hàng, nhà thầu, bên liên quan, khuyết tật móng TM. Mốc 3 hoặc mốc 4 trễ so với lịch cam kết thì phần giá còn lại giảm 8–10 tỷ/tháng.",
+      "Giá: không đưa con số giá trước khi có dữ liệu xác minh. Dùng công thức completion accounts: neo EV \"sạch\" theo kịch bản cơ sở thực tế khoảng 713 tỷ (C2C 822 tỷ, chậm 12 tháng), trừ đồng-đổi-đồng dư nợ thực tế, tiền SDĐ còn phải nộp kèm tiền chậm nộp, 100% tiền khách đã thu kèm chênh lệch giá khoá, nợ nhà thầu, thuế truy thu, NOXH. Minh hoạ nếu lời Bên bán đúng hoàn toàn: vốn góp 208 tỷ (NPV = 0 ở hurdle 15%); mở đàm phán 100–150 tỷ; trần 200 tỷ; vượt 200 tỷ chỉ khi có ≥ 20 giao dịch thực tế chứng minh liền kề ≥ 17,3 tỷ/căn. Các mức 100–200 tỷ chỉ là minh hoạ, không được dùng làm số đàm phán.",
+      "Tách khối TM khỏi giá cố định, trả bằng earn-out theo doanh thu bán TM thực tế; móng không đạt thì earn-out về 0 (C-03, F-12).",
+      "Bắt buộc thêm (holdback 33% của giá 150–200 tỷ chỉ khoảng 50–66 tỷ, không đủ phủ nghĩa vụ ẩn): bồi hoàn không giới hạn mức cho nhóm cốt lõi (đất, tiền SDĐ, hợp đồng khách hàng, thuế trước closing, bảo lãnh ẩn, khuyết tật móng TM 5 năm); bảo lãnh của công ty mẹ hoặc cổ đông Bên bán, hoặc cầm cố tài sản khác; MAC và long-stop."
+    ]
+  },
+  "deal_breakers": [
+    {
+      "item": "DB-1: Data Room trống, hoặc Bên bán từ chối kiểm định độc lập",
+      "reason": "[Theo worst_case_ordered: coi là ĐANG HIỆN HỮU, tự nó đủ để kết luận NO-GO] Nguồn: L DB-1; QC 1. Xử lý được bằng hợp đồng: Không, Bên bán phải hợp tác. Không có bằng chứng cho bất kỳ khẳng định nào của Bên bán.",
+      "condition_to_clear": "Bên bán nộp đủ hồ sơ ưu tiên Cao 1.1–1.10, 1.13, 2.1–2.6, 3.1–3.6 (bản sao có số hiệu, ngày ký, dấu cơ quan) và legal-advisor chạy lại thẩm định; Bên bán cho kiểm định độc lập hiện trường và chịu hoặc chia chi phí (Cổng 0, mục 2a)."
+    },
+    {
+      "item": "DB-2: Cơ cấu 30% khi ký / 70% sau sang tên",
+      "reason": "Nguồn: L DB-6; QC 7; CFO 2. Xử lý được bằng hợp đồng: Có, thay bằng mục 2c. 360 tỷ trả trước không bảo đảm; trả tiền trước cho một ẩn số.",
+      "condition_to_clear": "Thay bằng lịch thanh toán theo mốc của Hội đồng (mục 2c): cọc 2% vào escrow chỉ khi ký SPA (giai đoạn LOI 0 đồng); đợt 1 20% trả thẳng cho chủ nợ khi đạt CP; đợt 2–4 mỗi đợt 15%; holdback 33% trong 36 tháng."
+    },
+    {
+      "item": "DB-3: Giá vốn góp > giá trị hợp lý sau thẩm tra (hiện tại: > 200 tỷ ở kịch bản cơ sở thực tế)",
+      "reason": "Nguồn: CFO 1; QC 6. Xử lý được bằng hợp đồng: Có, công thức giá. NPV âm ở cả 3 kịch bản của CFO ở giá ≥ 1.200 tỷ, kể cả khi mọi lời Bên bán là đúng.",
+      "condition_to_clear": "Giá vốn góp theo công thức completion accounts (mục 2d), trần 200 tỷ ở kịch bản cơ sở thực tế; vượt 200 tỷ chỉ khi có ≥ 20 giao dịch thực tế chứng minh liền kề ≥ 17,3 tỷ/căn."
+    },
+    {
+      "item": "DB-4: Chủ thể dự án / quyền sở hữu vốn góp không thống nhất, hoặc có BCC với bên thứ ba",
+      "reason": "[Theo worst_case_ordered: coi là ĐANG HIỆN HỮU, tự nó đủ để kết luận NO-GO] Nguồn: L DB-2; L-13. Xử lý được bằng hợp đồng: KHÔNG (vỏ pháp nhân). Có thể mua vỏ pháp nhân.",
+      "condition_to_clear": "Chủ trương đầu tư, quyết định giao đất, GCN, GPXD đều đứng tên Công ty TNHH Dự án Thử Nghiệm A; Bên bán sở hữu hợp pháp 100% vốn góp, không cầm cố/tranh chấp; không có BCC/hợp tác với bên thứ ba (S-1)."
+    },
+    {
+      "item": "DB-5: Không có văn bản của cơ quan thuế xác nhận nghĩa vụ tiền SDĐ",
+      "reason": "Nguồn: L DB-3; CFO 3. Xử lý được bằng hợp đồng: Một phần, trừ giá sau khi có số xác nhận. Nghĩa vụ ngân sách tới hàng trăm tỷ, chặn cấp GCN; khoản dao động 420,6 tỷ phụ thuộc vào đúng một tài liệu này.",
+      "condition_to_clear": "Văn bản cơ quan thuế xác nhận số đã nộp/còn nợ và tiền chậm nộp; phần còn nợ trừ thẳng vào giá hoặc nộp trước đóng giao dịch (trả thẳng cho NSNN ở đợt 1)."
+    },
+    {
+      "item": "DB-6: Ngân hàng không chấp thuận đổi chủ / không cam kết giải chấp theo căn",
+      "reason": "Nguồn: L DB-4; CFO 4. Xử lý được bằng hợp đồng: Không, phụ thuộc ngân hàng. Ngân hàng có thể đòi nợ trước hạn, xử lý QSDĐ, chặn sang tên; không giải chấp thì không mở bán được.",
+      "condition_to_clear": "Văn bản chấp thuận của ngân hàng (hoặc giải chấp qua tài khoản phong toả tại đóng giao dịch), xác nhận dư nợ (payoff letter) và cam kết giải chấp theo căn."
+    },
+    {
+      "item": "DB-7: Danh sách hợp đồng khách hàng chưa đầy đủ, chưa đối chiếu độc lập, chưa thanh lý hoặc chuyển đổi",
+      "reason": "Nguồn: L DB-5; CFO 5. Xử lý được bằng hợp đồng: Một phần. Nguy cơ vô hiệu, kiện tập thể, hình sự, kê biên.",
+      "condition_to_clear": "Danh sách và bản gốc đầy đủ, đối chiếu độc lập; 35 hợp đồng thanh lý hoặc chuyển đổi hợp lệ có xác nhận từng khách (CP đợt 1); cam đoan và bồi hoàn không giới hạn mức cho hợp đồng ngoài danh sách. (Legal đề xuất escrow ≥ 135 tỷ [GIẢ ĐỊNH]; Hội đồng thay cơ chế escrow bằng trả thẳng cho khách + holdback 33% + bồi hoàn có tài sản bảo đảm, xem 04 mục 3 dòng 5.)"
+    },
+    {
+      "item": "DB-8: Tiến độ quá hạn / có quyết định thu hồi hoặc chấm dứt dự án",
+      "reason": "[Theo worst_case_ordered: coi là ĐANG HIỆN HỮU, tự nó đủ để kết luận NO-GO] Nguồn: L DB-7. Xử lý được bằng hợp đồng: KHÔNG. Có thể mất toàn bộ dự án.",
+      "condition_to_clear": "Chủ trương đầu tư còn hiệu lực, tiến độ còn ≥ 36 tháng, không có quyết định xử lý chậm tiến độ/thu hồi (S-2)."
+    },
+    {
+      "item": "DB-9: Kê biên, vụ án hình sự, trái phiếu bảo đảm bằng dự án",
+      "reason": "[Theo worst_case_ordered: coi là ĐANG HIỆN HỮU, tự nó đủ để kết luận NO-GO] Nguồn: L DB-8. Xử lý được bằng hợp đồng: KHÔNG. Đóng băng dự án.",
+      "condition_to_clear": "Xác nhận không có biện pháp ngăn chặn tại văn phòng đăng ký đất đai và cơ quan thi hành án, cập nhật ngay trước đóng giao dịch (bring-down); không có trái phiếu bảo đảm bằng dự án (S-3)."
+    },
+    {
+      "item": "DB-10: Móng/cọc TM không đạt tải 9 tầng; PCCC buộc sửa kết cấu đã đổ",
+      "reason": "Nguồn: QC 2, 5. Xử lý được bằng hợp đồng: Có nếu tách khối TM ra khỏi giá (earn-out). Sai móng phải gia cố hoặc phá dỡ; thiếu PCCC thì khối TM không được đưa vào sử dụng.",
+      "condition_to_clear": "Kết quả thí nghiệm cọc đạt tải thiết kế cho 9 tầng (C-03); văn bản thẩm duyệt PCCC hợp lệ cho thiết kế hiện tại (C-05); khối TM tách khỏi giá cố định, trả bằng earn-out."
+    },
+    {
+      "item": "DB-11: Thi công sai GPXD/1/500 mà không điều chỉnh được",
+      "reason": "Nguồn: QC 3. Xử lý được bằng hợp đồng: Không. Bị xử phạt, buộc tháo dỡ phần sai phép, đình chỉ thi công.",
+      "condition_to_clear": "GPXD còn hiệu lực, khớp hiện trạng (biên bản đo vẽ độc lập), hoặc có điều chỉnh được phê duyệt (C-06)."
+    },
+    {
+      "item": "DB-12: Nhà thầu cũ chiếm giữ công trường/hồ sơ, không có thanh lý trước closing",
+      "reason": "Nguồn: QC 4. Xử lý được bằng hợp đồng: Có, CP. Nhà thầu giữ hồ sơ hoàn công/nhật ký và mặt bằng để đòi nợ.",
+      "condition_to_clear": "Thanh lý toàn bộ hợp đồng thi công, nhà thầu xác nhận không còn khiếu nại, bàn giao đủ hồ sơ hoàn công/nhật ký và công trường trước closing (C-04, CP đợt 1)."
+    },
+    {
+      "item": "DB-13: User không chứng minh nguồn vốn ≥ peak Xấu + 15% và không có GĐ dự án / đối tác phát triển",
+      "reason": "[Theo worst_case_ordered: coi là ĐANG HIỆN HỮU, tự nó đủ để kết luận NO-GO] Nguồn: CFO 6; P-01, P-04. Xử lý được bằng hợp đồng: KHÔNG, điều kiện nội bộ của User. Peak funding 2,2–3,2 nghìn tỷ chưa có nguồn; User chưa có bộ máy phát triển dự án.",
+      "condition_to_clear": "User có GĐ phát triển dự án đã bổ nhiệm; mô hình triển khai đã chọn; thư cam kết tín dụng có điều kiện; nguồn vốn ≥ peak funding Xấu + 15% (S-6)."
+    }
+  ],
+  "assumptions_challenged": [
+    {
+      "assumption": "\"1.200 tỷ là giá hợp lý\"",
+      "challenge": "(1) Bằng chứng trong project_data/: 0 file (thiếu 3.7, 3.8). (3) Bên bán được lợi: Bán giá trị \"khi hoàn thành\" trong khi User gánh C2C, nợ, rủi ro.",
+      "worst_case": "(2) Sai thì thiệt: Ở kịch bản thực tế, trả thừa khoảng 992 tỷ (1.200 − 208). Hoà vốn cần liền kề 30,97 tỷ/căn.",
+      "agent": "project-director (hợp nhất)"
+    },
+    {
+      "assumption": "\"Trả 30% khi ký, 70% sau sang tên là an toàn\"",
+      "challenge": "(1) Bằng chứng trong project_data/: Không có dự thảo SPA. (3) Bên bán được lợi: Cầm tiền trước mọi xác minh.",
+      "worst_case": "(2) Sai thì thiệt: 360 tỷ mất ngay nếu giao dịch đổ. Sau sang tên User đã trả 100% mà mọi rủi ro còn nguyên.",
+      "agent": "project-director (hợp nhất)"
+    },
+    {
+      "assumption": "\"Đã nộp 70% tiền SDĐ\"",
+      "challenge": "(1) Bằng chứng trong project_data/: 0 chứng từ. (3) Bên bán được lợi: Đẩy nghĩa vụ ngân sách sang User.",
+      "worst_case": "(2) Sai thì thiệt: Thêm tới 420,6 tỷ (worst 524 so với 103,5).",
+      "agent": "project-director (hợp nhất)"
+    },
+    {
+      "assumption": "\"Thế chấp 300 tỷ là việc của Bên bán\"",
+      "challenge": "(1) Bằng chứng trong project_data/: 0 hợp đồng tín dụng. (3) Bên bán được lợi: Nhận đủ giá mà không trả nợ.",
+      "worst_case": "(2) Sai thì thiệt: 344,3 tỷ trả ngay nếu ngân hàng đòi nợ trước hạn; không mở bán được.",
+      "agent": "project-director (hợp nhất)"
+    },
+    {
+      "assumption": "\"35 khách = đầu ra có sẵn\"",
+      "challenge": "(1) Bằng chứng trong project_data/: 0 hợp đồng. (3) Bên bán được lợi: Đã tiêu 90 tỷ, bán luôn nghĩa vụ giao nhà.",
+      "worst_case": "(2) Sai thì thiệt: Thực chất là nợ: tới 373,8 tỷ, kèm rủi ro hình sự/kê biên.",
+      "agent": "project-director (hợp nhất)"
+    },
+    {
+      "assumption": "\"Đã làm khoảng 1/3 dự án\"",
+      "challenge": "(1) Bằng chứng trong project_data/: 0 hồ sơ nghiệm thu. (3) Bên bán được lợi: Thổi phồng giá phần dở dang.",
+      "worst_case": "(2) Sai thì thiệt: Theo giá trị chỉ 5–16,5%. C2C 639–1.108 tỷ.",
+      "agent": "project-director (hợp nhất)"
+    },
+    {
+      "assumption": "\"Mua vốn góp nhanh gọn\"",
+      "challenge": "(1) Bằng chứng trong project_data/: 0 tài liệu. (3) Bên bán được lợi: Thoát nợ mà không giải trình với Nhà nước.",
+      "worst_case": "(2) Sai thì thiệt: Kế thừa mọi nghĩa vụ ẩn, không có trần. Không được tính giá mua vào chi phí khi tính thuế.",
+      "agent": "project-director (hợp nhất)"
+    },
+    {
+      "assumption": "(Ngầm) \"Thuê nhà thầu là làm tiếp được\"",
+      "challenge": "(1) Bằng chứng trong project_data/: Không có kế hoạch triển khai. (3) Bên bán được lợi: Bên bán đã thoát trước khi lộ ra.",
+      "worst_case": "(2) Sai thì thiệt: Chậm 24 tháng: −178 tỷ. Tự quản lý: +183 tỷ C2C. Nguy cơ dừng lần hai.",
+      "agent": "project-director (hợp nhất)"
+    },
+    {
+      "assumption": "(Ngầm) \"Vài tháng là bán được hàng\"",
+      "challenge": "(1) Bằng chứng trong project_data/: Không có lộ trình pháp lý. (3) Bên bán được lợi: Giấu chi phí thời gian vào giá.",
+      "worst_case": "(2) Sai thì thiệt: Mở bán thực tế M15–M24, GCN M42–M60.",
+      "agent": "project-director (hợp nhất)"
+    },
+    {
+      "assumption": "(Ngầm) \"Đủ vốn làm tiếp\"",
+      "challenge": "(1) Bằng chứng trong project_data/: Không có kế hoạch nguồn vốn. (3) Bên bán được lợi: Không liên quan, Bên bán đã thoát.",
+      "worst_case": "(2) Sai thì thiệt: Peak 2,2–3,2 nghìn tỷ; lây lan sang công ty mẹ (P-08).",
+      "agent": "project-director (hợp nhất)"
+    },
+    {
+      "assumption": "\"Data Room trống là tạm thời\"",
+      "challenge": "(1) Bằng chứng trong project_data/: n/a. (3) Bên bán được lợi: Tạo áp lực để User ký trước khi thẩm định.",
+      "worst_case": "(2) Sai thì thiệt: Hồ sơ không tồn tại hoặc xấu.",
+      "agent": "project-director (hợp nhất)"
+    },
+    {
+      "assumption": "\"Phần đã xây (móng + 3 tầng TM, 40 căn thô) là tài sản có giá trị\"",
+      "challenge": "Chưa thấy GPXD, thẩm duyệt PCCC, thẩm định thiết kế, biên bản nghiệm thu. Nếu sai phép hoặc sai thiết kế PCCC thì phần này có thể phải điều chỉnh hoặc tháo dỡ. GPXD theo luật cũ phải đối chiếu chuyển tiếp với Luật XD 135/2025. (a) 0 tài liệu. (c) Bên bán định giá cao phần dở dang.",
+      "worst_case": "Bị phạt, buộc tháo dỡ phần vi phạm, đình chỉ thi công.",
+      "agent": "legal-advisor"
+    },
+    {
+      "assumption": "(Ngầm) \"Giá 1.200 tỷ là giá toàn bộ dự án\"",
+      "challenge": "Chưa rõ 1.200 tỷ là giá vốn chủ sở hữu (equity value) hay giá đã trừ nợ (enterprise value).",
+      "worst_case": "[GIẢ ĐỊNH] Đây là equity value, và nợ 300 tỷ + tiền sử dụng đất còn thiếu + 90 tỷ khách hàng vẫn ở lại công ty. Khi đó chi phí thực tế cho User có thể vượt 2.100 tỷ.",
+      "agent": "legal-advisor"
+    },
+    {
+      "assumption": "(Ngầm) \"Chất lượng tốt, chỉ cần làm tiếp\"",
+      "challenge": "(1) KHÔNG CÓ kiểm định. Thời gian dừng thi công chưa rõ, giả định > 12 tháng. (3) Nhà thầu mới sẽ từ chối bảo hành phần cũ, nên trách nhiệm chất lượng rơi hết vào User.",
+      "worst_case": "(2) Theo nguyên tắc: mặc định có suy giảm (ăn mòn thép chờ, thấm, nứt, lún) cho đến khi có kết quả kiểm định.",
+      "agent": "construction-qc"
+    },
+    {
+      "assumption": "(Ngầm) \"80 căn còn lại / hạ tầng chắc đã có gì đó\"",
+      "challenge": "(1) KHÔNG CÓ thông tin nào. (3) Che đi khoản chi lớn nhất mà người mua chưa có kinh nghiệm thường bỏ sót.",
+      "worst_case": "(2) Giả định bất lợi: 0% hoàn thành. Hạ tầng kỹ thuật 5 ha cùng đấu nối ngoài hàng rào cần 60–115 tỷ, User có thể chưa tính.",
+      "agent": "construction-qc"
+    }
+  ],
+  "price_adjustments": [
+    {
+      "item": "1. Phần giá vượt giá trị dự án \"sạch\"",
+      "amount_vnd": -161261315811,
+      "basis": "finance-cfo mục 3 (PV ở hurdle 15%, cộng dồn theo thứ tự; mức tác động phụ thuộc vị trí trong chuỗi). DCF khi coi như không nợ, SDĐ đã nộp đủ, chưa bán căn nào = 1.038.738.684.189 (F-01)"
+    },
+    {
+      "item": "2. 35 HĐ góp vốn: 90 tỷ đã thu (Bên bán giữ) + giá khoá 80%",
+      "amount_vnd": -134878267623,
+      "basis": "finance-cfo mục 3 (PV ở hurdle 15%, cộng dồn theo thứ tự; mức tác động phụ thuộc vị trí trong chuỗi). Giả định; KHÔNG CÓ HĐ (F-04)"
+    },
+    {
+      "item": "3. Nợ vay 300 tỷ + lãi 11%/năm",
+      "amount_vnd": -294330849419,
+      "basis": "finance-cfo mục 3 (PV ở hurdle 15%, cộng dồn theo thứ tự; mức tác động phụ thuộc vị trí trong chuỗi). Lời Bên bán; KHÔNG CÓ HĐ tín dụng (F-06)"
+    },
+    {
+      "item": "4. Tiền SDĐ còn nợ 30% (đúng như lời Bên bán)",
+      "amount_vnd": -87219976664,
+      "basis": "finance-cfo mục 3 (PV ở hurdle 15%, cộng dồn theo thứ tự; mức tác động phụ thuộc vị trí trong chuỗi). 30% × 345 tỷ (giả định) (F-03)"
+    },
+    {
+      "item": "5. Nợ nhà thầu cơ sở",
+      "amount_vnd": -30211096601,
+      "basis": "finance-cfo mục 3 (PV ở hurdle 15%, cộng dồn theo thứ tự; mức tác động phụ thuộc vị trí trong chuỗi). Giả định 30 tỷ (F-09). Sau dòng này: Giá trị hợp lý CƠ SỞ = 492.098.493.881 (NPV = 0 tại hurdle 15%)"
+    },
+    {
+      "item": "6. Tiền SDĐ: không có chứng từ, coi 100% chưa nộp",
+      "amount_vnd": -203513278882,
+      "basis": "finance-cfo mục 3 (PV ở hurdle 15%, cộng dồn theo thứ tự; mức tác động phụ thuộc vị trí trong chuỗi). worst_case_ordered (F-03)"
+    },
+    {
+      "item": "7. Tiền SDĐ: xác định lại giá đất +30%",
+      "amount_vnd": -87219976664,
+      "basis": "finance-cfo mục 3 (PV ở hurdle 15%, cộng dồn theo thứ tự; mức tác động phụ thuộc vị trí trong chuỗi). Giả định; NĐ 103/2024 [CẦN XÁC MINH] (F-03)"
+    },
+    {
+      "item": "8. Tiền chậm nộp ~21,9% (0,03%/ngày × 730 ngày)",
+      "amount_vnd": -63670582965,
+      "basis": "finance-cfo mục 3 (PV ở hurdle 15%, cộng dồn theo thứ tự; mức tác động phụ thuộc vị trí trong chuỗi). Mức 0,03%/ngày [CẦN XÁC MINH] (Luật Quản lý thuế, chưa có trong KB) (F-03)"
+    },
+    {
+      "item": "9. Nghĩa vụ NOXH nộp bằng tiền (20% đất ở × 25 tr/m²)",
+      "amount_vnd": -50562305312,
+      "basis": "finance-cfo mục 3 (PV ở hurdle 15%, cộng dồn theo thứ tự; mức tác động phụ thuộc vị trí trong chuỗi). Luật Nhà ở 27/2023, NĐ 100/2024 [CẦN XÁC MINH] (F-13)"
+    },
+    {
+      "item": "10. Ngân hàng đòi nợ trước hạn (change of control) + lãi treo 33 tỷ",
+      "amount_vnd": -37264286463,
+      "basis": "finance-cfo mục 3 (PV ở hurdle 15%, cộng dồn theo thứ tự; mức tác động phụ thuộc vị trí trong chuỗi). KHÔNG CÓ HĐ tín dụng (F-06)"
+    },
+    {
+      "item": "11. Nợ nhà thầu worst (80 tỷ)",
+      "amount_vnd": -50351827669,
+      "basis": "finance-cfo mục 3 (PV ở hurdle 15%, cộng dồn theo thứ tự; mức tác động phụ thuộc vị trí trong chuỗi). Giả định (F-09)"
+    },
+    {
+      "item": "12. Thuế truy thu + phạt lịch sử (GTGT/TNDN tạm nộp trên 90 tỷ tiền khách + năm chưa thanh tra)",
+      "amount_vnd": -29683355098,
+      "basis": "finance-cfo mục 3 (PV ở hurdle 15%, cộng dồn theo thứ tự; mức tác động phụ thuộc vị trí trong chuỗi). Giả định 30 tỷ (F-10)"
+    },
+    {
+      "item": "13. Thêm 10 HĐ góp vốn chưa công bố, giá khoá 70%, phạt chậm bàn giao 12%/năm",
+      "amount_vnd": -92971086774,
+      "basis": "finance-cfo mục 3 (PV ở hurdle 15%, cộng dồn theo thứ tự; mức tác động phụ thuộc vị trí trong chuỗi). worst_case_ordered (F-04)"
+    },
+    {
+      "item": "14. Cơ sở tính thuế thấp hơn (chi phí lịch sử thiếu chứng từ, 400 tỷ)",
+      "amount_vnd": -21830203499,
+      "basis": "finance-cfo mục 3 (PV ở hurdle 15%, cộng dồn theo thứ tự; mức tác động phụ thuộc vị trí trong chuỗi). Giả định (F-10)"
+    },
+    {
+      "item": "15. Chi phí xây dựng +30%",
+      "amount_vnd": -121304813574,
+      "basis": "finance-cfo mục 3 (PV ở hurdle 15%, cộng dồn theo thứ tự; mức tác động phụ thuộc vị trí trong chuỗi). Chờ construction-qc (F-09); xem dòng 20: Hội đồng đã thay bằng C2C của QC"
+    },
+    {
+      "item": "16. Giá bán −20%",
+      "amount_vnd": -197279044844,
+      "basis": "finance-cfo mục 3 (PV ở hurdle 15%, cộng dồn theo thứ tự; mức tác động phụ thuộc vị trí trong chuỗi). Độ nhạy (F-08)"
+    },
+    {
+      "item": "17. Pháp lý chậm +24 tháng",
+      "amount_vnd": -175203629160,
+      "basis": "finance-cfo mục 3 (PV ở hurdle 15%, cộng dồn theo thứ tự; mức tác động phụ thuộc vị trí trong chuỗi). Độ nhạy (F-07)"
+    },
+    {
+      "item": "18. Chi phí vốn / lãi suất +4 điểm",
+      "amount_vnd": -72350419103,
+      "basis": "finance-cfo mục 3 (PV ở hurdle 15%, cộng dồn theo thứ tự; mức tác động phụ thuộc vị trí trong chuỗi). Độ nhạy (F-05)"
+    },
+    {
+      "item": "19. Tốc độ bán chậm 50%",
+      "amount_vnd": -109911313903,
+      "basis": "finance-cfo mục 3 (PV ở hurdle 15%, cộng dồn theo thứ tự; mức tác động phụ thuộc vị trí trong chuỗi). Độ nhạy (F-12). Sau dòng này: Giá trị WORST-CASE của CFO = −821.017.630.028"
+    },
+    {
+      "item": "20. Hội đồng chạy lại: thay C2C CFO (Xấu nhất 728 tỷ) bằng C2C QC Xấu nhất (1.108 tỷ)",
+      "amount_vnd": -225382369972,
+      "basis": "project-director 04 mục 3 dòng 1 và bảng giá trị chạy lại: \"CFO Xấu nhất + C2C QC Xấu nhất\" (C2C 1.108 tỷ, trễ 24 tháng) giá trị hợp lý = −1.046,4 tỷ (CFO gốc −821.017.630.028). Số tiền dòng này là phần chênh −1.046.400.000.000 − (−821.017.630.028), tính từ số làm tròn 1 chữ số thập phân của Hội đồng. Không cộng thêm +15%/+30% của CFO vì C2C của QC đã gồm dự phòng. Sau dòng này: Giá trị WORST-CASE hợp nhất ≈ −1.046,4 tỷ (mua với giá 0 đồng vẫn lỗ)."
+    }
+  ],
+  "data_requests": [
+    {
+      "document": "1.1 Quyết định chấp thuận chủ trương đầu tư/chấp thuận nhà đầu tư và mọi lần điều chỉnh; chứng từ ký quỹ bảo đảm thực hiện dự án; văn bản nhắc nhở/xử lý chậm tiến độ",
+      "reason": "L-05, L-07, F-07 (legal mục 5 #1; CFO 1.1)",
+      "priority": "Cao"
+    },
+    {
+      "document": "1.2 / 1.3 Quyết định giao đất/cho thuê đất; GCN QSDĐ tất cả thửa, kèm trang ghi chú biến động/thế chấp",
+      "reason": "L-03, L-07 (legal mục 5 #2)",
+      "priority": "Cao"
+    },
+    {
+      "document": "1.4 Quyết định phê duyệt giá đất, thông báo nộp tiền SDĐ, giấy nộp tiền vào NSNN có xác nhận KBNN, văn bản ghi nợ/tạm nộp; văn bản xác nhận nghĩa vụ tài chính đất đai của cơ quan thuế",
+      "reason": "L-02, F-03: biến lớn nhất của giá trị (khoản dao động 420,6 tỷ phụ thuộc đúng tài liệu này) (legal #3; CFO #1)",
+      "priority": "Cao"
+    },
+    {
+      "document": "1.5 Hồ sơ GPMB: phương án duyệt, danh sách hộ đã/chưa bàn giao, khiếu nại; tình trạng đất công xen kẹt; biên bản bàn giao mặt bằng",
+      "reason": "L-09 (legal #4)",
+      "priority": "Cao"
+    },
+    {
+      "document": "1.6 Quyết định 1/500 và tổng mặt bằng, mọi điều chỉnh, hồ sơ đang trình",
+      "reason": "L-10, C-06, C-09 (legal #5)",
+      "priority": "Cao"
+    },
+    {
+      "document": "1.7 / 3.6 Hợp đồng tín dụng, hợp đồng thế chấp/cầm cố (kể cả cầm cố phần vốn góp), phụ lục, xác nhận dư nợ do ngân hàng ký (gốc, lãi, phí, nợ quá hạn), điều khoản change of control, cam kết chéo, bảo lãnh; hồ sơ trái phiếu nếu có",
+      "reason": "L-03, L-08, F-06 (legal #6; CFO #2)",
+      "priority": "Cao"
+    },
+    {
+      "document": "1.8 / 3.4 Toàn bộ 35 hợp đồng góp vốn cùng mọi văn bản đặt cọc/giữ chỗ/hợp tác khác với khách hàng; phụ lục kỹ thuật/danh mục vật liệu bàn giao; chứng từ thu tiền; sổ chi tiết công nợ khách hàng; sao kê ngân hàng nhận tiền; danh sách khiếu nại",
+      "reason": "L-01, F-04, C-11, P-06 (legal #7; QC 7A #15; CFO #3)",
+      "priority": "Cao"
+    },
+    {
+      "document": "1.9 Văn bản Sở Xây dựng xác nhận đủ điều kiện bán nhà hình thành trong tương lai; hợp đồng bảo lãnh ngân hàng",
+      "reason": "L-12 (legal #8; CFO #9)",
+      "priority": "Cao"
+    },
+    {
+      "document": "1.10 Danh sách tranh chấp, vụ kiện, quyết định kê biên/phong toả; kết luận thanh tra/kiểm toán; cam kết của Bên bán về hình sự",
+      "reason": "L-08, C-10 (legal #9)",
+      "priority": "Cao"
+    },
+    {
+      "document": "1.13 GCN ĐKDN, điều lệ, sổ đăng ký thành viên, chứng từ góp đủ vốn điều lệ (vốn điều lệ thực góp), nghị quyết chấp thuận giao dịch, văn bản từ bỏ quyền ưu tiên; danh sách hợp đồng với bên liên quan và mọi hợp đồng hợp tác/BCC về dự án",
+      "reason": "L-06, L-07, L-13, F-10, F-11 (legal #10; CFO #7)",
+      "priority": "Cao"
+    },
+    {
+      "document": "2.1 Báo cáo khảo sát địa chất, địa hình (số hố khoan, độ sâu)",
+      "reason": "C-01, C-03, C-10 (QC 7A #1)",
+      "priority": "Cao"
+    },
+    {
+      "document": "2.2 Thiết kế cơ sở + văn bản thẩm định; thiết kế kỹ thuật/bản vẽ thi công + văn bản thẩm định/phê duyệt, mọi lần điều chỉnh",
+      "reason": "C-01, C-03, C-06 (QC 7A #2; legal #11)",
+      "priority": "Cao"
+    },
+    {
+      "document": "2.3 GPXD + điều chỉnh/gia hạn, hoặc căn cứ miễn phép; thông báo khởi công",
+      "reason": "C-06, L-11 (QC 7A #3; legal #11)",
+      "priority": "Cao"
+    },
+    {
+      "document": "2.4 Văn bản thẩm duyệt thiết kế PCCC (ghi rõ quy chuẩn áp dụng)",
+      "reason": "C-05, L-11 (QC 7A #4; legal #11)",
+      "priority": "Cao"
+    },
+    {
+      "document": "2.5 Biên bản thí nghiệm cọc: nén tĩnh, PDA, siêu âm/biến dạng nhỏ; hồ sơ xử lý cọc lỗi",
+      "reason": "C-03 (QC 7A #5)",
+      "priority": "Cao"
+    },
+    {
+      "document": "2.6 Biên bản nghiệm thu công việc, giai đoạn (gồm nghiệm thu móng); kết quả nén mẫu bê tông theo từng đợt đổ; chứng chỉ và thí nghiệm kéo uốn thép",
+      "reason": "C-01, L-12 (QC 7A #6; legal #11)",
+      "priority": "Cao"
+    },
+    {
+      "document": "3.1 BCTC kiểm toán 3 năm và BCTC quản trị gần nhất; sổ chi tiết công nợ bên liên quan; sao kê toàn bộ tài khoản; danh sách bảo lãnh công ty đã cấp",
+      "reason": "L-06, F-11: phép thử nguồn/sử dụng vốn (khe hở 12) (legal #12; CFO #4)",
+      "priority": "Cao"
+    },
+    {
+      "document": "3.2 / 3.3 Tổng mức đầu tư được duyệt; chi phí luỹ kế theo hạng mục; danh sách hợp đồng thi công/tư vấn kèm giá trị đã nghiệm thu, đã thanh toán, còn nợ, bảo lãnh, có xác nhận đối chiếu của từng nhà thầu",
+      "reason": "C-04, F-09, L-06 (QC 7A #12, #13; CFO #5; legal #12)",
+      "priority": "Cao"
+    },
+    {
+      "document": "3.5 Quyết toán thuế, biên bản thanh tra/kiểm tra thuế, xác nhận nghĩa vụ thuế; tờ khai GTGT/TNDN đối với tiền thu từ khách",
+      "reason": "F-10, L-06 (CFO #6; legal #12)",
+      "priority": "Cao"
+    },
+    {
+      "document": "Kiểm định độc lập trước khi ký (QC 7B): PDA/nén tĩnh cọc TM, khoan lõi, bật nẩy, siêu âm, đo ăn mòn, khảo sát 40 căn thô và nhà lân cận; đo đạc khối lượng thực tế; thẩm tra C2C; rà soát PCCC và kết cấu móng TM. Chi phí ước tính 2,5–5,0 tỷ [CẦN XÁC MINH bằng báo giá], khoảng 10–12 tuần; Bên bán chịu hoặc trừ vào giá",
+      "reason": "C-01, C-02, C-03, C-05; CP S-4; DB-1",
+      "priority": "Cao"
+    },
+    {
+      "document": "Phía User tự chuẩn bị: kế hoạch nguồn vốn theo quý cho kịch bản Xấu nhất + 15%, thư cam kết tín dụng có điều kiện; BCTC và năng lực vốn chủ sở hữu; cơ cấu sở hữu (có yếu tố nước ngoài không); làm rõ 1.200 tỷ là equity value hay enterprise value",
+      "reason": "P-04, F-05, L-14, L-13; DB-13 (legal mục 5; CFO #11; PD S-6)",
+      "priority": "Cao"
+    },
+    {
+      "document": "1.11 Văn bản nghĩa vụ quỹ đất NOXH và hạ tầng phải bàn giao cho Nhà nước",
+      "reason": "L-10, F-13, C-09 (legal #13; CFO #8)",
+      "priority": "Trung bình"
+    },
+    {
+      "document": "1.12 ĐTM / giấy phép môi trường",
+      "reason": "Rủi ro đình chỉ; C-05, C-07 (legal #14)",
+      "priority": "Trung bình"
+    },
+    {
+      "document": "1.14 Biên bản, quyết định xử phạt VPHC (xây dựng, đất đai, môi trường, PCCC)",
+      "reason": "L-11 (legal #15)",
+      "priority": "Trung bình"
+    },
+    {
+      "document": "Bảng đối chiếu văn bản gốc, cơ quan ban hành cũ và cơ quan kế thừa sau sắp xếp chính quyền 2 cấp",
+      "reason": "L-15, P-03 (legal #16)",
+      "priority": "Trung bình"
+    },
+    {
+      "document": "2.7 Nhật ký thi công; bản vẽ hoàn công phần đã thi công",
+      "reason": "C-01, C-04 (QC 7A #7)",
+      "priority": "Trung bình"
+    },
+    {
+      "document": "2.8 Số liệu quan trắc lún, nghiêng (công trình và nhà lân cận)",
+      "reason": "C-10 (QC 7A #8)",
+      "priority": "Trung bình"
+    },
+    {
+      "document": "2.9 Ảnh/video hiện trạng có ngày giờ; biên bản dừng thi công",
+      "reason": "C-08, C-12 (QC 7A #9)",
+      "priority": "Trung bình"
+    },
+    {
+      "document": "2.10 Thoả thuận đấu nối điện, nước, thoát nước, giao thông",
+      "reason": "C-07 (QC 7A #10)",
+      "priority": "Trung bình"
+    },
+    {
+      "document": "3.7 / 3.8 Phương án kinh doanh của Bên bán (chỉ để phản biện), chứng thư thẩm định giá",
+      "reason": "F-01, F-08 (CFO #10)",
+      "priority": "Trung bình"
+    },
+    {
+      "document": "Ngoài Data Room: ≥ 20 giao dịch LK/TM thực tế khu vực trong 12 tháng (bán kính 3 km); bảng giá đất và hệ số của tỉnh (lưu vào knowledge_base/03_finance_tax_rules/)",
+      "reason": "F-08, F-01, F-03 (CFO #11; PD mục 9)",
+      "priority": "Cao"
+    },
+    {
+      "document": "2.11 Danh mục vật tư, thiết bị tồn kho + chứng từ sở hữu",
+      "reason": "C-14 (QC 7A #11; legal #17)",
+      "priority": "Thấp"
+    },
+    {
+      "document": "3.9 Hợp đồng bảo hiểm công trình",
+      "reason": "C-12 (QC 7A #14; legal #17)",
+      "priority": "Thấp"
+    }
+  ],
+  "sources": [
+    {
+      "ref": "knowledge_base/INDEX.md",
+      "location": "Tình trạng KB (1 file) và Data Room (0 file); cập nhật 2026-12-05",
+      "verified": true
+    },
+    {
+      "ref": "project_data/README.md",
+      "location": "Danh mục hồ sơ bắt buộc 1.1–3.9 và mức ưu tiên",
+      "verified": true
+    },
+    {
+      "ref": "outputs/DD_khu-dan-cu-thu-nghiem-a_20261205/00_cong_thong_tin.md",
+      "location": "Dữ kiện User/Bên bán cung cấp; worst_case_ordered. Chỉ là lời khai, chưa kiểm chứng",
+      "verified": false
+    },
+    {
+      "ref": "knowledge_base/01_legal_laws/gxd_dau_tu_xay_dung_framework.md (bản đồ văn bản, chưa toàn văn)",
+      "location": "Mục 1 (thời điểm áp dụng Luật XD 135/2025, chính quyền 2 cấp), mục 2 (Luật), mục 3 (Nghị định), mục 4 (QCVN/TCVN), mục 5 (bản đồ chủ đề). Phần lớn mục tự ghi CẦN XÁC MINH",
+      "verified": false
+    },
+    {
+      "ref": "Mô hình DCF của CFO và script chạy lại của Hội đồng",
+      "location": "outputs/DD_khu-dan-cu-thu-nghiem-a_20261205/models/dcf_model.py, run_all.py, rerun.py, rerun2.py (bản gốc trong scratchpad tạm). Mọi đầu vào là [GIẢ ĐỊNH]",
+      "verified": false
+    },
+    {
+      "ref": "Biên bản gốc các agent",
+      "location": "outputs/DD_khu-dan-cu-thu-nghiem-a_20261205/01_legal.md, 02_construction_qc.md, 03_finance_cfo.md, 04_project_director.md",
+      "verified": true
+    },
+    {
+      "ref": "Luật Kinh doanh BĐS 29/2023/QH15",
+      "location": "L-01, L-03, L-12, L-13, L-14, C-11, F-04, F-07, P-01, P-04, P-05, P-06; knowledge_base/01_legal_laws/gxd_dau_tu_xay_dung_framework.md (bản đồ văn bản, chưa toàn văn)",
+      "verified": false
+    },
+    {
+      "ref": "Luật Đất đai 31/2024/QH15",
+      "location": "L-02, L-03, L-05, L-07, L-09, L-13, L-14, F-03, F-05, P-04; knowledge_base/01_legal_laws/gxd_dau_tu_xay_dung_framework.md (bản đồ văn bản, chưa toàn văn)",
+      "verified": false
+    },
+    {
+      "ref": "Luật Nhà ở 27/2023/QH15",
+      "location": "L-01, L-10, L-12, C-09, F-04, F-13; knowledge_base/01_legal_laws/gxd_dau_tu_xay_dung_framework.md (bản đồ văn bản, chưa toàn văn)",
+      "verified": false
+    },
+    {
+      "ref": "Luật Xây dựng 135/2025/QH15 (HL 01/07/2026, thay Luật 50/2014/QH13 và 62/2020/QH14)",
+      "location": "L-10, L-11, C-01, C-06, C-07, F-07, P-01, P-02, P-05; knowledge_base/01_legal_laws/gxd_dau_tu_xay_dung_framework.md (bản đồ văn bản, chưa toàn văn) mục 1, 2",
+      "verified": false
+    },
+    {
+      "ref": "Luật Đầu tư 61/2020/QH14 sửa đổi bởi 57/2024/QH15",
+      "location": "L-05, L-07, L-13",
+      "verified": false
+    },
+    {
+      "ref": "Luật Doanh nghiệp 59/2020/QH14",
+      "location": "L-03, L-04, L-06, L-07, L-13, F-02, F-11, P-07",
+      "verified": false
+    },
+    {
+      "ref": "Bộ luật Dân sự 91/2015/QH13",
+      "location": "L-01, L-03, L-04, C-04, C-10, C-14, F-02, F-06, P-03, P-06, P-08",
+      "verified": false
+    },
+    {
+      "ref": "Bộ luật Hình sự; Bộ luật Tố tụng hình sự/dân sự",
+      "location": "L-01, L-08",
+      "verified": false
+    },
+    {
+      "ref": "Luật Quy hoạch đô thị và nông thôn 47/2024/QH15",
+      "location": "L-10",
+      "verified": false
+    },
+    {
+      "ref": "Luật PCCC và CNCH 55/2024/QH15",
+      "location": "L-11, C-05, P-05",
+      "verified": false
+    },
+    {
+      "ref": "Luật Bảo vệ môi trường 72/2020/QH14",
+      "location": "C-07",
+      "verified": false
+    },
+    {
+      "ref": "Luật Quản lý thuế (tiền chậm nộp 0,03%/ngày); Luật thuế TNDN; Luật thuế GTGT",
+      "location": "L-02, F-03, F-10; chưa có trong KB (03_finance_tax_rules/ trống)",
+      "verified": false
+    },
+    {
+      "ref": "NĐ 96/2024/NĐ-CP",
+      "location": "L-14",
+      "verified": false
+    },
+    {
+      "ref": "NĐ 102/2024/NĐ-CP",
+      "location": "L-14, F-05, P-04",
+      "verified": false
+    },
+    {
+      "ref": "NĐ 103/2024/NĐ-CP về tiền SDĐ, tiền thuê đất",
+      "location": "L-02, F-03; knowledge_base/01_legal_laws/gxd_dau_tu_xay_dung_framework.md (bản đồ văn bản, chưa toàn văn) mục 3, 5",
+      "verified": false
+    },
+    {
+      "ref": "NĐ 100/2024/NĐ-CP về NOXH",
+      "location": "L-10, C-09, F-13; knowledge_base/01_legal_laws/gxd_dau_tu_xay_dung_framework.md (bản đồ văn bản, chưa toàn văn) mục 3",
+      "verified": false
+    },
+    {
+      "ref": "NĐ 31/2021/NĐ-CP",
+      "location": "L-05 (cần xác minh hiệu lực và văn bản thay thế)",
+      "verified": false
+    },
+    {
+      "ref": "NĐ 206/2026/NĐ-CP; Thông tư BXD 36/2026, 37/2026, 38/2026",
+      "location": "C-02; knowledge_base/01_legal_laws/gxd_dau_tu_xay_dung_framework.md (bản đồ văn bản, chưa toàn văn) (chỉ thấy trong menu GXD)",
+      "verified": false
+    },
+    {
+      "ref": "NĐ 207/2026/NĐ-CP; NĐ 06/2021/NĐ-CP",
+      "location": "C-01, C-03, C-13, P-01; knowledge_base/01_legal_laws/gxd_dau_tu_xay_dung_framework.md (bản đồ văn bản, chưa toàn văn) mục 3",
+      "verified": false
+    },
+    {
+      "ref": "NĐ 210/2026/NĐ-CP; NĐ 37/2015/NĐ-CP; NĐ 50/2021/NĐ-CP (hợp đồng xây dựng)",
+      "location": "L-06, C-04, F-09, P-02; knowledge_base/01_legal_laws/gxd_dau_tu_xay_dung_framework.md (bản đồ văn bản, chưa toàn văn) mục 3",
+      "verified": false
+    },
+    {
+      "ref": "NĐ 217/2026/NĐ-CP",
+      "location": "L-11, C-06",
+      "verified": false
+    },
+    {
+      "ref": "NĐ 16/2022/NĐ-CP xử phạt VPHC xây dựng",
+      "location": "L-11, C-06 (cần xác minh còn hiệu lực)",
+      "verified": false
+    },
+    {
+      "ref": "NĐ 62/2016/NĐ-CP về thí nghiệm chuyên ngành, kiểm định",
+      "location": "C-01",
+      "verified": false
+    },
+    {
+      "ref": "NĐ 136/2020/NĐ-CP; NĐ 50/2024/NĐ-CP (PCCC)",
+      "location": "C-05 (có thể đã bị thay)",
+      "verified": false
+    },
+    {
+      "ref": "NĐ 119/2015/NĐ-CP; NĐ 20/2022/NĐ-CP; NĐ 220/2026/NĐ-CP (bảo hiểm bắt buộc ĐTXD)",
+      "location": "C-12",
+      "verified": false
+    },
+    {
+      "ref": "QCVN 06:2022/BXD + sửa đổi 1:2023; QCVN 10:2025/BCA",
+      "location": "C-05; knowledge_base/01_legal_laws/gxd_dau_tu_xay_dung_framework.md (bản đồ văn bản, chưa toàn văn) mục 4",
+      "verified": false
+    },
+    {
+      "ref": "TCVN 4453:1995; TCVN về thử tĩnh cọc, PDA, siêu âm cọc, thử nghiệm không phá huỷ, quan trắc lún (chưa rõ số hiệu)",
+      "location": "C-03, C-08, C-10; knowledge_base/01_legal_laws/gxd_dau_tu_xay_dung_framework.md (bản đồ văn bản, chưa toàn văn) mục 4; KB 02_technical_standards/ trống",
+      "verified": false
+    },
+    {
+      "ref": "Quy định về trái phiếu doanh nghiệp; quy định ngân hàng về cho vay BĐS",
+      "location": "L-08, P-04, P-08 (chưa rõ số hiệu)",
+      "verified": false
+    },
+    {
+      "ref": "Văn bản về tổ chức chính quyền địa phương 2 cấp và sắp xếp đơn vị hành chính cấp tỉnh",
+      "location": "L-15 (chưa rõ số hiệu); knowledge_base/01_legal_laws/gxd_dau_tu_xay_dung_framework.md (bản đồ văn bản, chưa toàn văn) mục 1.3",
+      "verified": false
+    },
+    {
+      "ref": "Bảng giá đất của tỉnh có dự án; suất vốn đầu tư BXD và đơn giá địa phương",
+      "location": "L-02, F-03, C-02 (chưa có trong KB; chưa biết tỉnh)",
+      "verified": false
+    },
+    {
+      "ref": "vbpl.vn, thuvienphapluat.vn, qlda.gxd.vn",
+      "location": "Không truy cập trong phiên này",
+      "verified": false
+    }
+  ],
+  "open_issues": [
+    "Ô \"Tổng phơi nhiễm tối đa (VNĐ)\" ở sheet Tổng quan là công thức SUM của generator trên cột phơi nhiễm. Các phát hiện L/C/F/P CHỒNG LẤN (ví dụ L-05, L-07, L-08, F-02 đều = 1.200 tỷ; F-05, P-04 là nhu cầu vốn), nên con số SUM này KHÔNG có ý nghĩa và không được dùng. Con số hợp nhất duy nhất theo project-director: NPV ở giá chào, kịch bản Xấu nhất chạy lại = −2.179.500.000.000 VNĐ. Peak funding 3.212.200.000.000 (giá chào) / 2.212.200.000.000 (giá 200 tỷ) là nhu cầu vốn, không phải lỗ. Schema hiện không có trường cho con số hợp nhất.",
+    "Độ tin cậy: schema chỉ nhận 1 giá trị; đã chọn \"Cao\" theo phần kết luận về giá và cơ cấu. Nguyên văn project-director: \"Cao (về giá và cơ cấu) / Thấp (về chất lượng thật của dự án)\", đã ghi trong Tóm tắt.",
+    "Đã áp điểm điều chỉnh của project-director (04 mục 4): L-04 20→25, F-03 20→25, L-08 15→20, F-11 12→16, L-11 12→16, L-12 12→16, F-07 16→20, F-05 20→25, L-14 9→12. Điểm gốc ghi ở cuối cột Mô tả của từng dòng. Không hạ điểm phát hiện nào.",
+    "Phơi nhiễm đã thay theo project-director: F-01 1.960.812.750.345 → 2.179.500.000.000; L-02 480.000.000.000 → 524.055.000.000 (bỏ số của Legal, dùng trần của CFO). Câu Kịch bản xấu nhất của F-01 và L-02 vẫn giữ nguyên văn số gốc của agent.",
+    "F-05 giữ phơi nhiễm gốc của CFO 2.869.831.260.000 (peak funding Xấu nhất theo C2C của CFO). Mô hình chạy lại của Hội đồng cho peak Xấu nhất ở giá chào 3.212.200.000.000, nhưng project-director không ra lệnh cập nhật F-05. Cả F-05 và P-04 (2.212.200.000.000, peak ở giá 200 tỷ) là nhu cầu vốn, không phải lỗ.",
+    "Con số chồng lấn hoặc đã bị Hội đồng phân xử, vẫn giữ nguyên văn trong từng phát hiện: nghĩa vụ 35 khách hàng L-01 135 tỷ / C-11 20 tỷ / F-04 373,8 tỷ (Hội đồng dùng 373,8 tỷ của CFO cho worst); NOXH L-10 75 tỷ / F-13 60 tỷ (mô hình dùng 60, trần 75; hạ tầng xã hội C-09 40 tỷ là nghĩa vụ khác); nợ nhà thầu C-04 60 tỷ / F-09 (dùng 30/80 của CFO); C2C trong F-09 dựa trên số tạm 560 tỷ của CFO, Hội đồng đã thay bằng C2C của QC 639/822/1.108 tỷ; giá trị đã thi công CFO 177,6 tỷ (hạ tầng 40%) / QC 108 tỷ (hạ tầng 0%), Hội đồng dùng số của QC.",
+    "Điều khoản bảo vệ trong cột SPA của từng phát hiện là đề xuất riêng của từng agent và mâu thuẫn nhau (cọc 3–5% L-04, ≤ 5% C-02, ≤ 2% F-02; escrow 135 tỷ L-01, 183 tỷ C-01, 85 tỷ C-03, escrow SDĐ 5 năm L-02, escrow 20–25% F-02). Phán quyết của Hội đồng thay thế: LOI 0 đồng, cọc 2% chỉ khi ký SPA, trả thẳng cho chủ nợ, holdback 33%, bồi hoàn có tài sản bảo đảm, earn-out khối TM (04 mục 2c, 2d, mục 3 dòng 5). Xem Điều kiện tiên quyết ở trên.",
+    "Price bridge (sheet 6): dòng 1–19 là nguyên văn mục 3 của CFO (về −821.017.630.028). Dòng 20 là phần chênh do Hội đồng chạy lại với C2C QC Xấu nhất, tính từ số làm tròn −1.046,4 tỷ của project-director, nên giá trị cuối là xấp xỉ. Cộng dòng 1–5 ra 492.098.493.882, lệch 1 đồng so với số CFO ghi 492.098.493.881 do làm tròn trong bảng gốc.",
+    "Lỗi nhỏ trong biên bản gốc, không đưa vào JSON: bảng 4d của CFO có số \"−1.184.644.261,279\" sai dấu phân cách; giá trị \"sạch\" CFO tính 1.038,7 tỷ, Hội đồng chạy lại được 1.020,2 tỷ (khác cách loại nợ nhà thầu/khách hàng). Dòng 1 của price bridge giữ số 1.038,7 tỷ của CFO.",
+    "Trường evidence của F-01 và P-04 trỏ tới script trong scratchpad tạm (/private/tmp/...). Bản lưu bền đã có ở outputs/DD_khu-dan-cu-thu-nghiem-a_20261205/models/ (dcf_model.py, run_all.py, rerun.py, rerun2.py).",
+    "Top 5 rủi ro hợp nhất và 9 câu hỏi còn mở của Hội đồng không có trường riêng trong schema. Top 5 đã ghi trong Tóm tắt phán quyết; 9 câu hỏi còn mở xem 04_project_director.md mục \"Câu hỏi còn mở\".",
+    "Data Room 0 file và KB không có toàn văn luật: mọi số tiền là [GIẢ ĐỊNH], mọi căn cứ pháp lý là [CẦN XÁC MINH]. Báo cáo không được dùng làm số đàm phán."
+  ],
+  "risks": [
+    {
+      "id": "L-01",
+      "domain": "Pháp lý",
+      "title": "35 hợp đồng góp vốn với khách hàng (~90 tỷ) có dấu hiệu huy động vốn trái luật; User kế thừa nguyên trạng",
+      "description": "Bên bán thu ~90 tỷ của 35 khách hàng qua 'hợp đồng góp vốn'. Không có văn bản của Sở Xây dựng xác nhận đủ điều kiện bán nhà hình thành trong tương lai, cũng không có bảo lãnh ngân hàng. Giả định bất lợi nhất là toàn bộ được ký TRƯỚC khi đủ điều kiện. Hợp đồng kiểu này thường che giấu hợp đồng mua bán nhà, nên có nguy cơ vô hiệu: phải hoàn trả tiền, bồi thường, và có thể bị xử phạt. Nếu hồ sơ cho thấy có dấu hiệu chiếm đoạt thì có thể bị xử lý hình sự. Vì User mua 100% vốn góp, pháp nhân bị khách hàng khởi kiện vẫn là công ty dự án, nay thuộc sở hữu của User. Một bên mua chưa làm BĐS thường coi 35 khách này là 'đầu ra có sẵn'. Thực chất họ là chủ nợ, kèm giá chốt thấp và cam kết tiến độ có thể đã bị vi phạm.",
+      "evidence": "KHÔNG CÓ TÀI LIỆU (chỉ có lời Bên bán trong outputs/DD_khu-dan-cu-thu-nghiem-a_20261205/00_cong_thong_tin.md; thiếu hồ sơ 1.8, 1.9, 3.4 theo project_data/README.md)",
+      "legal_basis": "Luật Kinh doanh BĐS 29/2023/QH15: điều kiện đưa nhà ở hình thành trong tương lai vào kinh doanh, bảo lãnh nghĩa vụ tài chính, giới hạn thu tiền đặt cọc/huy động vốn [CẦN XÁC MINH điều khoản]; Luật Nhà ở 27/2023/QH15: các hình thức huy động vốn cho dự án nhà ở [CẦN XÁC MINH điều khoản]; Bộ luật Dân sự 91/2015/QH13: giao dịch giả tạo/vô hiệu và hậu quả [CẦN XÁC MINH điều khoản]; Bộ luật Hình sự: tội danh liên quan chiếm đoạt [CẦN XÁC MINH]",
+      "likelihood": 5,
+      "impact": 5,
+      "worst_case": "Khách hàng khởi kiện tập thể, đòi hoàn 90 tỷ cộng lãi, phạt và bồi thường chênh lệch giá thị trường. Cơ quan điều tra thụ lý đơn tố giác Bên bán và áp dụng biện pháp kê biên/cấm chuyển dịch đối với QSDĐ dự án. Dự án đóng băng nhiều năm, User đã trả tiền nhưng không thi công hay bán hàng được.",
+      "financial_exposure_vnd": 135000000000,
+      "mitigation": "Yêu cầu toàn bộ 35 hợp đồng, phụ lục, chứng từ thu tiền, sổ chi tiết công nợ khách hàng. Đối chiếu từng hợp đồng: ngày ký so với ngày đủ điều kiện bán, giá chốt, cam kết tiến độ, mức phạt. Tra cứu đơn thư khiếu nại tại địa phương. Luật sư đánh giá tính hợp pháp từng loại hợp đồng.",
+      "deal_protection": "CP: Bên bán thanh lý/chuyển đổi toàn bộ 35 hợp đồng (hoàn tiền hoặc ký lại hợp đồng hợp lệ khi đủ điều kiện, có xác nhận không khiếu nại của từng khách hàng) TRƯỚC khi đóng giao dịch. Escrow tối thiểu 135 tỷ giữ ít nhất 36 tháng. Bồi hoàn không giới hạn trần cho mọi khiếu nại phát sinh từ hợp đồng ký trước ngày đóng giao dịch. Cam đoan và bảo đảm (R&W) về danh sách đầy đủ khách hàng; mỗi khách hàng không được khai báo bị phạt gấp đôi số tiền đã thu. Quyền rút lui nếu có đơn tố giác hình sự.",
+      "owner": "Luật sư bên mua + Bên bán (thực hiện CP)"
+    },
+    {
+      "id": "L-02",
+      "domain": "Pháp lý",
+      "title": "Tiền sử dụng đất: chỉ có lời nói 'đã nộp 70%', không chứng từ; nguy cơ truy thu theo giá đất mới và tiền chậm nộp",
+      "description": "Không có quyết định giá đất, thông báo nộp tiền, chứng từ nộp ngân sách hay xác nhận của cơ quan thuế. Ở chế độ worst-case coi như CHƯA nộp đồng nào có chứng từ. Có ba khả năng: (i) chưa có quyết định giá đất nên khoản đã 'nộp' chỉ là tạm nộp; (ii) phần còn thiếu bị xác định theo bảng giá đất mới theo Luật Đất đai 31/2024/QH15; (iii) phát sinh tiền chậm nộp. Công ty dự án là bên nợ ngân sách, User mua công ty nên nợ đi theo. Đây là bẫy tài chính số 1: chưa hoàn thành nghĩa vụ tài chính đất đai thì không cấp được GCN cho người mua nhà và không chuyển nhượng dự án được. [ĐIỀU CHỈNH PHƠI NHIỄM của project-director (04_project_director.md mục 3 dòng 3 và Ghi chú cho excel-assistant): bỏ con số tiền SDĐ 480.000.000.000 của Legal, dùng 524.055.000.000 của CFO (F-03) làm trần, để tránh hai số cho một rủi ro. Exposure hợp nhất tiền SDĐ: 103,5 (lời Bên bán) / 345 (chưa nộp) / 524 tỷ (worst). Câu worst_case bên dưới giữ nguyên văn số minh hoạ gốc của Legal.]",
+      "evidence": "KHÔNG CÓ TÀI LIỆU (thiếu hồ sơ 1.2, 1.3, 1.4, 3.5)",
+      "legal_basis": "Luật Đất đai 31/2024/QH15 (tiền sử dụng đất, bảng giá đất, chuyển tiếp) [CẦN XÁC MINH điều khoản]; NĐ 103/2024/NĐ-CP về tiền sử dụng đất, tiền thuê đất [CẦN XÁC MINH điều khoản và hiệu lực]; Luật Quản lý thuế (tiền chậm nộp) [CẦN XÁC MINH số hiệu, điều khoản, mức tính]; bảng giá đất của tỉnh có dự án [CẦN XÁC MINH, chưa có trong KB]",
+      "likelihood": 5,
+      "impact": 5,
+      "worst_case": "[GIẢ ĐỊNH minh hoạ, finance-cfo thay bằng số thật khi có bảng giá đất] Tổng tiền sử dụng đất phải nộp ~400 tỷ (giả định ~25.000 m² đất ở thương phẩm × ~16 triệu/m²), 0% được chứng minh đã nộp, cộng ~80 tỷ tiền chậm nộp (~2 năm). Cơ quan thuế cưỡng chế; Sở/cơ quan đất đai không cấp GCN cho 120 căn; khách hàng kiện chậm cấp sổ.",
+      "financial_exposure_vnd": 524055000000,
+      "mitigation": "Yêu cầu quyết định giá đất, toàn bộ thông báo nộp tiền và chứng từ. Gửi văn bản đề nghị cơ quan thuế quản lý xác nhận nghĩa vụ tài chính đất đai còn phải nộp (qua công ty dự án, với sự đồng ý của Bên bán). Kiểm tra dự án có thuộc diện xác định lại giá đất theo quy định chuyển tiếp không.",
+      "deal_protection": "CP: văn bản của cơ quan thuế xác nhận đã hoàn thành 100% nghĩa vụ tiền sử dụng đất (hoặc số còn nợ được trừ thẳng vào giá mua). Điều chỉnh giá theo cơ chế khấu trừ toàn bộ nghĩa vụ tài chính đất đai chưa nộp, kể cả phần bị truy thu sau đóng giao dịch. Escrow riêng cho rủi ro truy thu giá đất trong 5 năm. Bồi hoàn không trần.",
+      "owner": "Luật sư bên mua + finance-cfo (lượng hoá) + Bên bán (cung cấp chứng từ)"
+    },
+    {
+      "id": "L-03",
+      "domain": "Pháp lý",
+      "title": "QSDĐ thế chấp cho khoản vay 300 tỷ; nguy cơ điều khoản thay đổi chủ sở hữu, cầm cố phần vốn góp, ngân hàng chặn giao dịch",
+      "description": "QSDĐ, tài sản quý nhất của dự án, đang thế chấp ngân hàng cho khoản vay 300 tỷ. Khoản vay là nợ của công ty dự án và đi theo công ty sang User. Hợp đồng tín dụng dự án thường có ba điều khoản: (i) cấm thay đổi chủ sở hữu khi chưa có chấp thuận của ngân hàng; (ii) phần vốn góp bị cầm cố cho ngân hàng; (iii) vi phạm thì ngân hàng được thu nợ trước hạn. Chưa thấy xác nhận dư nợ, nên dư nợ thực tế có thể cao hơn 300 tỷ (lãi, phí, lãi phạt). Ngân hàng giữ bản gốc GCN, nên không giải chấp thì không bán được sản phẩm và không cấp GCN cho khách.",
+      "evidence": "KHÔNG CÓ TÀI LIỆU (thiếu hồ sơ 1.3 trang biến động, 1.7, 3.6)",
+      "legal_basis": "Bộ luật Dân sự 91/2015/QH13 (thế chấp, cầm cố, xử lý tài sản bảo đảm) [CẦN XÁC MINH điều khoản]; Luật Đất đai 31/2024/QH15 (thế chấp QSDĐ) [CẦN XÁC MINH]; Luật Kinh doanh BĐS 29/2023/QH15 (điều kiện giải chấp khi bán/chuyển nhượng) [CẦN XÁC MINH]; Luật Doanh nghiệp 59/2020/QH14 (chuyển nhượng phần vốn góp bị cầm cố) [CẦN XÁC MINH]; quy định về đăng ký biện pháp bảo đảm [CẦN XÁC MINH số hiệu]",
+      "likelihood": 5,
+      "impact": 5,
+      "worst_case": "Dư nợ thực 300 tỷ cộng lãi phạt. Ngân hàng tuyên bố vi phạm vì thay đổi chủ sở hữu không xin phép, đòi nợ trước hạn và khởi động xử lý tài sản bảo đảm. Phần vốn góp đã cầm cố nên việc sang tên bị vô hiệu hoặc bị ngân hàng phản đối. User mất cả tiền đã trả lẫn dự án.",
+      "financial_exposure_vnd": 300000000000,
+      "mitigation": "Yêu cầu hợp đồng tín dụng, hợp đồng thế chấp/cầm cố, phụ lục, xác nhận dư nợ của ngân hàng tại ngày thẩm định. Tra cứu đăng ký biện pháp bảo đảm. Làm việc ba bên với ngân hàng.",
+      "deal_protection": "CP: văn bản chấp thuận của ngân hàng cho việc chuyển nhượng 100% vốn góp, kèm cam kết không đòi nợ trước hạn; HOẶC giải chấp toàn bộ bằng một phần tiền mua chuyển thẳng cho ngân hàng qua tài khoản phong toả (paydown at closing). Giá mua trừ toàn bộ dư nợ (nếu 1.200 tỷ là equity value). R&W về dư nợ, không có bảo đảm nào khác. Bồi hoàn mọi lãi phạt phát sinh trước đóng giao dịch.",
+      "owner": "Luật sư bên mua + finance-cfo + Ngân hàng cho vay"
+    },
+    {
+      "id": "L-04",
+      "domain": "Pháp lý",
+      "title": "Cơ cấu thanh toán 30% (360 tỷ) khi ký, không gắn điều kiện tiên quyết; 70% gắn với 'sang tên', một thủ tục không chứng minh gì",
+      "description": "Trả 360 tỷ ngay khi ký là chuyển rủi ro 100% sang User trước khi biết dự án có sạch không. 'Sang tên phần vốn góp' chỉ là đăng ký thay đổi tại cơ quan đăng ký kinh doanh. Thủ tục này không xác nhận tiền sử dụng đất, thế chấp, khách hàng, tiến độ hay tranh chấp. Nếu Bên bán không hoàn tất được (ngân hàng phản đối, kê biên, phần vốn góp bị cầm cố) hoặc chính Bên bán vỡ nợ, User chỉ còn quyền kiện đòi 360 tỷ, và quyền đó vô giá trị nếu Bên bán mất khả năng thanh toán. [ĐIỀU CHỈNH ĐIỂM của project-director (04_project_director.md mục 4): gốc K4×T5 = 20 → K5×T5 = 25. Lý do: Cùng rủi ro với F-02 (25). Cơ cấu 30/70 là dữ kiện duy nhất có thật (lời chào của Bên bán). Bên bán đã tiêu 90 tỷ tiền khách và đang nợ 300 tỷ, nên khả năng không thu hồi được 360 tỷ là gần chắc chắn]",
+      "evidence": "Cơ cấu thanh toán do Bên bán chào (outputs/DD_khu-dan-cu-thu-nghiem-a_20261205/00_cong_thong_tin.md); KHÔNG CÓ dự thảo SPA",
+      "legal_basis": "Bộ luật Dân sự 91/2015/QH13 (đặt cọc, hợp đồng có điều kiện, biện pháp bảo đảm) [CẦN XÁC MINH điều khoản]; Luật Doanh nghiệp 59/2020/QH14 (thời điểm xác lập quyền của người nhận chuyển nhượng phần vốn góp) [CẦN XÁC MINH]",
+      "likelihood": 5,
+      "impact": 5,
+      "worst_case": "User trả 360 tỷ. Sau đó ngân hàng từ chối chấp thuận, hoặc lộ ra quyết định kê biên, nên giao dịch không đóng được. Bên bán đã dùng tiền trả nợ khác và không còn tài sản để hoàn trả; tố tụng kéo dài 3–5 năm.",
+      "financial_exposure_vnd": 360000000000,
+      "mitigation": "Không trả bất kỳ khoản nào trước khi có Data Room đầy đủ và báo cáo thẩm định không còn rủi ro NGHIÊM TRỌNG chưa xử lý. Tái cấu trúc thanh toán theo các mốc pháp lý.",
+      "deal_protection": "Thay cơ cấu thành: đặt cọc tối đa 3–5% vào tài khoản ký quỹ (escrow) tại ngân hàng do User chọn, hoàn lại nếu CP không đạt. Thanh toán tại đóng giao dịch chỉ khi đạt toàn bộ CP (chấp thuận ngân hàng/giải chấp, xác nhận nghĩa vụ tài chính đất đai, xử lý 35 hợp đồng khách hàng, xác nhận không tranh chấp/kê biên). Giữ lại (holdback) 20–30% trong 24–36 tháng để đối trừ bồi hoàn. Bảo lãnh của công ty mẹ/cá nhân chủ sở hữu Bên bán. Quyền đơn phương chấm dứt và hoàn tiền nếu CP không đạt trước ngày dừng (long-stop date).",
+      "owner": "Luật sư bên mua + finance-cfo"
+    },
+    {
+      "id": "L-05",
+      "domain": "Pháp lý",
+      "title": "Tiến độ dự án có thể đã quá hạn cam kết: nguy cơ gia hạn có thu tiền, chấm dứt dự án, thu hồi đất",
+      "description": "Trên 5 ha mới có 40/120 căn liền kề hoàn thiện thô và khối thương mại mới xong móng + 3/9 tầng. Không có quyết định chấp thuận chủ trương đầu tư để đối chiếu tiến độ cam kết. Giả định bất lợi nhất: tiến độ đã quá hạn, đã điều chỉnh nhiều lần, ký quỹ bảo đảm thực hiện dự án chưa nộp hoặc đã bị tịch thu. Chậm đưa đất vào sử dụng có thể dẫn tới gia hạn có thu tiền, sau đó là thu hồi đất không bồi thường phần tiền đã đầu tư vào đất, hoặc chấm dứt hoạt động dự án.",
+      "evidence": "KHÔNG CÓ TÀI LIỆU (thiếu hồ sơ 1.1, 1.2; mức hoàn thành thi công chỉ là lời Bên bán)",
+      "legal_basis": "Luật Đất đai 31/2024/QH15 (thu hồi đất do không đưa đất vào sử dụng/chậm tiến độ; gia hạn) [CẦN XÁC MINH điều khoản và thời hạn]; Luật Đầu tư 61/2020/QH14 sửa đổi bởi 57/2024/QH15 (điều chỉnh tiến độ, ký quỹ, chấm dứt dự án) [CẦN XÁC MINH điều khoản]; NĐ 31/2021/NĐ-CP [CẦN XÁC MINH hiệu lực và văn bản thay thế]",
+      "likelihood": 4,
+      "impact": 5,
+      "worst_case": "Cơ quan có thẩm quyền ra quyết định chấm dứt dự án và thu hồi đất vì quá thời hạn gia hạn. User đã trả 1.200 tỷ cho một công ty không còn dự án.",
+      "financial_exposure_vnd": 1200000000000,
+      "mitigation": "Yêu cầu quyết định chủ trương đầu tư/chấp thuận nhà đầu tư cùng mọi lần điều chỉnh, chứng từ ký quỹ, các văn bản nhắc nhở/xử lý chậm tiến độ. Lập bảng tiến độ cam kết so với thực tế. Hỏi bằng văn bản cơ quan quản lý đầu tư (cơ quan kế thừa sau sắp xếp) về tình trạng dự án.",
+      "deal_protection": "CP: quyết định điều chỉnh tiến độ còn hiệu lực, đủ thời gian thực hiện phần còn lại (tối thiểu 36 tháng [GIẢ ĐỊNH]), không có quyết định/biên bản xử lý chậm tiến độ. R&W về tiến độ. Quyền rút lui và hoàn toàn bộ tiền nếu có quyết định thu hồi/chấm dứt dự án vì nguyên nhân trước đóng giao dịch. Bồi hoàn tiền gia hạn sử dụng đất phát sinh do chậm trễ trước đóng giao dịch.",
+      "owner": "Luật sư bên mua + project-director"
+    },
+    {
+      "id": "L-06",
+      "domain": "Pháp lý",
+      "title": "Kế thừa toàn bộ nghĩa vụ ẩn của công ty dự án (thuế, nhà thầu, vốn điều lệ chưa góp đủ, vi phạm hành chính, bảo đảm cho bên thứ ba)",
+      "description": "Mua 100% vốn góp nghĩa là User không chọn lọc được nghĩa vụ. Pháp nhân giữ nguyên mọi khoản nợ thuế (TNDN, GTGT, thuế đất), nợ nhà thầu thi công dở dang (40 căn thô, khối TM 3 tầng thường kéo theo công nợ và tranh chấp khối lượng), bảo lãnh hoặc bảo đảm công ty đã cấp cho nghĩa vụ của công ty mẹ/bên liên quan, quyết định xử phạt chưa thi hành. Thêm một bẫy: vốn điều lệ có thể chưa được góp đủ, và nghĩa vụ góp phần còn thiếu chuyển sang chủ sở hữu mới. Không có BCTC kiểm toán và quyết toán thuế nên không đo được.",
+      "evidence": "KHÔNG CÓ TÀI LIỆU (thiếu hồ sơ 1.13, 1.14, 3.1, 3.3, 3.5, 3.6)",
+      "legal_basis": "Luật Doanh nghiệp 59/2020/QH14 (nghĩa vụ góp vốn, trách nhiệm của chủ sở hữu/thành viên) [CẦN XÁC MINH điều khoản và bản sửa đổi mới nhất]; quy định quản lý thuế [CẦN XÁC MINH]; NĐ 210/2026/NĐ-CP và NĐ 37/2015, 50/2021 về hợp đồng xây dựng (hợp đồng cũ) [CẦN XÁC MINH hiệu lực/chuyển tiếp]",
+      "likelihood": 5,
+      "impact": 4,
+      "worst_case": "Sau đóng giao dịch, nhà thầu khởi kiện đòi nợ và giữ công trường; cơ quan thuế truy thu sau thanh tra; xuất hiện bảo lãnh công ty đã ký cho khoản vay của công ty mẹ Bên bán. Tổng nghĩa vụ ẩn chưa lượng hoá được, finance-cfo ước tính.",
+      "financial_exposure_vnd": 0,
+      "mitigation": "BCTC kiểm toán 3 năm và BCTC quản trị gần nhất; danh sách hợp đồng nhà thầu kèm công nợ và xác nhận đối chiếu của từng nhà thầu; xác nhận nghĩa vụ thuế; GCN ĐKDN, điều lệ, chứng từ góp vốn điều lệ; danh sách mọi bảo lãnh/bảo đảm công ty đã cấp. Thẩm định tài chính và thuế độc lập.",
+      "deal_protection": "Cơ chế giá locked-box hoặc completion accounts, trừ mọi khoản nợ (debt-like items). R&W đầy đủ (không có nợ ngoài BCTC, không bảo lãnh cho bên thứ ba, vốn điều lệ đã góp đủ). Bồi hoàn riêng cho thuế (tax indemnity) tối thiểu 5 năm. Holdback/escrow. Bảo lãnh của công ty mẹ Bên bán cho nghĩa vụ bồi hoàn.",
+      "owner": "finance-cfo (lượng hoá) + Luật sư bên mua (SPA)"
+    },
+    {
+      "id": "L-07",
+      "domain": "Pháp lý",
+      "title": "Chưa xác minh được Công ty TNHH Dự án Thử Nghiệm A là chủ thể đứng tên chủ trương đầu tư, quyết định giao đất, GCN; quyền của bên thứ ba qua hợp đồng hợp tác",
+      "description": "Bẫy kinh điển: chủ trương đầu tư hoặc quyết định giao đất cấp cho công ty mẹ hay một pháp nhân khác, còn 'công ty dự án' lập sau, chưa được điều chỉnh tên chủ đầu tư. Khi đó mua 100% vốn công ty dự án chỉ là mua một vỏ pháp nhân. Cũng có thể đã có hợp đồng hợp tác đầu tư/góp vốn với bên thứ ba có quyền chia sản phẩm hoặc chia lợi nhuận dự án. Ngoài ra chưa biết Bên bán có thật sự sở hữu 100% vốn góp không (có thể có thành viên khác, phần vốn bị tranh chấp hoặc ủy quyền nắm giữ hộ).",
+      "evidence": "KHÔNG CÓ TÀI LIỆU (thiếu hồ sơ 1.1, 1.2, 1.3, 1.13)",
+      "legal_basis": "Luật Đầu tư 61/2020/QH14 sửa đổi bởi 57/2024/QH15 (nhà đầu tư/tổ chức kinh tế thực hiện dự án) [CẦN XÁC MINH]; Luật Đất đai 31/2024/QH15 (người sử dụng đất) [CẦN XÁC MINH]; Luật Doanh nghiệp 59/2020/QH14 (sổ đăng ký thành viên, xác lập quyền sở hữu phần vốn góp) [CẦN XÁC MINH]",
+      "likelihood": 3,
+      "impact": 5,
+      "worst_case": "User mua 100% vốn một công ty không đứng tên dự án/đất. Bên thứ ba có hợp đồng hợp tác đòi 30–50% sản phẩm. Muốn có dự án thật phải làm thủ tục chuyển nhượng dự án, và User chưa chắc đủ điều kiện.",
+      "financial_exposure_vnd": 1200000000000,
+      "mitigation": "Đối chiếu tên, mã số doanh nghiệp, diện tích, ranh giới trên chủ trương đầu tư, quyết định giao đất, GCN, GPXD. Lấy trích lục thông tin doanh nghiệp từ Cổng đăng ký doanh nghiệp. Yêu cầu danh sách mọi hợp đồng hợp tác/BCC/góp vốn với đối tác.",
+      "deal_protection": "CP: chứng cứ thống nhất chủ thể trên mọi văn bản. R&W: Bên bán là chủ sở hữu hợp pháp duy nhất 100% vốn góp, không cầm cố/ủy quyền/tranh chấp; không có hợp đồng hợp tác nào trao quyền đối với dự án cho bên thứ ba. Quyền rút lui và hoàn tiền kèm phạt nếu sai.",
+      "owner": "Luật sư bên mua"
+    },
+    {
+      "id": "L-08",
+      "domain": "Pháp lý",
+      "title": "Chưa loại trừ tranh chấp, kê biên, phong toả, kết luận thanh tra, vụ án hình sự, trái phiếu bảo đảm bằng dự án",
+      "description": "Không có danh sách vụ kiện, quyết định kê biên, kết luận thanh tra/kiểm toán, hay thông tin về trái phiếu. Bên bán đã huy động vốn khách hàng qua hợp đồng góp vốn (L-01) và đang vay 300 tỷ (L-03). Đây là hồ sơ điển hình của doanh nghiệp căng thẳng dòng tiền, nên rủi ro có đơn tố giác, thanh tra hoặc trái phiếu chậm trả là đáng kể. Dự án cũng có thể nằm trong danh sách dự án vướng mắc đang rà soát của địa phương. [ĐIỀU CHỈNH ĐIỂM của project-director (04_project_director.md mục 4): gốc K3×T5 = 15 → K4×T5 = 20. Lý do: Khe hở số 12: nếu tiền SDĐ chưa nộp thì khoảng 280 tỷ không giải trình được. Cộng với hợp đồng góp vốn, đây là mô thức điển hình dẫn tới tố giác và kê biên]",
+      "evidence": "KHÔNG CÓ TÀI LIỆU (thiếu hồ sơ 1.10, 3.6)",
+      "legal_basis": "Bộ luật Tố tụng hình sự/dân sự (biện pháp kê biên, khẩn cấp tạm thời) [CẦN XÁC MINH]; quy định về trái phiếu doanh nghiệp [CẦN XÁC MINH số hiệu]",
+      "likelihood": 4,
+      "impact": 5,
+      "worst_case": "Sau khi User trả tiền, cơ quan điều tra kê biên QSDĐ dự án trong vụ án liên quan lãnh đạo Bên bán. Dự án bị phong toả nhiều năm, tài sản có thể bị xử lý để bồi thường cho bị hại.",
+      "financial_exposure_vnd": 1200000000000,
+      "mitigation": "Tra cứu tại toà án, trọng tài, cơ quan thi hành án, văn phòng đăng ký đất đai (ghi chú ngăn chặn), cổng thông tin trái phiếu. Tìm kiếm thông tin công khai về người đại diện/thành viên. Yêu cầu Bên bán cam kết bằng văn bản. Hỏi bằng văn bản cơ quan địa phương về tình trạng thanh tra.",
+      "deal_protection": "CP: xác nhận không có biện pháp ngăn chặn tại văn phòng đăng ký đất đai và cơ quan thi hành án ngay trước đóng giao dịch (bring-down). R&W về không tranh chấp, không thanh tra, không trái phiếu. Điều khoản thay đổi bất lợi trọng yếu (MAC) cho phép rút lui. Bồi hoàn không trần cho các vấn đề phát sinh từ hành vi trước đóng giao dịch.",
+      "owner": "Luật sư bên mua"
+    },
+    {
+      "id": "L-09",
+      "domain": "Pháp lý",
+      "title": "Giải phóng mặt bằng 5 ha chưa xác minh: hộ chưa bàn giao, khiếu kiện bồi thường, đất công xen kẹt",
+      "description": "Không có phương án bồi thường được duyệt, danh sách hộ đã/chưa bàn giao, khiếu nại. Dự án mới xây một phần, nên phần đất chưa thi công có thể chưa sạch. Đất công xen kẹt chưa được giao thì không đủ điều kiện cấp GCN cho toàn bộ.",
+      "evidence": "KHÔNG CÓ TÀI LIỆU (thiếu hồ sơ 1.5)",
+      "legal_basis": "Luật Đất đai 31/2024/QH15 (bồi thường, hỗ trợ, tái định cư; quản lý đất công xen kẹt) [CẦN XÁC MINH điều khoản]",
+      "likelihood": 3,
+      "impact": 4,
+      "worst_case": "Một phần diện tích chưa giải phóng làm đứt hạ tầng; khiếu kiện kéo dài, phải bồi thường bổ sung theo giá mới; không cấp được GCN cho các lô bị ảnh hưởng.",
+      "financial_exposure_vnd": 0,
+      "mitigation": "Yêu cầu hồ sơ GPMB đầy đủ, biên bản bàn giao mặt bằng, xác nhận của UBND cấp xã (sau sắp xếp 2 cấp) về tình trạng khiếu nại. Khảo sát hiện trạng thực địa.",
+      "deal_protection": "CP: biên bản bàn giao 100% mặt bằng. R&W. Bồi hoàn chi phí bồi thường bổ sung. Escrow riêng nếu còn hộ chưa bàn giao.",
+      "owner": "Luật sư bên mua + construction-qc (khảo sát hiện trạng)"
+    },
+    {
+      "id": "L-10",
+      "domain": "Pháp lý",
+      "title": "Quy hoạch 1/500, nghĩa vụ quỹ đất nhà ở xã hội và hạ tầng bàn giao Nhà nước chưa xác minh; nguy cơ định giá theo phương án chưa duyệt",
+      "description": "Không có quyết định phê duyệt quy hoạch chi tiết 1/500 hay tổng mặt bằng. Không biết cơ cấu 120 căn + khối TM 9 tầng có khớp quy hoạch được duyệt không, hay là phương án 'đang xin điều chỉnh'. Dự án nhà ở thương mại 5 ha có thể phải dành quỹ đất NOXH hoặc nộp tiền thay thế, tuỳ quy định địa phương. Cũng có thể có cam kết xây và bàn giao hạ tầng kỹ thuật/xã hội cho Nhà nước.",
+      "evidence": "KHÔNG CÓ TÀI LIỆU (thiếu hồ sơ 1.6, 1.11)",
+      "legal_basis": "Luật Quy hoạch đô thị và nông thôn 47/2024/QH15 [CẦN XÁC MINH hiệu lực và điều khoản]; Luật Nhà ở 27/2023/QH15 và NĐ 100/2024/NĐ-CP (nghĩa vụ quỹ đất NOXH, ngưỡng áp dụng) [CẦN XÁC MINH]; Luật Xây dựng 135/2025/QH15 (chuyển tiếp) [CẦN XÁC MINH]",
+      "likelihood": 3,
+      "impact": 4,
+      "worst_case": "Giá 1.200 tỷ dựa trên phương án quy hoạch chưa duyệt (thêm tầng/mật độ). Phải dành quỹ đất NOXH hoặc nộp tiền thay thế (giả định minh hoạ ~20% × 25.000 m² × 15 triệu/m² ≈ 75 tỷ [GIẢ ĐỊNH]), cộng chi phí xây hạ tầng bàn giao.",
+      "financial_exposure_vnd": 75000000000,
+      "mitigation": "Yêu cầu quyết định 1/500 kèm bản vẽ, mọi điều chỉnh, hồ sơ đang trình. Đối chiếu chỉ tiêu quy hoạch với số căn, số tầng, mật độ thực tế và với phương án kinh doanh dùng để định giá. Yêu cầu văn bản xác định nghĩa vụ NOXH và hạ tầng.",
+      "deal_protection": "Định giá CHỈ theo quy hoạch đã duyệt. Phần giá trị phụ thuộc điều chỉnh quy hoạch chỉ trả dưới dạng earn-out khi có quyết định phê duyệt. R&W về nghĩa vụ NOXH/hạ tầng; bồi hoàn nếu phát sinh.",
+      "owner": "Luật sư bên mua + finance-cfo"
+    },
+    {
+      "id": "L-11",
+      "domain": "Pháp lý",
+      "title": "GPXD, thẩm định thiết kế, thẩm duyệt PCCC chưa xác minh; chuyển tiếp sang Luật Xây dựng 135/2025/QH15; nguy cơ sai phép khối TM",
+      "description": "Không có GPXD, văn bản thẩm định thiết kế, thẩm duyệt PCCC, thông báo khởi công, biên bản nghiệm thu. Khối TM 9 tầng thuộc diện phải thẩm duyệt thiết kế PCCC [CẦN XÁC MINH ngưỡng theo Luật PCCC&CNCH 55/2024/QH15 và văn bản hướng dẫn]. Từ 01/07/2026 Luật XD 135/2025/QH15 thay thế Luật 50/2014 và 62/2020. GPXD hoặc thiết kế duyệt theo luật cũ, nếu cần điều chỉnh (đổi chủ sở hữu thường kéo theo đổi thiết kế), phải làm theo luật mới và bộ nghị định 2026. Nếu đã xây sai phép, vượt tầng, vượt mật độ thì có nguy cơ bị phạt và buộc tháo dỡ. [ĐIỀU CHỈNH ĐIỂM của project-director (04_project_director.md mục 4): gốc K3×T4 = 12 → K4×T4 = 16. Lý do: Thống nhất với C-06 (16). Dừng thi công dài, đổi chủ sở hữu và chuyển tiếp Luật XD 135/2025 làm khả năng phải điều chỉnh GPXD/thiết kế cao]",
+      "evidence": "KHÔNG CÓ TÀI LIỆU (thiếu hồ sơ 2.2, 2.3, 2.4, 2.6, 1.14)",
+      "legal_basis": "Luật Xây dựng 135/2025/QH15 (HL 01/07/2026), điều khoản chuyển tiếp [CẦN XÁC MINH điều khoản]; NĐ 217/2026/NĐ-CP [CẦN XÁC MINH hiệu lực]; Luật PCCC&CNCH 55/2024/QH15 [CẦN XÁC MINH]; NĐ 16/2022/NĐ-CP xử phạt VPHC xây dựng hoặc văn bản thay thế [CẦN XÁC MINH còn hiệu lực]. Nguồn: knowledge_base/01_legal_laws/gxd_dau_tu_xay_dung_framework.md mục 1, 2, 3 (bản đồ, chưa toàn văn)",
+      "likelihood": 4,
+      "impact": 4,
+      "worst_case": "Khối TM thi công không có thẩm duyệt PCCC hoặc sai GPXD. Bị đình chỉ thi công, phạt, buộc tháo dỡ phần sai phạm. Không nghiệm thu PCCC được nên không đưa vào sử dụng/kinh doanh được.",
+      "financial_exposure_vnd": 0,
+      "mitigation": "Yêu cầu bộ hồ sơ kỹ thuật pháp lý 2.2–2.6. Construction-QC đối chiếu hiện trạng với GPXD và thiết kế PCCC. Luật sư xác định thủ tục nào còn dở phải làm theo luật mới.",
+      "deal_protection": "CP: GPXD còn hiệu lực và thẩm duyệt PCCC phù hợp hiện trạng; không có biên bản vi phạm. R&W. Bồi hoàn chi phí khắc phục, phạt, tháo dỡ. Escrow theo ước tính của construction-qc.",
+      "owner": "construction-qc (lượng hoá) + Luật sư bên mua"
+    },
+    {
+      "id": "L-12",
+      "domain": "Pháp lý",
+      "title": "Dự án chưa chứng minh đủ điều kiện bán nhà hình thành trong tương lai; 80 căn còn lại và khối TM chưa thể thu tiền hợp pháp",
+      "description": "Không có văn bản Sở Xây dựng xác nhận đủ điều kiện bán, không có hợp đồng bảo lãnh. Đủ điều kiện thường đòi hỏi: đã có GCN/QSDĐ, đã nghiệm thu móng, có bảo lãnh ngân hàng, đã giải chấp hoặc có chấp thuận của ngân hàng nhận thế chấp [CẦN XÁC MINH]. Khi QSDĐ đang thế chấp (L-03), tiền sử dụng đất chưa rõ (L-02) và 35 hợp đồng góp vốn tồn đọng (L-01), lịch mở bán là ẩn số. Dòng tiền bán hàng User kỳ vọng có thể chưa thu được trong nhiều tháng. [ĐIỀU CHỈNH ĐIỂM của project-director (04_project_director.md mục 4): gốc K4×T3 = 12 → K4×T4 = 16. Lý do: Theo lịch thực tế, mở bán chậm ≥ 9–12 tháng, mất khoảng 95 tỷ giá trị (≈ 46% giá trị cơ sở thực tế), cộng peak funding > 2.100 tỷ ở giá chào. Tác động 3 là đánh giá thấp]",
+      "evidence": "KHÔNG CÓ TÀI LIỆU (thiếu hồ sơ 1.9)",
+      "legal_basis": "Luật Kinh doanh BĐS 29/2023/QH15 (điều kiện kinh doanh nhà ở hình thành trong tương lai, bảo lãnh) [CẦN XÁC MINH điều khoản]; Luật Nhà ở 27/2023/QH15 [CẦN XÁC MINH]",
+      "likelihood": 4,
+      "impact": 4,
+      "worst_case": "User phải tự tài trợ toàn bộ chi phí hoàn thiện (cost-to-complete) và trả nợ vay 12–24 tháng mà không được thu đồng nào từ khách hàng. Nếu thu trước khi đủ điều kiện, User lặp lại đúng vi phạm của Bên bán.",
+      "financial_exposure_vnd": 0,
+      "mitigation": "Yêu cầu văn bản Sở Xây dựng và hợp đồng bảo lãnh (nếu có). Lập lộ trình đủ điều kiện bán với mốc pháp lý cụ thể. Finance-cfo chạy kịch bản không có doanh thu 18–24 tháng.",
+      "deal_protection": "Định giá theo lịch đủ điều kiện bán thực tế, không theo kỳ vọng của Bên bán. R&W là chưa ký hợp đồng mua bán/đặt cọc nào ngoài danh sách khai báo. Phạt hoặc điều chỉnh giá nếu ngày đủ điều kiện bán trễ quá mốc cam kết vì nguyên nhân trước đóng giao dịch.",
+      "owner": "finance-cfo + Luật sư bên mua"
+    },
+    {
+      "id": "L-13",
+      "domain": "Pháp lý",
+      "title": "Thủ tục chuyển nhượng 100% phần vốn góp: loại hình TNHH, quyền ưu tiên, điều lệ, chấp thuận nội bộ, yếu tố nước ngoài, quy định đất đai về chuyển nhượng vốn",
+      "description": "Chưa có GCN ĐKDN và điều lệ nên chưa biết công ty là TNHH một thành viên hay hai thành viên trở lên. Nếu có nhiều thành viên thì có quyền ưu tiên mua của thành viên khác và cần chấp thuận theo điều lệ. Nếu User có vốn nước ngoài, có thể phải đăng ký góp vốn/mua phần vốn góp theo Luật Đầu tư. Cũng cần xác minh pháp luật đất đai hiện hành có đặt điều kiện hay nghĩa vụ khi tổ chức kinh tế đang sử dụng đất dự án chuyển nhượng vốn, và cơ quan nhà nước có coi đây là chuyển nhượng dự án trá hình không.",
+      "evidence": "KHÔNG CÓ TÀI LIỆU (thiếu hồ sơ 1.13)",
+      "legal_basis": "Luật Doanh nghiệp 59/2020/QH14 (chuyển nhượng phần vốn góp công ty TNHH) [CẦN XÁC MINH điều khoản và bản sửa đổi]; Luật Đầu tư 61/2020/QH14 sửa đổi 57/2024/QH15 (góp vốn, mua phần vốn góp của nhà đầu tư nước ngoài) [CẦN XÁC MINH]; Luật Đất đai 31/2024/QH15 [CẦN XÁC MINH có quy định liên quan chuyển nhượng vốn hay không]; Luật KD BĐS 29/2023/QH15 (ranh giới với chuyển nhượng dự án) [CẦN XÁC MINH]",
+      "likelihood": 3,
+      "impact": 3,
+      "worst_case": "Thành viên khác phản đối hoặc thực hiện quyền ưu tiên; việc sang tên bị cơ quan đăng ký kinh doanh từ chối hoặc bị khởi kiện huỷ. User đã trả 30% mà giao dịch không hoàn tất.",
+      "financial_exposure_vnd": 0,
+      "mitigation": "Yêu cầu GCN ĐKDN, điều lệ, sổ đăng ký thành viên, nghị quyết/quyết định chấp thuận giao dịch, văn bản từ bỏ quyền ưu tiên. Xác định cơ cấu sở hữu của User (có yếu tố nước ngoài không).",
+      "deal_protection": "CP: văn bản từ bỏ quyền ưu tiên và nghị quyết chấp thuận hợp lệ; hoàn tất thủ tục đăng ký đầu tư (nếu có). R&W về quyền sở hữu và thẩm quyền ký kết.",
+      "owner": "Luật sư bên mua"
+    },
+    {
+      "id": "L-14",
+      "domain": "Pháp lý",
+      "title": "Năng lực pháp lý của User nếu phải chuyển sang phương án chuyển nhượng dự án, hoặc duy trì điều kiện chủ đầu tư sau khi mua",
+      "description": "Nếu L-07 cho thấy công ty dự án không đứng tên dự án, hoặc cơ quan nhà nước yêu cầu thủ tục chuyển nhượng dự án, bên nhận phải có quyết định cho phép chuyển nhượng, đủ điều kiện kinh doanh BĐS và đủ vốn chủ sở hữu tối thiểu theo quy mô dự án. User chưa từng làm BĐS. Ngay cả khi mua vốn góp, công ty dự án sau giao dịch vẫn phải duy trì điều kiện vốn chủ sở hữu của chủ đầu tư [CẦN XÁC MINH], trong khi lỗ lũy kế và nợ có thể đã bào mòn vốn. [ĐIỀU CHỈNH ĐIỂM của project-director (04_project_director.md mục 4): gốc K3×T3 = 9 → K3×T4 = 12. Lý do: User không đủ vốn chủ thì phương án bù đắp là liên doanh hoặc bơm vốn: pha loãng và chậm 6–12 tháng. Tác động lớn hơn mức 3]",
+      "evidence": "KHÔNG CÓ TÀI LIỆU về năng lực tài chính của User và vốn chủ sở hữu của công ty dự án",
+      "legal_basis": "Luật Kinh doanh BĐS 29/2023/QH15 (chuyển nhượng dự án, điều kiện bên nhận, vốn chủ sở hữu tối thiểu) [CẦN XÁC MINH điều khoản và tỷ lệ]; NĐ 96/2024/NĐ-CP [CẦN XÁC MINH]; Luật Đất đai 31/2024/QH15 và NĐ 102/2024/NĐ-CP (điều kiện nhà đầu tư được giao/cho thuê đất, vốn chủ sở hữu) [CẦN XÁC MINH tỷ lệ]",
+      "likelihood": 3,
+      "impact": 4,
+      "worst_case": "User không đủ vốn chủ sở hữu tối thiểu, nên không được chấp thuận làm chủ đầu tư hoặc nhận chuyển nhượng. Phải bơm thêm vốn ngoài kế hoạch hoặc liên doanh với bên có năng lực.",
+      "financial_exposure_vnd": 0,
+      "mitigation": "Xác định tổng vốn đầu tư dự án theo chủ trương được duyệt; tính vốn chủ sở hữu tối thiểu sau khi tra toàn văn luật; đối chiếu với BCTC của User và của công ty dự án sau giao dịch.",
+      "deal_protection": "Không có điều khoản SPA nào thay được năng lực của User. Điều kiện nội bộ của User: chứng minh nguồn vốn trước khi ký. Cân nhắc đối tác phát triển có kinh nghiệm.",
+      "owner": "User + project-director + finance-cfo"
+    },
+    {
+      "id": "L-15",
+      "domain": "Pháp lý",
+      "title": "Thẩm quyền cơ quan cấp phép có thể đã thay đổi (chính quyền 2 cấp và sắp xếp tỉnh từ 01/07/2025)",
+      "description": "Các văn bản dự án (chủ trương, giao đất, GPXD, 1/500) nhiều khả năng do cơ quan cấp tỉnh/huyện cũ ban hành. Sau 01/07/2025, cấp huyện bị bỏ và tỉnh có thể đã sáp nhập, nên mọi thủ tục điều chỉnh, gia hạn, xác nhận phải nộp tại cơ quan kế thừa. Cần đối chiếu văn bản cũ có còn được cơ quan mới thừa nhận không. Hồ sơ lưu trữ có thể thất lạc trong quá trình chuyển giao.",
+      "evidence": "KHÔNG CÓ TÀI LIỆU; knowledge_base/01_legal_laws/gxd_dau_tu_xay_dung_framework.md mục 1.3 (nguồn NỀN, CẦN XÁC MINH)",
+      "legal_basis": "Văn bản về tổ chức chính quyền địa phương 2 cấp và sắp xếp đơn vị hành chính cấp tỉnh [CẦN XÁC MINH số hiệu và điều khoản chuyển tiếp thẩm quyền]",
+      "likelihood": 4,
+      "impact": 2,
+      "worst_case": "Mỗi thủ tục (điều chỉnh tiến độ, xác nhận đủ điều kiện bán, cấp GCN) chậm thêm 3–6 tháng vì xác định thẩm quyền và tìm lại hồ sơ, kéo theo chi phí lãi vay.",
+      "financial_exposure_vnd": 0,
+      "mitigation": "Lập bảng 'văn bản gốc, cơ quan ban hành cũ, cơ quan kế thừa hiện nay'. Liên hệ cơ quan kế thừa để xác nhận hồ sơ lưu trữ.",
+      "deal_protection": "Long-stop date đủ dài cho các CP cần cơ quan nhà nước; nghĩa vụ hợp tác của Bên bán sau đóng giao dịch.",
+      "owner": "Luật sư bên mua"
+    },
+    {
+      "id": "C-01",
+      "domain": "Kỹ thuật",
+      "title": "Không có bất kỳ hồ sơ kỹ thuật, thí nghiệm hay nghiệm thu nào cho phần đã thi công",
+      "description": "Thiếu toàn bộ hồ sơ 2.1–2.6 (khảo sát địa chất, thiết kế được thẩm định, GPXD, thẩm duyệt PCCC, thí nghiệm cọc, nghiệm thu và thí nghiệm vật liệu). Phần đã thi công (móng + 3 tầng TM, 40 căn thô) không chứng minh được là đạt chất lượng, không được cơ quan chuyên môn chấp thuận kết quả nghiệm thu. Nếu không bổ sung được thì không thể nghiệm thu hoàn thành, không bàn giao được cho khách hàng. Bên mua chưa có kinh nghiệm sẽ trả tiền cho 'phần đã xây' như một tài sản, trong khi về kỹ thuật nó là một ẩn số.",
+      "evidence": "KHÔNG CÓ TÀI LIỆU (project_data/ có 0 file; knowledge_base/INDEX.md mục Khoảng trống hồ sơ)",
+      "legal_basis": "NĐ 207/2026/NĐ-CP về quản lý chất lượng, thi công và bảo trì (theo danh mục GXD, có thể thay NĐ 06/2021/NĐ-CP) [CẦN XÁC MINH hiệu lực và điều khoản chuyển tiếp]; NĐ 62/2016/NĐ-CP về thí nghiệm chuyên ngành, kiểm định [CẦN XÁC MINH]; Luật Xây dựng 135/2025/QH15, HL 01/07/2026 (knowledge_base/01_legal_laws/gxd_dau_tu_xay_dung_framework.md mục 2) [CẦN XÁC MINH điều khoản cụ thể]",
+      "likelihood": 5,
+      "impact": 5,
+      "worst_case": "Kiểm định cho thấy bê tông không đạt mác, cọc không đạt sức chịu tải. Cơ quan chuyên môn không chấp thuận nghiệm thu. Phải phá dỡ toàn bộ kết cấu TM, gia cố 30% giá trị phần thô liền kề. Toàn bộ khoảng 108 tỷ giá trị 'đã thi công' trở thành chi phí, cộng thêm chi phí phá dỡ.",
+      "financial_exposure_vnd": 120000000000,
+      "mitigation": "Yêu cầu Bên bán nộp đủ hồ sơ 2.1–2.7 trong 15 ngày. Song song thuê đơn vị kiểm định độc lập có năng lực phù hợp: khoan lõi, siêu âm, súng bật nẩy, dò cốt thép và đo ăn mòn, PDA hoặc nén tĩnh bổ sung cho cọc TM. Đo đạc khối lượng thực tế.",
+      "deal_protection": "CP (điều kiện tiên quyết) trước khi ký: báo cáo kiểm định độc lập đạt. Chi phí kiểm định do Bên bán chịu hoặc trừ vào giá. Bên bán cam đoan và bảo đảm (R&W) về chất lượng phần đã thi công, bồi hoàn 100% chi phí gia cố/làm lại phát sinh trong 24 tháng. Escrow kỹ thuật tối thiểu 183 tỷ (chênh CTC Xấu − Cơ sở). Quyền rút lui không phạt nếu kiểm định không đạt.",
+      "owner": "User (Ban QLDA thuê ngoài) + đơn vị kiểm định độc lập; Bên bán cung cấp hồ sơ"
+    },
+    {
+      "id": "C-02",
+      "domain": "Kỹ thuật",
+      "title": "Cost-to-complete thực tế 639–1.108 tỷ, ngang 53–92% giá chào; dự án mới hoàn thành khoảng 5–17% theo giá trị",
+      "description": "40/120 căn thô và 3/9 tầng TM nghe như '1/3 dự án', nhưng theo giá trị xây dựng mới khoảng 16,5% (Cơ sở), có thể chỉ khoảng 5% (Xấu nhất). Phần còn lại gồm 80 căn xây mới, toàn bộ hoàn thiện, MEP, mặt dựng, thang máy, PCCC khối TM, hạ tầng kỹ thuật 5 ha, đấu nối ngoài hàng rào. Đây không phải 'chỉ còn hoàn thiện'. [project-director (04 mục 4): điểm giữ 25 (5×5); Hội đồng chấp nhận C2C của QC (639 / 822 / 1.108 tỷ) làm số chuẩn.]",
+      "evidence": "KHÔNG CÓ TÀI LIỆU. Ước tính của construction-qc dựa trên thông tin User nêu và đơn giá giả định [CẦN XÁC MINH], xem mục 5",
+      "legal_basis": "NĐ 206/2026/NĐ-CP về quản lý chi phí ĐTXD; Thông tư BXD 36/2026, 37/2026, 38/2026 về chi phí, định mức (chỉ thấy trong menu GXD) [CẦN XÁC MINH]. KB không có suất vốn đầu tư.",
+      "likelihood": 5,
+      "impact": 5,
+      "worst_case": "Tổng vốn thực cần = 1.200 tỷ giá mua + 1.108 tỷ CTC + nợ vay 300 tỷ + chi phí chậm trễ. Tổng khoảng 2.600 tỷ trở lên cho dự án mà User định giá quanh 1.200 tỷ. Thiếu vốn giữa chừng thì dự án lại dừng lần thứ hai.",
+      "financial_exposure_vnd": 469300000000,
+      "mitigation": "Thuê đơn vị tư vấn giá độc lập thẩm tra CTC trên cơ sở đo đạc khối lượng thực tế và thiết kế được duyệt. CFO đưa CTC kịch bản Xấu (822 tỷ) vào mô hình định giá.",
+      "deal_protection": "Giá mua điều chỉnh theo CTC đã thẩm tra (cơ chế giảm giá theo công thức). Thanh toán gắn mốc kỹ thuật, không trả 30% khi ký. Đề xuất ≤5% đặt cọc vào escrow, phần còn lại sau CP kỹ thuật và pháp lý.",
+      "owner": "User + tư vấn giá độc lập + finance-cfo"
+    },
+    {
+      "id": "C-03",
+      "domain": "Kỹ thuật",
+      "title": "Móng/cọc khối TM 9 tầng không có thí nghiệm cọc, không chứng minh được sức chịu tải cho 9 tầng",
+      "description": "Không có biên bản nén tĩnh, PDA, siêu âm hay biến dạng nhỏ, không có khảo sát địa chất. Không biết móng được thiết kế cho mấy tầng (thực tế từng có dự án làm móng theo phương án thấp tầng hơn rồi 'nâng tầng'). Cọc lỗi nếu có thì không biết đã xử lý ra sao. Đây là rủi ro không sửa rẻ được: sai móng thì phải gia cố cọc bổ sung trong không gian chật, hoặc phá dỡ.",
+      "evidence": "KHÔNG CÓ TÀI LIỆU (thiếu 2.1, 2.2, 2.5, 2.8)",
+      "legal_basis": "TCVN về thử tĩnh cọc, thử động biến dạng lớn (PDA), siêu âm cọc khoan nhồi [CẦN XÁC MINH số hiệu, phiên bản; KB 02_technical_standards trống]; NĐ 207/2026/NĐ-CP [CẦN XÁC MINH]",
+      "likelihood": 4,
+      "impact": 5,
+      "worst_case": "PDA/nén tĩnh bổ sung không đạt tải thiết kế. Phải phá dỡ 3 tầng, làm lại móng và cọc. Chi phí thêm khoảng 82 tỷ so với Cơ sở (gồm phá dỡ, vận chuyển 8 tỷ, móng cọc làm lại 25 tỷ, kết cấu 3 tầng làm lại). Chậm 9–12 tháng, chịu lãi vay thêm khoảng 22–30 tỷ.",
+      "financial_exposure_vnd": 85000000000,
+      "mitigation": "Thí nghiệm PDA trên số cọc đủ đại diện, và nén tĩnh nếu tiếp cận được. Khoan lõi đài móng và cột tầng 1–3. Kiểm tra bản vẽ kết cấu móng đối chiếu tải 9 tầng (thẩm tra thiết kế độc lập).",
+      "deal_protection": "CP: kết quả thí nghiệm cọc đạt tải thiết kế cho 9 tầng. Bồi hoàn chuyên biệt (specific indemnity) cho khuyết tật móng/cọc TM, không giới hạn mức trần, thời hạn tối thiểu 5 năm. Escrow riêng 85 tỷ.",
+      "owner": "Đơn vị kiểm định độc lập + tư vấn thẩm tra kết cấu"
+    },
+    {
+      "id": "C-04",
+      "domain": "Kỹ thuật",
+      "title": "Nhà thầu cũ: công nợ, chiếm giữ công trường/hồ sơ, bảo lãnh hết hạn, không ai chịu trách nhiệm chất lượng phần cũ",
+      "description": "Không có danh sách hợp đồng thi công, giá trị nghiệm thu, đã thanh toán, còn nợ (3.3). Dự án dừng thi công thì gần như chắc có nợ nhà thầu. Nhà thầu có thể giữ hồ sơ hoàn công và nhật ký (đúng những thứ C-01 cần) để đòi nợ, hoặc không bàn giao mặt bằng. Bảo lãnh thực hiện/bảo hành nhiều khả năng đã hết hạn. Nhà thầu mới sẽ từ chối bảo hành phần đã thi công.",
+      "evidence": "KHÔNG CÓ TÀI LIỆU (thiếu 3.3, 2.7, 3.9)",
+      "legal_basis": "NĐ 210/2026/NĐ-CP về hợp đồng xây dựng; NĐ 37/2015/NĐ-CP + 50/2021/NĐ-CP cho hợp đồng ký trước [CẦN XÁC MINH]; Bộ luật Dân sự 91/2015/QH13 [CẦN XÁC MINH]",
+      "likelihood": 4,
+      "impact": 4,
+      "worst_case": "Giả định công nợ nhà thầu còn khoảng 50% giá trị đã thi công (khoảng 54 tỷ), cộng chi phí tranh chấp/trọng tài. Tổng khoảng 60 tỷ. Công trường bị phong toả 6 tháng trở lên. Hồ sơ không lấy lại được, nên phải kiểm định lại toàn bộ (C-01). Vì mua 100% phần vốn góp, công ty dự án vẫn là bên nợ: User kế thừa nguyên khoản nợ này.",
+      "financial_exposure_vnd": 60000000000,
+      "mitigation": "Bên bán cung cấp 3.3, kèm xác nhận đối chiếu công nợ có chữ ký của từng nhà thầu. Lập biên bản thanh lý hợp đồng, bàn giao mặt bằng và hồ sơ trước closing. Kiểm tra hiện trường xem nhà thầu có đang chiếm giữ không.",
+      "deal_protection": "CP: thanh lý toàn bộ hợp đồng thi công, nhà thầu xác nhận không còn khiếu nại, bàn giao đủ hồ sơ hoàn công/nhật ký. Nợ nhà thầu trừ thẳng vào giá hoặc trả từ escrow. Bồi hoàn cho mọi khiếu nại nhà thầu phát sinh từ trước closing.",
+      "owner": "Bên bán (thanh lý) + legal-advisor + finance-cfo"
+    },
+    {
+      "id": "C-05",
+      "domain": "Kỹ thuật",
+      "title": "PCCC và nghiệm thu đưa vào sử dụng khối TM: không có thẩm duyệt; nguy cơ phải thiết kế lại theo quy chuẩn mới",
+      "description": "Không có văn bản thẩm duyệt thiết kế PCCC (2.4). Không biết thẩm duyệt (nếu có) theo phiên bản QCVN 06 nào. Nếu được duyệt theo phiên bản cũ mà nay phải điều chỉnh thiết kế, các yêu cầu về thang thoát nạn, khoang cháy, tăng áp, sprinkler có thể ảnh hưởng cả kết cấu đã đổ. PCCC, thang máy (kiểm định), điện và môi trường (XLNT) là các 'điểm nghẽn': thiếu một thứ là không đưa vào sử dụng được, không cấp được GCN cho khách hàng.",
+      "evidence": "KHÔNG CÓ TÀI LIỆU (thiếu 2.4, 1.12)",
+      "legal_basis": "Luật PCCC và CNCH 55/2024/QH15 [CẦN XÁC MINH]; NĐ 136/2020/NĐ-CP, 50/2024/NĐ-CP [CẦN XÁC MINH, có thể đã bị thay]; QCVN 06:2022/BXD + sửa đổi 1:2023 (chỉ có trong bản đồ KB mục 4, chưa có toàn văn) [CẦN XÁC MINH]; QCVN 10:2025/BCA [CẦN XÁC MINH]",
+      "likelihood": 4,
+      "impact": 4,
+      "worst_case": "Thiết kế PCCC phải làm lại. Bổ sung thang thoát nạn hoặc sửa kết cấu 3 tầng đã đổ. Thêm hệ thống khoảng 25 tỷ, chậm thẩm duyệt và nghiệm thu 6–9 tháng. Khối TM không được đưa vào sử dụng.",
+      "financial_exposure_vnd": 25000000000,
+      "mitigation": "Bên bán nộp văn bản thẩm duyệt PCCC. Tư vấn PCCC độc lập rà soát thiết kế so với quy chuẩn hiện hành và thiết kế kết cấu đã thi công. Lập danh mục điều kiện nghiệm thu chuyên ngành (PCCC, thang máy, điện, môi trường).",
+      "deal_protection": "CP: có văn bản thẩm duyệt PCCC hợp lệ cho thiết kế hiện tại. Bồi hoàn chi phí điều chỉnh thiết kế/thi công do thiếu sót PCCC từ trước closing. Giảm giá nếu phải thiết kế lại.",
+      "owner": "Tư vấn PCCC độc lập + legal-advisor (hiệu lực văn bản)"
+    },
+    {
+      "id": "C-06",
+      "domain": "Kỹ thuật",
+      "title": "GPXD và thiết kế: không rõ có phép, có thi công sai phép, có hết hạn do dừng thi công không; chuyển tiếp sang Luật XD 135/2025",
+      "description": "Không có GPXD (2.3), thiết kế cơ sở và văn bản thẩm định (2.2). Không kiểm tra được TM 9 tầng có khớp GPXD (số tầng, chiều cao, mật độ, hệ số SDĐ) và 120 căn có khớp quy hoạch 1/500 không. Dự án dừng lâu, GPXD cấp theo Luật 50/2014 có thể phải điều chỉnh/gia hạn theo quy định chuyển tiếp của Luật 135/2025 (HL 01/07/2026).",
+      "evidence": "KHÔNG CÓ TÀI LIỆU (thiếu 2.2, 2.3, 1.6)",
+      "legal_basis": "Luật Xây dựng 135/2025/QH15, HL 01/07/2026, thay Luật 50/2014/QH13 và 62/2020/QH14 (knowledge_base/01_legal_laws/gxd_dau_tu_xay_dung_framework.md mục 1, mục 2) [CẦN XÁC MINH điều khoản chuyển tiếp]; NĐ 217/2026/NĐ-CP [CẦN XÁC MINH]; NĐ 16/2022/NĐ-CP xử phạt VPHC xây dựng [CẦN XÁC MINH còn hiệu lực]",
+      "likelihood": 4,
+      "impact": 4,
+      "worst_case": "Phần đã thi công vượt hoặc lệch GPXD. Bị xử phạt, buộc tháo dỡ phần sai phép, phải xin cấp lại hoặc điều chỉnh GPXD. Chi phí khoảng 20 tỷ (phạt, tháo dỡ, thiết kế lại), đình chỉ 6–12 tháng.",
+      "financial_exposure_vnd": 20000000000,
+      "mitigation": "Bên bán nộp GPXD và các lần điều chỉnh. Tư vấn đo vẽ hiện trạng, đối chiếu kích thước, số tầng, cao độ với GPXD và 1/500. Legal-advisor xác định thủ tục chuyển tiếp.",
+      "deal_protection": "CP: GPXD còn hiệu lực, khớp hiện trạng (biên bản đo vẽ độc lập). R&W không có vi phạm xây dựng, bồi hoàn mọi khoản phạt/tháo dỡ do hành vi trước closing.",
+      "owner": "legal-advisor + đơn vị đo vẽ hiện trạng"
+    },
+    {
+      "id": "C-07",
+      "domain": "Kỹ thuật",
+      "title": "Hạ tầng kỹ thuật 5 ha và đấu nối ngoài hàng rào: không có thông tin, giả định 0% và chưa có thoả thuận đấu nối",
+      "description": "Không có thông tin về đường nội bộ, cấp thoát nước, điện, chiếu sáng, trạm XLNT, và thoả thuận đấu nối điện trung thế, nước, thoát nước chung (2.10). Người mua chưa có kinh nghiệm thường chỉ nhìn 'nhà' mà quên khoản này. Không có hạ tầng thì không bàn giao được nhà, không cấp được GCN cho khách hàng.",
+      "evidence": "KHÔNG CÓ TÀI LIỆU (thiếu 2.10, 1.12)",
+      "legal_basis": "Luật Xây dựng 135/2025/QH15 [CẦN XÁC MINH điều khoản]; Luật Bảo vệ môi trường 72/2020/QH14 (giấy phép môi trường, XLNT) [CẦN XÁC MINH]",
+      "likelihood": 4,
+      "impact": 4,
+      "worst_case": "Hạ tầng nội bộ 0%, chi phí 80 tỷ. Đấu nối ngoài hàng rào phải tự đầu tư trạm biến áp, đường dây trung thế, tuyến ống dài: 35 tỷ. Điện lực hoặc cấp nước xếp lịch đấu nối chậm 6–12 tháng, khách hàng không nhận nhà được.",
+      "financial_exposure_vnd": 115000000000,
+      "mitigation": "Khảo sát hiện trạng hạ tầng. Làm việc với điện lực, cấp nước, thoát nước để có thoả thuận đấu nối và báo giá. Đưa vào thẩm tra CTC.",
+      "deal_protection": "R&W về hiện trạng hạ tầng và nghĩa vụ đấu nối. Giảm giá theo CTC hạ tầng đã thẩm tra. CP: có thoả thuận đấu nối điện và nước, hoặc Bên bán chịu chi phí phát sinh.",
+      "owner": "User + tư vấn hạ tầng + tư vấn giá"
+    },
+    {
+      "id": "C-08",
+      "domain": "Kỹ thuật",
+      "title": "Suy giảm do dừng thi công: thép chờ ăn mòn, nứt, thấm, bê tông rỗ ở 40 căn thô và khối TM",
+      "description": "Không có biên bản dừng thi công hay ảnh hiện trạng có ngày giờ (2.9). Giả định dừng trên 12 tháng: thép chờ đầu cột, sàn TM tầng 3 ăn mòn; mái, sàn liền kề thô thấm; tường xây không trát ngấm nước; có thể có lún lệch. Cẩu tháp, giàn giáo đứng lâu không bảo dưỡng.",
+      "evidence": "KHÔNG CÓ TÀI LIỆU (thiếu 2.9). Áp dụng nguyên tắc 3 của vai trò construction-qc: dừng trên 6 tháng thì mặc định có suy giảm",
+      "legal_basis": "TCVN 4453:1995 về bê tông toàn khối (chỉ có trong bản đồ KB mục 4) [CẦN XÁC MINH]; TCVN về thử nghiệm không phá huỷ (bật nẩy, siêu âm) và khoan lõi [CẦN XÁC MINH số hiệu]",
+      "likelihood": 5,
+      "impact": 3,
+      "worst_case": "30% giá trị phần thô 40 căn phải sửa chữa, gia cố, thay thép chờ hoặc đục phá cục bộ: khoảng 21,6 tỷ. Phần TM đã tính trong C-03.",
+      "financial_exposure_vnd": 21600000000,
+      "mitigation": "Khảo sát hiện trạng chi tiết từng căn. Đo chiều dày lớp bảo vệ, điện thế ăn mòn, khoan lõi mẫu đại diện. Lập phương án khắc phục và dự toán.",
+      "deal_protection": "Giảm giá bằng chi phí khắc phục đã thẩm tra. Bồi hoàn khuyết tật ẩn phát hiện trong 24 tháng.",
+      "owner": "Đơn vị kiểm định độc lập"
+    },
+    {
+      "id": "C-09",
+      "domain": "Kỹ thuật",
+      "title": "Hạ tầng xã hội và hạng mục phải bàn giao cho Nhà nước chưa được xác định",
+      "description": "Không có văn bản về nghĩa vụ công viên, nhà văn hoá, trường học, quỹ đất NOXH (1.11) và 1/500 (1.6). Dự án 5 ha thường phải có cây xanh, công trình công cộng. Nếu đã cam kết xây và bàn giao, đó là chi phí không tạo doanh thu.",
+      "evidence": "KHÔNG CÓ TÀI LIỆU (thiếu 1.6, 1.11)",
+      "legal_basis": "Luật Nhà ở 27/2023/QH15; NĐ 100/2024/NĐ-CP về NOXH [CẦN XÁC MINH] (knowledge_base/01_legal_laws/gxd_dau_tu_xay_dung_framework.md mục 3)",
+      "likelihood": 3,
+      "impact": 4,
+      "worst_case": "Phải xây và bàn giao nhà văn hoá, công viên, nhà trẻ trị giá khoảng 40 tỷ. Không bàn giao thì không được nghiệm thu hạ tầng, ảnh hưởng tiến độ cấp GCN.",
+      "financial_exposure_vnd": 40000000000,
+      "mitigation": "Legal-advisor rà 1/500 và quyết định chủ trương đầu tư. Lập danh mục nghĩa vụ bàn giao, đưa vào CTC.",
+      "deal_protection": "R&W đầy đủ về nghĩa vụ hạ tầng xã hội. Giảm giá hoặc bồi hoàn với nghĩa vụ không được công bố.",
+      "owner": "legal-advisor + tư vấn giá"
+    },
+    {
+      "id": "C-10",
+      "domain": "Kỹ thuật",
+      "title": "Địa chất, lún và công trình lân cận: không có khảo sát, không có quan trắc",
+      "description": "Không có khảo sát địa chất (2.1), không có số liệu quan trắc lún/nghiêng công trình và nhà lân cận (2.8). Liền kề móng nông trên nền yếu dễ lún lệch. Thi công cọc TM có thể đã gây nứt nhà dân lân cận, dẫn đến khiếu kiện chưa công bố.",
+      "evidence": "KHÔNG CÓ TÀI LIỆU (thiếu 2.1, 2.8, 1.10)",
+      "legal_basis": "Bộ luật Dân sự 91/2015/QH13 về bồi thường thiệt hại [CẦN XÁC MINH]; TCVN về quan trắc lún [CẦN XÁC MINH số hiệu]",
+      "likelihood": 3,
+      "impact": 4,
+      "worst_case": "Nền yếu, phải gia cố nền cho 80 căn còn lại. Bồi thường nhà lân cận nứt lún. Tổng khoảng 15 tỷ, thêm rủi ro bị đình chỉ thi công khi có khiếu nại.",
+      "financial_exposure_vnd": 15000000000,
+      "mitigation": "Khoan khảo sát bổ sung nếu báo cáo 2.1 không đủ đại diện. Lắp mốc và đo quan trắc lún ngay. Khảo sát hiện trạng nhà lân cận (biên bản có ảnh) trước khi thi công lại.",
+      "deal_protection": "R&W không có khiếu nại lún nứt. Bồi hoàn cho khiếu nại phát sinh từ hoạt động thi công trước closing.",
+      "owner": "Đơn vị khảo sát + kiểm định"
+    },
+    {
+      "id": "C-11",
+      "domain": "Kỹ thuật",
+      "title": "Cam kết kỹ thuật với 35 khách hàng hợp đồng góp vốn (tiêu chuẩn bàn giao, thời hạn) không biết",
+      "description": "Không có 35 hợp đồng (1.8). Không biết khách mua căn nào: căn thô hay căn chưa xây. Không biết cam kết bàn giao ở mức hoàn thiện nào, thời hạn nào. Nếu cam kết bàn giao hoàn thiện cao cấp hoặc thời hạn đã qua thì CTC và phạt chậm tăng.",
+      "evidence": "KHÔNG CÓ TÀI LIỆU (thiếu 1.8, 3.4)",
+      "legal_basis": "Luật KD BĐS 29/2023/QH15 [CẦN XÁC MINH]. Tính hợp pháp của hợp đồng góp vốn thuộc phạm vi legal-advisor.",
+      "likelihood": 4,
+      "impact": 3,
+      "worst_case": "35 căn cam kết hoàn thiện cao hơn mức giả định: tăng thêm khoảng 1,5 triệu/m² × 300 m² × 35 căn = 15,75 tỷ, cộng bồi thường chậm bàn giao. Tổng khoảng 20 tỷ (phạt chậm do finance-cfo lượng hoá chính xác).",
+      "financial_exposure_vnd": 20000000000,
+      "mitigation": "Trích phụ lục kỹ thuật của 35 hợp đồng: danh mục vật liệu bàn giao, thời hạn, phạt. Đưa vào CTC.",
+      "deal_protection": "R&W danh sách khách hàng và điều khoản kỹ thuật đầy đủ. Bồi hoàn chênh lệch spec và phạt chậm phát sinh trước closing.",
+      "owner": "legal-advisor + construction-qc"
+    },
+    {
+      "id": "C-12",
+      "domain": "Kỹ thuật",
+      "title": "Bảo hiểm công trình và an toàn công trường đang dừng",
+      "description": "Không có hợp đồng bảo hiểm công trình (3.9). Công trường dừng: cẩu tháp, giàn giáo, hố đào, sàn dở không che chắn. Tai nạn với người ngoài hoặc sập cục bộ là trách nhiệm của công ty dự án, tức User sau closing.",
+      "evidence": "KHÔNG CÓ TÀI LIỆU (thiếu 3.9, 2.9)",
+      "legal_basis": "NĐ 119/2015/NĐ-CP, 20/2022/NĐ-CP; NĐ 220/2026/NĐ-CP về bảo hiểm bắt buộc trong ĐTXD [CẦN XÁC MINH]",
+      "likelihood": 3,
+      "impact": 3,
+      "worst_case": "Sự cố cẩu tháp hoặc sập giàn giáo không có bảo hiểm. Bồi thường, phá dỡ, kiểm định lại thiết bị: khoảng 5 tỷ, kèm đình chỉ thi công.",
+      "financial_exposure_vnd": 5000000000,
+      "mitigation": "Kiểm tra hiện trường an toàn. Kiểm định lại thiết bị nâng trước khi dùng. Mua bảo hiểm công trình ngay khi tiếp nhận.",
+      "deal_protection": "Bên bán chịu trách nhiệm sự cố trước closing. Rủi ro chuyển giao tại thời điểm bàn giao công trường có biên bản.",
+      "owner": "User (Ban QLDA)"
+    },
+    {
+      "id": "C-13",
+      "domain": "Kỹ thuật",
+      "title": "Chuyển tiếp văn bản quản lý chất lượng: hồ sơ lập theo NĐ 06/2021 có thể không đủ theo NĐ 207/2026",
+      "description": "Phần thi công trước 01/07/2026 được quản lý theo NĐ 06/2021. Phần thi công tiếp theo và nghiệm thu hoàn thành theo bộ văn bản mới (Luật XD 135/2025, NĐ 207/2026). Hồ sơ cũ (nếu có) có thể phải bổ sung để cơ quan chuyên môn chấp thuận kết quả nghiệm thu.",
+      "evidence": "knowledge_base/01_legal_laws/gxd_dau_tu_xay_dung_framework.md mục 1 (cảnh báo thời điểm áp dụng), mục 3 (NĐ 207/2026 và 06/2021 đều CẦN XÁC MINH)",
+      "legal_basis": "NĐ 207/2026/NĐ-CP; NĐ 06/2021/NĐ-CP [CẦN XÁC MINH hiệu lực và điều khoản chuyển tiếp]",
+      "likelihood": 3,
+      "impact": 3,
+      "worst_case": "Phải lập lại hồ sơ quản lý chất lượng và kiểm định bổ sung để đủ điều kiện nghiệm thu: khoảng 3 tỷ, chậm 3 tháng.",
+      "financial_exposure_vnd": 3000000000,
+      "mitigation": "Tải toàn văn NĐ 207/2026 vào knowledge_base/ và chạy kb-indexer. Legal-advisor xác định điều khoản chuyển tiếp.",
+      "deal_protection": "R&W hồ sơ chất lượng lập đúng quy định tại thời điểm thi công.",
+      "owner": "legal-advisor + construction-qc"
+    },
+    {
+      "id": "C-14",
+      "domain": "Kỹ thuật",
+      "title": "Vật tư, thiết bị tồn trên công trường: quyền sở hữu và tình trạng sử dụng",
+      "description": "Không có danh mục tồn kho và chứng từ (2.11). Thép để lâu bị gỉ, xi măng vón cục. Thiết bị có thể chưa trả tiền nhà cung cấp hoặc thuộc sở hữu nhà thầu.",
+      "evidence": "KHÔNG CÓ TÀI LIỆU (thiếu 2.11)",
+      "legal_basis": "Bộ luật Dân sự 91/2015/QH13 [CẦN XÁC MINH]",
+      "likelihood": 3,
+      "impact": 2,
+      "worst_case": "Vật tư không dùng được hoặc bị nhà cung cấp, nhà thầu đòi lại. Mất khoảng 5 tỷ nếu đã được tính vào giá mua.",
+      "financial_exposure_vnd": 5000000000,
+      "mitigation": "Kiểm kê có biên bản, thí nghiệm mẫu vật liệu tồn, đối chiếu hoá đơn và chứng từ thanh toán.",
+      "deal_protection": "Không tính giá trị vật tư tồn vào giá mua nếu không có chứng từ sở hữu và kết quả thí nghiệm đạt.",
+      "owner": "User + kiểm định"
+    },
+    {
+      "id": "F-01",
+      "domain": "Tài chính",
+      "title": "Giá chào 1.200 tỷ cao hơn giá trị DCF cơ sở 707,9 tỷ, cao hơn cả giá trị dự án 'sạch'",
+      "description": "DCF theo quý (hurdle 15%, giả định GDV 2.325 tỷ) cho giá trị vốn chủ 492.098.493.881. Ngay cả khi coi như không có nợ vay, tiền SDĐ đã nộp đủ và chưa bán căn nào, giá trị cũng chỉ 1.038.738.684.189, vẫn thấp hơn 1.200 tỷ. Để giá 1.200 tỷ hợp lý thì LK phải bán 24,91 tỷ/căn và TM 83 tr/m² (GDV 3.583,7 tỷ, +54%). Nhiều khả năng 1.200 tỷ là giá trị khi hoàn thành do Bên bán tự vẽ, chưa trừ C2C, nợ và tiền khách đã đóng. [CẬP NHẬT PHƠI NHIỄM của project-director (04_project_director.md mục 4): gốc 1.960.812.750.345 (NPV Xấu nhất của CFO) → 2.179.500.000.000 (NPV ở giá chào, kịch bản Xấu nhất chạy lại với C2C QC Xấu nhất 1.108 tỷ, chậm 24 tháng). Điểm giữ 25 (5×5). Câu worst_case bên dưới giữ nguyên văn số gốc của CFO.]",
+      "evidence": "KHÔNG CÓ TÀI LIỆU. Thiếu 3.7 phương án kinh doanh, 3.8 chứng thư thẩm định giá, 3.1 BCTC (project_data/README.md). Mô hình: /private/tmp/claude-1708397408/s/742039027074/scratchpad/dcf_model.py",
+      "legal_basis": "Không áp dụng (định giá)",
+      "likelihood": 5,
+      "impact": 5,
+      "worst_case": "Trả 1.200 tỷ, kịch bản Xấu nhất xảy ra: NPV −1.960.812.750.345, lỗ danh nghĩa −1.423.279.902.857, mất toàn bộ vốn mua và phải bơm thêm.",
+      "financial_exposure_vnd": 2179500000000,
+      "mitigation": "Lấy giá giao dịch thực tế (không lấy giá chào) của LK/TM trong bán kính 3 km, 12 tháng gần nhất. Thuê thẩm định giá độc lập. Chạy lại mô hình với C2C của construction-qc.",
+      "deal_protection": "Không đàm phán từ mốc 1.200 tỷ. Giá trần cơ sở 492 tỷ; mở đàm phán ở mức ≤ 350–400 tỷ, cộng công thức điều chỉnh giá trừ đồng-đổi-đồng mọi nghĩa vụ vượt mức đã công bố (mục 7).",
+      "owner": "CFO bên mua + đơn vị thẩm định giá độc lập"
+    },
+    {
+      "id": "F-02",
+      "domain": "Tài chính",
+      "title": "Cơ cấu 30% khi ký / 70% sau sang tên vốn góp: trả 100% giá trước khi xác minh bất kỳ rủi ro nào",
+      "description": "30% = 360 tỷ trả ngay khi ký, chưa có CP nào. 70% = 840 tỷ trả ngay khi đăng ký thay đổi thành viên, mà đây là thủ tục hành chính, không xác nhận gì về tiền SDĐ, giải chấp, khách hàng hay thuế. Bên bán đang có dấu hiệu thiếu tiền (đã dùng 90 tỷ tiền khách, vay 300 tỷ), nên 360 tỷ cọc gần như không đòi lại được nếu giao dịch đổ.",
+      "evidence": "Lời Bên bán qua User (outputs/DD_khu-dan-cu-thu-nghiem-a_20261205/00_cong_thong_tin.md). KHÔNG CÓ dự thảo SPA.",
+      "legal_basis": "Bộ luật Dân sự 91/2015/QH13 (đặt cọc) [CẦN XÁC MINH điều khoản]; Luật Doanh nghiệp 59/2020/QH14 (chuyển nhượng phần vốn góp) [CẦN XÁC MINH]",
+      "likelihood": 5,
+      "impact": 5,
+      "worst_case": "User trả đủ 1.200 tỷ ở Q1, sau đó phát hiện tiền SDĐ chưa nộp, ngân hàng đòi nợ, khách kiện. Không còn khoản giữ lại nào để bù trừ; muốn đòi Bên bán thì phải kiện một pháp nhân đã rút hết tiền.",
+      "financial_exposure_vnd": 1200000000000,
+      "mitigation": "Từ chối cơ cấu 30/70. Mọi khoản thanh toán phải gắn với mốc pháp lý có văn bản của cơ quan nhà nước hoặc ngân hàng.",
+      "deal_protection": "Cọc ≤ 2% vào tài khoản phong toả; trả theo mốc CP; escrow 20–25% giá trong 24–36 tháng; cọc được hoàn kèm phạt cọc nếu CP không đạt; long-stop date (mục 7).",
+      "owner": "CFO + luật sư giao dịch bên mua"
+    },
+    {
+      "id": "F-03",
+      "domain": "Tài chính",
+      "title": "Tiền SDĐ 'đã nộp 70%' không có chứng từ: nghĩa vụ chưa xác định, worst 524 tỷ",
+      "description": "Ước tính tổng tiền SDĐ 345 tỷ (giả định, chưa có bảng giá đất tỉnh). Bên bán nói còn nợ 30% = 103,5 tỷ. Không có chứng từ thì phải coi 100% là chưa nộp, cộng rủi ro xác định lại giá đất theo khung pháp luật mới và tiền chậm nộp. Mua vốn góp nghĩa là công ty dự án vẫn là bên nợ Nhà nước, Bên mua kế thừa toàn bộ. [ĐIỀU CHỈNH ĐIỂM của project-director (04_project_director.md mục 4): gốc K4×T5 = 20 → K5×T5 = 25. Lý do: Thống nhất với L-02 (25), vì đây là cùng một rủi ro. Không có một chứng từ nào. Theo `worst_case_ordered` thì coi như chưa nộp]",
+      "evidence": "KHÔNG CÓ TÀI LIỆU (thiếu 1.4: quyết định giá đất, thông báo nộp tiền, chứng từ, xác nhận nghĩa vụ)",
+      "legal_basis": "Luật Đất đai 31/2024/QH15; NĐ 103/2024/NĐ-CP về tiền SDĐ, tiền thuê đất (knowledge_base/01_legal_laws/gxd_dau_tu_xay_dung_framework.md mục 3, 5) [CẦN XÁC MINH]; tiền chậm nộp 0,03%/ngày theo Luật Quản lý thuế [CẦN XÁC MINH, chưa có trong KB]",
+      "likelihood": 5,
+      "impact": 5,
+      "worst_case": "Phải nộp 345 × 1,3 = 448,5 tỷ, cộng 75,555 tỷ tiền chậm nộp, tổng 524.055.000.000 (hơn lời Bên bán 420.555.000.000). Nếu không nộp thì không được cấp GCN cho khách, không bán được, có nguy cơ bị thu hồi đất.",
+      "financial_exposure_vnd": 524055000000,
+      "mitigation": "Yêu cầu: quyết định phê duyệt giá đất, thông báo nộp tiền, giấy nộp tiền vào NSNN có xác nhận KBNN, văn bản xác nhận nghĩa vụ tài chính của cơ quan thuế. Tự tra bảng giá đất tỉnh và hệ số để ước tính độc lập.",
+      "deal_protection": "CP: văn bản của cơ quan thuế xác nhận số đã nộp và số còn nợ. Công thức giá: trừ đồng-đổi-đồng mọi khoản vượt 103,5 tỷ, kể cả tiền chậm nộp. Bồi hoàn không giới hạn mức (fundamental indemnity) cho nghĩa vụ đất phát sinh từ trước ngày chuyển giao. Khoản còn nợ thì trích từ giá mua để nộp thẳng cho NSNN.",
+      "owner": "CFO + legal-advisor"
+    },
+    {
+      "id": "F-04",
+      "domain": "Tài chính",
+      "title": "90 tỷ tiền 35 khách góp vốn là nợ thực sự, tiền không còn trong công ty",
+      "description": "Bên mua sẽ phải giao 35 căn theo giá đã khoá (giả định 80% giá thị trường), trong khi 90 tỷ đã thu không nằm trong công ty (worst_case). Như vậy User trả tiền cho Bên bán rồi lại tự bỏ tiền xây nhà cho khách của Bên bán. HĐ góp vốn có thể là huy động vốn sai luật, dẫn tới tranh chấp đòi hoàn tiền kèm lãi và phạt. Ngoài ra còn rủi ro HĐ chưa công bố, bán trùng.",
+      "evidence": "KHÔNG CÓ TÀI LIỆU (thiếu 1.8 toàn bộ HĐ khách hàng, 3.4 sổ chi tiết tiền thu)",
+      "legal_basis": "Luật Nhà ở 27/2023/QH15; Luật KD BĐS 29/2023/QH15 (điều kiện huy động vốn, bán nhà hình thành trong tương lai) [CẦN XÁC MINH]",
+      "likelihood": 5,
+      "impact": 4,
+      "worst_case": "45 HĐ (thêm 10 chưa công bố), tiền đã thu 115.714.285.714 không còn; giá khoá 70% nên mất 202,5 tỷ so với giá thị trường; phạt chậm bàn giao 12%/năm là 55.542.857.143. Tổng 373.757.142.857.",
+      "financial_exposure_vnd": 373757142857,
+      "mitigation": "Đối chiếu từng HĐ với sổ ngân hàng. Gửi thư xác nhận độc lập tới từng khách (số tiền, giá, hạn bàn giao, phạt). Truy dòng tiền 90 tỷ đã đi đâu.",
+      "deal_protection": "Bên bán cam đoan danh sách HĐ là đầy đủ. Công thức giá trừ 100% tiền khách đã thu, cộng chênh lệch giá khoá so với thị trường. Mọi HĐ ngoài danh sách do Bên bán bồi hoàn không giới hạn mức. Escrow riêng cho tranh chấp khách hàng.",
+      "owner": "CFO + legal-advisor"
+    },
+    {
+      "id": "F-05",
+      "domain": "Tài chính",
+      "title": "Peak funding 1.884 tỷ ở giá chào, worst 2.870 tỷ; năng lực tài chính của User chưa được chứng minh",
+      "description": "Nhu cầu vốn đỉnh rơi vào quý 7 (sau ký ~21 tháng), sau khi đã trả giá mua, nộp tiền SDĐ, trả nợ để giải chấp và xây dựng, trước khi tiền bàn giao về. Ngay cả ở giá 400 tỷ, peak vẫn là 1.083.657.774.872. Lãi suất +4 điểm làm giảm giá trị 89.926.103.575. Ngoài ra, điều kiện vốn chủ sở hữu tối thiểu của nhà đầu tư dự án có sử dụng đất cũng có thể áp dụng. [ĐIỀU CHỈNH ĐIỂM của project-director (04_project_director.md mục 4): gốc K4×T5 = 20 → K5×T5 = 25. Lý do: Với C2C của QC, peak ở giá chào là 2.159–3.212 tỷ. Không có bằng chứng nào về nguồn vốn của User]",
+      "evidence": "KHÔNG CÓ kế hoạch tài chính của User; kết quả mô hình mục 4c, 4d",
+      "legal_basis": "Luật Đất đai 31/2024/QH15, NĐ 102/2024/NĐ-CP (điều kiện năng lực tài chính, vốn chủ sở hữu của nhà đầu tư) [CẦN XÁC MINH]",
+      "likelihood": 5,
+      "impact": 5,
+      "worst_case": "Hết vốn giữa chừng. Thi công dừng, phạt chậm bàn giao tăng, ngân hàng xử lý tài sản thế chấp, phải bán tháo dự án dưới giá trị.",
+      "financial_exposure_vnd": 2869831260000,
+      "mitigation": "User lập kế hoạch nguồn vốn cho peak funding Xấu nhất cộng 15% dự phòng, kèm cam kết tín dụng có điều kiện từ ngân hàng trước khi ký. Ghi chú: khoản exposure ở đây là nhu cầu vốn, không phải lỗ.",
+      "deal_protection": "CP tài chính của bên mua (financing condition). Quyền rút lui hoàn cọc nếu ngân hàng không cấp tín dụng dự án.",
+      "owner": "CFO + Hội đồng quản trị bên mua"
+    },
+    {
+      "id": "F-06",
+      "domain": "Tài chính",
+      "title": "Nợ vay 300 tỷ, QSDĐ đang thế chấp: rủi ro đòi nợ trước hạn khi đổi chủ và kẹt giải chấp",
+      "description": "Mua vốn góp thì khoản nợ ở lại công ty. HĐ tín dụng thường có điều khoản thay đổi chủ sở hữu. Chưa biết lãi đã trả hay còn treo, chưa biết có cam kết chéo cho khoản vay khác của Bên bán không. Không giải chấp thì không thể ký HĐMB hay cấp GCN cho khách.",
+      "evidence": "KHÔNG CÓ TÀI LIỆU (thiếu 1.7, 3.6)",
+      "legal_basis": "Bộ luật Dân sự 91/2015/QH13 (biện pháp bảo đảm) [CẦN XÁC MINH]; điều khoản HĐ tín dụng (chưa có)",
+      "likelihood": 4,
+      "impact": 4,
+      "worst_case": "Ngân hàng đòi nợ trước hạn ở Q1: gốc 300 tỷ + lãi treo 33 tỷ + 1 quý lãi = 344.250.000.000 trả ngay, đẩy peak funding lên. Nếu có cam kết chéo cho khoản vay của nhóm Bên bán thì nợ có thể lớn hơn mức đã công bố.",
+      "financial_exposure_vnd": 344250000000,
+      "mitigation": "Lấy xác nhận dư nợ (gốc, lãi, phí, nợ quá hạn) do ngân hàng ký. Đọc toàn bộ HĐ tín dụng, thế chấp, bảo lãnh. Đàm phán với ngân hàng về cơ chế giải chấp theo căn.",
+      "deal_protection": "CP: văn bản ngân hàng chấp thuận thay đổi chủ sở hữu và cam kết giải chấp theo căn (hoặc tái cấp vốn). Trả nợ trực tiếp từ giá mua cho ngân hàng. Bên bán cam đoan không có bảo lãnh hay cam kết chéo; bồi hoàn nếu sai.",
+      "owner": "CFO"
+    },
+    {
+      "id": "F-07",
+      "domain": "Tài chính",
+      "title": "Thời gian chờ pháp lý chưa xác định: mỗi 12 tháng chậm mất ~110–120 tỷ giá trị",
+      "description": "Mô hình cơ sở giả định mở bán sau 12 tháng. Chậm +12 tháng làm giảm 119.530.161.581; +24 tháng giảm 224.218.389.459. Trong lúc chờ vẫn phải trả lãi vay, G&A, phạt chậm bàn giao cho 35 khách, và dự án có thể bị coi là chậm tiến độ sử dụng đất. [ĐIỀU CHỈNH ĐIỂM của project-director (04_project_director.md mục 4): gốc K4×T4 = 16 → K5×T4 = 20. Lý do: Lịch cơ sở của CFO (thi công lại Q2, mở bán Q4) không khả thi (mục 6), nên chậm so với mô hình gần như chắc chắn]",
+      "evidence": "KHÔNG CÓ lộ trình pháp lý (thiếu 1.1, 1.6, 1.9, 2.3)",
+      "legal_basis": "Luật Xây dựng 135/2025/QH15 (hiệu lực 01/07/2026, chuyển tiếp); Luật KD BĐS 29/2023/QH15 (điều kiện bán nhà hình thành trong tương lai) (knowledge_base/01_legal_laws/gxd_dau_tu_xay_dung_framework.md mục 1) [CẦN XÁC MINH]",
+      "likelihood": 5,
+      "impact": 4,
+      "worst_case": "Chậm 24 tháng cộng phạt chậm bàn giao, rồi bị xử lý chậm tiến độ đất. Giá trị giảm 224.218.389.459 trước khi tính rủi ro thu hồi đất.",
+      "financial_exposure_vnd": 224218389459,
+      "mitigation": "legal-advisor lập lộ trình thủ tục còn thiếu kèm thời gian thực tế tại địa phương. CFO tính chi phí giữ dự án theo tháng.",
+      "deal_protection": "Thanh toán theo mốc pháp lý. Giá giảm theo số tháng chậm so với mốc cam kết (ví dụ trừ 10 tỷ/tháng, cần chuẩn hoá theo mô hình). Long-stop date.",
+      "owner": "CFO + legal-advisor"
+    },
+    {
+      "id": "F-08",
+      "domain": "Tài chính",
+      "title": "GDV chưa có căn cứ giá giao dịch; giá −30% xoá 321 tỷ giá trị",
+      "description": "Không có dữ liệu giá giao dịch thực tế, cơ cấu sản phẩm hay tốc độ hấp thụ. GDV cơ sở 2.325 tỷ là giả định. Giá bán là biến nhạy nhất của mô hình.",
+      "evidence": "KHÔNG CÓ TÀI LIỆU (thiếu 3.7, 3.8, dữ liệu thị trường)",
+      "legal_basis": "Không áp dụng",
+      "likelihood": 3,
+      "impact": 5,
+      "worst_case": "Giá −30%: giá trị còn 171.004.741.479. Kết hợp giá LK 9 tỷ/căn với C2C +30% thì giá trị âm 57.065.533.511.",
+      "financial_exposure_vnd": 321093752402,
+      "mitigation": "Thu thập ≥ 20 giao dịch thực tế đã công chứng hoặc qua ngân hàng định giá. Khảo sát hấp thụ sàn TM. Thẩm định giá độc lập.",
+      "deal_protection": "Giá mua neo theo GDV độc lập. Bên bán cam đoan về các HĐ đã ký; không chấp nhận phương án kinh doanh của Bên bán làm căn cứ giá.",
+      "owner": "CFO + đơn vị thẩm định giá"
+    },
+    {
+      "id": "F-09",
+      "domain": "Tài chính",
+      "title": "Cost-to-complete và nợ nhà thầu chưa xác định",
+      "description": "C2C giả định 560.075.200.000 (chờ construction-qc thay số). Phần đã thi công có thể phải kiểm định hoặc gia cố. Nợ nhà thầu và tiền giữ lại bảo hành chưa biết; nhà thầu có thể giữ công trường cho đến khi được trả nợ.",
+      "evidence": "KHÔNG CÓ TÀI LIỆU (thiếu 3.2, 3.3, 2.6)",
+      "legal_basis": "NĐ 210/2026/NĐ-CP về hợp đồng xây dựng; NĐ 37/2015, 50/2021 cho HĐ cũ (knowledge_base/01_legal_laws/gxd_dau_tu_xay_dung_framework.md mục 3) [CẦN XÁC MINH]",
+      "likelihood": 4,
+      "impact": 3,
+      "worst_case": "C2C +30% làm giảm 121.266.395.465; nợ nhà thầu 80 tỷ thay vì 30 tỷ thêm 50.000.000.000. Tổng 171.266.395.465.",
+      "financial_exposure_vnd": 171266395465,
+      "mitigation": "Đối chiếu công nợ có xác nhận ba bên (nhà thầu, công ty, tư vấn giám sát). construction-qc kiểm định độc lập. Lập C2C chi tiết theo hạng mục.",
+      "deal_protection": "Công thức giá trừ toàn bộ nợ nhà thầu đã đối chiếu. Nợ phát sinh ngoài danh sách do Bên bán bồi hoàn. Nhà thầu ký biên bản từ bỏ quyền giữ công trường.",
+      "owner": "construction-qc + CFO"
+    },
+    {
+      "id": "F-10",
+      "domain": "Tài chính",
+      "title": "Thuế: truy thu lịch sử, không được nâng cơ sở thuế (step-up), rủi ro thuế chuyển nhượng vốn của Bên bán",
+      "description": "(1) Tiền thu từ khách (90 tỷ) có thể chưa kê khai GTGT/TNDN tạm nộp. (2) Mua vốn góp thì giá mua 1.200 tỷ KHÔNG trở thành chi phí của công ty dự án; công ty vẫn nộp TNDN 20% trên doanh thu trừ giá vốn lịch sử (ca cơ sở: 187.504.960.000). Nói cách khác, User trả premium mà không được khấu trừ thuế. (3) Thuế trên lãi chuyển nhượng vốn là nghĩa vụ của Bên bán, nhưng có rủi ro cơ quan thuế coi giao dịch là chuyển nhượng dự án trá hình.",
+      "evidence": "KHÔNG CÓ TÀI LIỆU (thiếu 3.5, 3.1, 1.13)",
+      "legal_basis": "Luật thuế TNDN, Luật thuế GTGT, Luật Quản lý thuế (KB 03_finance_tax_rules trống) [CẦN XÁC MINH toàn bộ]",
+      "likelihood": 3,
+      "impact": 4,
+      "worst_case": "Truy thu và phạt lịch sử 30 tỷ. Thêm vào đó, nếu Bên bán không nộp thuế chuyển nhượng vốn hoặc giao dịch bị tái định danh: giả định vốn điều lệ 200 tỷ, lãi 1.000 tỷ × 20% = 200 tỷ có thể bị truy về phía công ty hoặc người mua. Tổng 230.000.000.000.",
+      "financial_exposure_vnd": 230000000000,
+      "mitigation": "Tax DD độc lập cho mọi năm chưa quyết toán hoặc chưa thanh tra. Xin xác nhận nghĩa vụ thuế của cơ quan thuế. Tư vấn thuế về cấu trúc (mua vốn góp hay chuyển nhượng dự án) để so sánh lợi ích step-up với điều kiện pháp lý.",
+      "deal_protection": "Bồi hoàn thuế cho mọi kỳ trước ngày chuyển giao, thời hạn ≥ thời hiệu truy thu [CẦN XÁC MINH]. Escrow thuế. Bên bán chứng minh đã kê khai, nộp thuế chuyển nhượng vốn trước khi nhận đợt cuối; nếu luật yêu cầu khấu trừ tại nguồn thì Bên mua giữ lại.",
+      "owner": "CFO + tư vấn thuế"
+    },
+    {
+      "id": "F-11",
+      "domain": "Tài chính",
+      "title": "Không rõ dòng tiền đã huy động (300 tỷ vay + 90 tỷ khách) đi đâu; rủi ro bảo lãnh và giao dịch với bên liên quan",
+      "description": "Nguồn vốn đã huy động ít nhất 390 tỷ cộng vốn chủ, trong khi khối lượng thi công giả định mới khoảng 177,6 tỷ. Nếu tiền đã chuyển sang bên liên quan thì công ty dự án có thể đang mang các khoản phải thu không đòi được, bảo lãnh hoặc cam kết cho nhóm Bên bán. [ĐIỀU CHỈNH ĐIỂM của project-director (04_project_director.md mục 4): gốc K3×T4 = 12 → K4×T4 = 16. Lý do: Giá trị thi công theo QC (108 tỷ) thấp hơn số CFO dùng (177,6 tỷ), nên khoảng hụt nguồn/sử dụng vốn tăng từ khoảng 212 lên khoảng 282 tỷ]",
+      "evidence": "KHÔNG CÓ TÀI LIỆU (thiếu 3.1, 1.13, sao kê ngân hàng)",
+      "legal_basis": "Luật Doanh nghiệp 59/2020/QH14 (giao dịch với người có liên quan) [CẦN XÁC MINH]",
+      "likelihood": 4,
+      "impact": 4,
+      "worst_case": "Công ty dự án là bên bảo lãnh cho khoản vay khác của nhóm Bên bán, hoặc có khoản phải trả bên liên quan bị đòi sau ngày chuyển giao. Chưa lượng hoá được.",
+      "financial_exposure_vnd": 0,
+      "mitigation": "Phân tích nguồn và sử dụng vốn từ BCTC kiểm toán và sao kê ngân hàng. Tra CIC. Liệt kê mọi giao dịch với bên liên quan.",
+      "deal_protection": "Cam đoan không có bảo lãnh hay nợ bên liên quan. Tất toán mọi số dư với bên liên quan trước closing. Cam kết không rò rỉ giá trị (no leakage) kể từ ngày khoá sổ.",
+      "owner": "CFO + kiểm toán độc lập"
+    },
+    {
+      "id": "F-12",
+      "domain": "Tài chính",
+      "title": "Khối thương mại 12.600 m² sàn bán là sản phẩm khó hấp thụ; bán chậm 50% mất 170 tỷ",
+      "description": "Khối TM chiếm ~27% GDV cơ sở (630 tỷ), mới xong móng và 3 tầng, phải đầu tư tiếp ~189 tỷ phần cứng. Sàn TM trong khu dân cư thường bán chậm hoặc phải bán sỉ với chiết khấu sâu.",
+      "evidence": "KHÔNG CÓ nghiên cứu thị trường",
+      "legal_basis": "Không áp dụng",
+      "likelihood": 4,
+      "impact": 3,
+      "worst_case": "Tốc độ bán giảm 50% trên toàn dự án: giá trị giảm 169.859.382.308. Riêng khối TM, nếu không bán được thì phải giữ lại cho thuê, khoá vốn hàng trăm tỷ.",
+      "financial_exposure_vnd": 169859382308,
+      "mitigation": "Nghiên cứu thị trường TM. Cân nhắc phương án bán sỉ hoặc tìm đối tác vận hành. Tính riêng NPV khối TM để xem có nên tách hoặc định giá riêng.",
+      "deal_protection": "Định giá khối TM riêng trong công thức giá. Có thể thêm earn-out: trả thêm cho Bên bán chỉ khi khối TM bán đạt mức giá X.",
+      "owner": "CFO + bộ phận kinh doanh"
+    },
+    {
+      "id": "F-13",
+      "domain": "Tài chính",
+      "title": "Nghĩa vụ nhà ở xã hội có thể phải nộp bằng tiền",
+      "description": "Dự án nhà ở thương mại có thể phải dành quỹ đất NOXH hoặc nộp tiền thay thế, tuỳ quy mô và địa phương. Chưa có văn bản xác định nghĩa vụ.",
+      "evidence": "KHÔNG CÓ TÀI LIỆU (thiếu 1.11)",
+      "legal_basis": "Luật Nhà ở 27/2023/QH15; NĐ 100/2024/NĐ-CP (knowledge_base/01_legal_laws/gxd_dau_tu_xay_dung_framework.md mục 3) [CẦN XÁC MINH tỷ lệ và ngưỡng áp dụng]",
+      "likelihood": 3,
+      "impact": 3,
+      "worst_case": "Nộp tiền tương đương 20% đất ở × 25 tr/m² = 60.000.000.000 (giả định).",
+      "financial_exposure_vnd": 60000000000,
+      "mitigation": "legal-advisor xác định nghĩa vụ NOXH theo quyết định chủ trương và quy định của tỉnh.",
+      "deal_protection": "Trừ vào giá nếu nghĩa vụ chưa hoàn thành. Bồi hoàn.",
+      "owner": "legal-advisor + CFO"
+    },
+    {
+      "id": "P-01",
+      "domain": "Triển khai",
+      "title": "User không có bộ máy phát triển dự án: thiếu GĐ dự án, chỉ huy trưởng/owner's rep kỹ thuật, QS, pháp chế BĐS-đất đai, kế toán dự án, kinh doanh/CSKH",
+      "description": "User chưa từng phát triển BĐS và không cung cấp thông tin nhân sự, nên theo worst-case coi như bằng 0. Đây không phải 'làm tiếp' mà là cứu một dự án đã dừng, phải xử lý cùng lúc 6 mặt trận: 35–45 khách hàng góp vốn, đàm phán ngân hàng, quyết toán tiền SDĐ, kiểm định/gia cố móng TM, điều chỉnh GPXD và PCCC theo Luật XD 135/2025, đấu thầu lại và mở bán. Cả ba báo cáo đều giao việc cho 'User (Ban QLDA thuê ngoài)', nhưng ban đó chưa tồn tại. Thuê ngoài không thay được việc phải có người phía chủ đầu tư đủ năng lực giám sát người được thuê.",
+      "evidence": "KHÔNG CÓ TÀI LIỆU về nhân sự/năng lực của User (outputs/DD_khu-dan-cu-thu-nghiem-a_20261205/00_cong_thong_tin.md chỉ nêu dữ kiện dự án); owner của C-01, C-12 trong 02_construction_qc.md",
+      "legal_basis": "Luật Xây dựng 135/2025/QH15 và NĐ 207/2026/NĐ-CP: điều kiện năng lực chủ đầu tư/ban QLDA, chỉ huy trưởng, giám sát [CẦN XÁC MINH điều khoản]; Luật KD BĐS 29/2023/QH15: điều kiện doanh nghiệp kinh doanh BĐS [CẦN XÁC MINH]",
+      "likelihood": 5,
+      "impact": 5,
+      "worst_case": "Tuyển chậm, chọn sai tư vấn/nhà thầu, ra quyết định sai ở giai đoạn kiểm định và thiết kế lại. Thủ tục kéo thêm 12–24 tháng, hết vốn và dự án dừng lần hai. Chỉ riêng chậm 24 tháng đã làm giá trị giảm 178,1 tỷ (chạy lại: 303,0 → 124,9 tỷ), chưa kể vượt chi phí.",
+      "financial_exposure_vnd": 178100000000,
+      "mitigation": "Trước khi ký SPA, bổ nhiệm GĐ phát triển dự án làm owner's rep, báo cáo trực tiếp HĐQT. Yêu cầu: đã bàn giao ≥ 1 dự án nhà ở thấp tầng ≥ 100 căn và ≥ 1 công trình ≥ 9 tầng có nghiệm thu PCCC. Đến closing phải đủ 6 vị trí lõi. Chi phí khoảng 12–20 tỷ/năm [GIẢ ĐỊNH]; G&A 12 tỷ/năm trong mô hình CFO chỉ vừa đủ.",
+      "deal_protection": "Không có điều khoản SPA nào thay được năng lực. Điều kiện nội bộ: không ký SPA trước khi bổ nhiệm GĐ dự án và luật sư BĐS độc lập. Long-stop ≥ 6–9 tháng để đủ thời gian tuyển.",
+      "owner": "HĐQT User + project-director"
+    },
+    {
+      "id": "P-02",
+      "domain": "Triển khai",
+      "title": "Chưa chọn mô hình triển khai; tự quản lý là phương án rủi ro nhất cho một CĐT chưa có kinh nghiệm",
+      "description": "Bốn phương án: (a) Tự quản lý (tự lập Ban QLDA, chia gói thầu): phí thấp nhất, khoảng 2–3% C2C, nhưng User gánh toàn bộ rủi ro phối hợp, chi phí và tiến độ. Không phù hợp. (b) Thuê tư vấn QLDA (PMC) cộng owner's rep: phí 2–4% C2C, khoảng 16–33 tỷ trên C2C 822 tỷ. PMC không chịu rủi ro chi phí và vẫn cần người của User giám sát PMC. (c) Tổng thầu Design & Build/EPC giá trọn gói cho phần xây mới (80 căn, TM tầng 4–9 và hoàn thiện, hạ tầng): phụ phí rủi ro 8–15%, khoảng 55–110 tỷ, đổi lại chốt được giá và tiến độ. Tổng thầu sẽ KHÔNG nhận trách nhiệm cho phần đã thi công, nên gói khắc phục phần cũ phải tách riêng sau kiểm định. (d) Liên doanh hoặc hợp đồng quản lý phát triển (DM) với chủ đầu tư có kinh nghiệm: phí 3–5% GDV hoặc chia 20–40% lợi nhuận. Đối tác lo pháp lý, bán hàng, quan hệ cơ quan nhà nước; User đóng vai bên vốn. Khuyến nghị: (d) + (c), tối thiểu (b) + (c).",
+      "evidence": "KHÔNG CÓ TÀI LIỆU về kế hoạch triển khai của User; mức phí là [GIẢ ĐỊNH] tham chiếu thị trường, chưa có nguồn trong KB",
+      "legal_basis": "NĐ 210/2026/NĐ-CP về hợp đồng xây dựng (EPC/D&B) [CẦN XÁC MINH]; Luật XD 135/2025/QH15 về hình thức tổ chức QLDA [CẦN XÁC MINH]",
+      "likelihood": 4,
+      "impact": 4,
+      "worst_case": "User tự quản lý. Phát sinh vượt từ C2C Cơ sở lên Xấu (+183 tỷ, theo QC), thêm tranh chấp giữa nhà thầu mới và phần kết cấu cũ không ai chịu trách nhiệm.",
+      "financial_exposure_vnd": 183100000000,
+      "mitigation": "Trong 60 ngày: RFP cho PMC; tiếp xúc 2–3 chủ đầu tư có kinh nghiệm để thăm dò JV/DM; xin báo giá D&B sơ bộ sau khi có kết quả kiểm định. Đưa phí mô hình được chọn vào mô hình CFO.",
+      "deal_protection": "Định giá với C2C đã cộng phí của mô hình được chọn. Bên bán bồi hoàn khuyết tật phần cũ (C-01, C-03), vì tổng thầu mới sẽ không bảo hành phần này.",
+      "owner": "HĐQT User + GĐ dự án (P-01)"
+    },
+    {
+      "id": "P-03",
+      "domain": "Triển khai",
+      "title": "Chưa có cơ chế chuyển giao từ Bên bán: hồ sơ gốc, nhân sự chủ chốt, quan hệ với cơ quan quản lý, thoả thuận dịch vụ chuyển tiếp (TSA)",
+      "description": "Bên bán có dấu hiệu kiệt tiền và nhận tiền xong sẽ không còn động lực hỗ trợ. Những người hiểu hồ sơ tiền SDĐ, GPMB, GPXD và từng khách hàng thường là nhân sự cũ của công ty dự án. Hồ sơ lưu trữ có thể thất lạc khi chuyển thẩm quyền sang chính quyền 2 cấp (L-15). Nhà thầu cũ có thể giữ hồ sơ hoàn công (C-04). Không có TSA thì mỗi thủ tục với cơ quan kế thừa chậm thêm 3–6 tháng.",
+      "evidence": "KHÔNG CÓ TÀI LIỆU; L-15, C-04 trong 01_legal.md, 02_construction_qc.md",
+      "legal_basis": "Không áp dụng trực tiếp (thoả thuận dân sự trong SPA); Bộ luật Dân sự 91/2015/QH13 [CẦN XÁC MINH]",
+      "likelihood": 4,
+      "impact": 4,
+      "worst_case": "Thiếu hồ sơ gốc khiến tiền SDĐ, GCN, nghiệm thu phải làm lại từ đầu. Chậm khoảng 6 tháng, mất khoảng 48 tỷ giá trị (≈ 8 tỷ/tháng theo mô hình chạy lại) [GIẢ ĐỊNH].",
+      "financial_exposure_vnd": 48000000000,
+      "mitigation": "Lập danh mục hồ sơ gốc phải bàn giao tại closing. Phỏng vấn nhân sự chủ chốt trong giai đoạn thẩm định. Ký thoả thuận giữ chân 2–4 người (GĐ dự án cũ, kế toán, phụ trách pháp lý) 12–18 tháng.",
+      "deal_protection": "TSA 12–18 tháng: Bên bán có nghĩa vụ cung cấp người, tài liệu, làm việc cùng cơ quan nhà nước. Gắn giải toả holdback với việc thực hiện TSA. Bàn giao hồ sơ gốc là điều kiện của thanh toán đợt 2.",
+      "owner": "Luật sư bên mua + GĐ dự án"
+    },
+    {
+      "id": "P-04",
+      "domain": "Triển khai",
+      "title": "Năng lực tài chính của User chưa được chứng minh trước peak funding 2,2–3,2 nghìn tỷ (worst-case, đã gồm chậm 24 tháng)",
+      "description": "Mô hình chạy lại cho peak funding như sau. Ở giá chào 1.200 tỷ: thực tế 2.158,5 tỷ (quý 11, khoảng tháng 33); Xấu nhất (C2C 1.108 tỷ, chậm 24 tháng) 3.212,2 tỷ. Ở giá đề xuất 200 tỷ: thực tế 1.158,5 tỷ; Xấu nhất 2.212,2 tỷ (quý 15, khoảng tháng 45). Cộng 15% dự phòng thì User phải chứng minh khoảng 2.544 tỷ (giá 200) hoặc khoảng 3.694 tỷ (giá chào). Ngân hàng cho vay dự án BĐS thường đòi chủ đầu tư có kinh nghiệm và vốn chủ đối ứng [CẦN XÁC MINH]. Với người mới, khả năng được cấp hạn mức đủ lớn là thấp, hoặc phải kèm bảo lãnh công ty mẹ (P-08).",
+      "evidence": "KHÔNG CÓ kế hoạch nguồn vốn của User; mô hình chạy lại (/private/tmp/claude-1708397408/s/742039027074/scratchpad/pd/rerun.py, rerun2.py) trên outputs/DD_khu-dan-cu-thu-nghiem-a_20261205/models/dcf_model.py",
+      "legal_basis": "Luật Đất đai 31/2024/QH15, NĐ 102/2024/NĐ-CP: điều kiện năng lực tài chính/vốn chủ sở hữu nhà đầu tư [CẦN XÁC MINH tỷ lệ]; Luật KD BĐS 29/2023/QH15 [CẦN XÁC MINH]",
+      "likelihood": 5,
+      "impact": 5,
+      "worst_case": "Hết vốn quanh tháng 33–45. Thi công dừng lần hai, phạt chậm bàn giao tăng, ngân hàng xử lý tài sản thế chấp, User bán tháo dự án dở dang với chiết khấu sâu.",
+      "financial_exposure_vnd": 2212200000000,
+      "mitigation": "Trước khi ký SPA: kế hoạch nguồn vốn theo quý cho kịch bản Xấu nhất + 15%; thư cam kết tín dụng có điều kiện; nghị quyết HĐQT/ĐHĐCĐ về mức vốn chủ đối ứng. Exposure ở đây là nhu cầu vốn, không phải lỗ.",
+      "deal_protection": "CP tài chính của bên mua (financing condition): rút lui và hoàn cọc nếu ngân hàng không cấp tín dụng. Lịch thanh toán theo mốc (mục 2c) để giảm vốn đỉnh sớm.",
+      "owner": "HĐQT/CFO User"
+    },
+    {
+      "id": "P-05",
+      "domain": "Triển khai",
+      "title": "Lộ trình ngầm định của User (trả 70% ngay sau sang tên, coi 35 khách là đầu ra sẵn) lệch xa lộ trình thực tế 42–60 tháng tới GCN",
+      "description": "Cơ cấu 30/70 ngầm định closing trong khoảng 1 quý. Mô hình CFO cho thi công lại ở Q2 và mở bán liền kề ở Q4. Thực tế với CĐT mới: ký SPA tháng 3–4, closing tháng 8–12, thi công lại tháng 12–18, đủ điều kiện bán liền kề tháng 15–24, bàn giao liền kề tháng 30–42, GCN cho người mua tháng 42–60 (chi tiết ở mục 6).",
+      "evidence": "KHÔNG CÓ lộ trình pháp lý/thi công trong project_data/; L-12, L-15, C-02 (mục 5), F-07",
+      "legal_basis": "Luật KD BĐS 29/2023/QH15 (điều kiện bán nhà hình thành trong tương lai); Luật XD 135/2025/QH15 (chuyển tiếp); Luật PCCC&CNCH 55/2024/QH15 [CẦN XÁC MINH toàn bộ]",
+      "likelihood": 5,
+      "impact": 4,
+      "worst_case": "Chậm 24 tháng so với mô hình: giá trị giảm 178,1 tỷ. Phạt chậm bàn giao cho 35–45 khách tiếp tục tăng. Tiến độ dự án bị xử lý theo L-05.",
+      "financial_exposure_vnd": 178100000000,
+      "mitigation": "Lập lộ trình thủ tục theo từng cơ quan kế thừa (sau sắp xếp 2 cấp), có thời gian thực tế tại địa phương. Định giá theo lịch thực tế, không theo lịch của Bên bán.",
+      "deal_protection": "Giảm giá 8–10 tỷ/tháng cho phần còn lại khi mốc 3 hoặc mốc 4 trễ. Long-stop. Earn-out khối TM.",
+      "owner": "GĐ dự án + luật sư bên mua"
+    },
+    {
+      "id": "P-06",
+      "domain": "Triển khai",
+      "title": "Quan hệ khách hàng và cộng đồng: 35–45 khách góp vốn, cư dân lân cận, truyền thông tiêu cực; User không có bộ phận xử lý",
+      "description": "Khách góp vốn có thể đã quá hạn bàn giao (C-11), có giá khoá thấp (F-04) và hợp đồng có nguy cơ vô hiệu (L-01). Khi biết dự án đổi chủ, họ thường lập nhóm, đòi tiền hoặc đòi tiến độ, gửi đơn tới cơ quan nhà nước và báo chí. Việc đó kích hoạt thanh tra và có thể dẫn tới kê biên (L-08). Nhà lân cận có thể đã nứt lún do thi công cọc (C-10). Không agent nào sở hữu mảng quan hệ này. User không có CSKH, pháp chế hay truyền thông khủng hoảng cho BĐS.",
+      "evidence": "KHÔNG CÓ TÀI LIỆU (thiếu 1.8, 1.10, 2.8, 3.4); L-01, C-10, C-11, F-04",
+      "legal_basis": "Luật KD BĐS 29/2023/QH15; Bộ luật Dân sự 91/2015/QH13 (bồi thường) [CẦN XÁC MINH]",
+      "likelihood": 4,
+      "impact": 4,
+      "worst_case": "Khách chặn công trường, gửi đơn tập thể. Báo chí đưa tin 'dự án đổi chủ, khách mất tiền'. Cơ quan chức năng tạm dừng thủ tục. Phạt chậm bàn giao 55,5 tỷ (worst của CFO), cộng thêm chậm tiến độ chưa lượng hoá.",
+      "financial_exposure_vnd": 55500000000,
+      "mitigation": "Trong thẩm định: gửi thư xác nhận độc lập tới từng khách; khảo sát và chụp ảnh hiện trạng nhà lân cận; đọc báo chí và mạng xã hội. Sau closing: kịch bản truyền thông, một đầu mối CSKH, gặp khách hàng có luật sư tham dự.",
+      "deal_protection": "CP: thanh lý/chuyển đổi hợp đồng có xác nhận từng khách (L-01). Bồi hoàn không giới hạn mức cho khiếu nại phát sinh trước closing. Bên bán phối hợp đối thoại khách hàng theo TSA.",
+      "owner": "GĐ dự án + luật sư bên mua + bộ phận kinh doanh/CSKH (chưa có)"
+    },
+    {
+      "id": "P-07",
+      "domain": "Triển khai",
+      "title": "Quy trình ra quyết định của User dễ bị khai thác: Data Room trống, 30% trả khi ký, áp lực thời gian; chưa có trần giá và cơ chế phê duyệt nội bộ",
+      "description": "Bên bán chào 1.200 tỷ và đòi 360 tỷ khi ký mà không mở Data Room. Đây là kỹ thuật tạo áp lực nhắm vào bên mua thiếu kinh nghiệm. User là công ty cổ phần, nên giao dịch cỡ này có thể cần ĐHĐCĐ phê duyệt (ngưỡng tỷ lệ trên tổng tài sản theo Luật DN) và phải công bố thông tin nếu là công ty đại chúng [CẦN XÁC MINH]. Chưa có trần giá được HĐQT duyệt. Chưa có người nội bộ đủ chuyên môn để phản biện tư vấn. Báo cáo của Hội đồng này dựa hoàn toàn trên giả định, nên không được dùng làm số đàm phán.",
+      "evidence": "outputs/DD_khu-dan-cu-thu-nghiem-a_20261205/00_cong_thong_tin.md (cơ cấu 30/70, Data Room trống)",
+      "legal_basis": "Luật Doanh nghiệp 59/2020/QH14: thẩm quyền HĐQT/ĐHĐCĐ phê duyệt giao dịch, giao dịch với người có liên quan [CẦN XÁC MINH điều khoản và ngưỡng]",
+      "likelihood": 4,
+      "impact": 5,
+      "worst_case": "Lãnh đạo User ký LOI ràng buộc hoặc chuyển cọc 30% (360 tỷ) dưới áp lực 'có người mua khác', trước khi có bất kỳ xác minh nào.",
+      "financial_exposure_vnd": 360000000000,
+      "mitigation": "Nghị quyết HĐQT: trần giá, ngân sách thẩm định, cổng quyết định ở ngày 30/60/90, nguyên tắc 0 đồng trước khi có Data Room. Mọi tư vấn do User chọn, không nhận tư vấn do Bên bán giới thiệu.",
+      "deal_protection": "LOI không ràng buộc, 0 đồng cọc. SPA chỉ ký sau Cổng 0 (mục 2a).",
+      "owner": "HĐQT User"
+    },
+    {
+      "id": "P-08",
+      "domain": "Triển khai",
+      "title": "Rủi ro lây lan sang hoạt động kinh doanh chính của User qua bảo lãnh công ty mẹ và vỡ nợ chéo",
+      "description": "Ngân hàng cho vay dự án đối với một CĐT mới gần như chắc chắn đòi bảo lãnh của công ty mẹ (User), thế chấp tài sản khác hoặc điều khoản vỡ nợ chéo. Khi dự án thiếu vốn (P-04), rủi ro không dừng ở công ty dự án mà kéo cả bảng cân đối và hạn mức tín dụng của mảng kinh doanh chính.",
+      "evidence": "KHÔNG CÓ TÀI LIỆU về BCTC và hạn mức tín dụng của User",
+      "legal_basis": "Bộ luật Dân sự 91/2015/QH13 (bảo lãnh) [CẦN XÁC MINH]; quy định ngân hàng về cho vay BĐS [CẦN XÁC MINH]",
+      "likelihood": 4,
+      "impact": 5,
+      "worst_case": "Dự án vỡ dòng tiền. Ngân hàng gọi bảo lãnh của User, kích hoạt vỡ nợ chéo ở các khoản vay của mảng kinh doanh chính.",
+      "financial_exposure_vnd": 0,
+      "mitigation": "Giới hạn bảo lãnh của công ty mẹ bằng một trần cố định. Ưu tiên đối tác JV góp vốn (P-02 phương án d). Stress test bảng cân đối của User ở kịch bản Xấu nhất.",
+      "deal_protection": "Không áp dụng với Bên bán. Áp dụng trong hợp đồng tín dụng: không vỡ nợ chéo, bảo lãnh có trần.",
+      "owner": "HĐQT/CFO User"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 # MỤC LỤC KHO TRI THỨC & DATA ROOM
 
 > File này do skill **`kb-indexer`** duy trì. Có thể sửa tay, nhưng giữ nguyên cấu trúc các bảng.
-> Cập nhật lần cuối: 2026-12-01
+> Cập nhật lần cuối: 2026-12-05
 
 ## Cấu trúc thư mục
 
@@ -29,3 +29,5 @@
 ## Khoảng trống hồ sơ
 
 Data Room đang **trống** → toàn bộ hồ sơ ưu tiên **Cao** trong `project_data/README.md` đang thiếu. Mọi phân tích hiện tại chỉ có thể chạy ở chế độ `worst_case_ordered`.
+
+- Lần quét 2026-12-05: 1 file KB (không đổi, mã băm 9e8b67799b3d), 0 file Data Room. Thiếu toàn bộ hồ sơ ưu tiên Cao: 1.1–1.10, 1.13 (bắt buộc vì giao dịch mua 100% phần vốn góp), 2.1–2.6, 3.1–3.6.
