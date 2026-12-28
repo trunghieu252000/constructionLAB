@@ -1,8 +1,8 @@
 """Đo token thực tế của một phiên Claude Code, tách theo từng agent, đọc từ transcript.
 
 Chạy SAU KHI phiên thẩm định kết thúc (phiên còn chạy thì token còn tăng):
-    python3 dashboard/token_report.py <session_id>      # id hiện trong ô "Phiên" của dashboard
-    python3 dashboard/token_report.py latest            # phiên thật mới nhất trong outputs/_events/
+    .venv/bin/python dashboard/token_report.py <session_id>      # id hiện trong ô "Phiên" của dashboard
+    .venv/bin/python dashboard/token_report.py latest            # phiên thật mới nhất trong ket_qua/_nhat_ky/
 
 Transcript: <config>/projects/<project>/<session_id>.jsonl (Main) và
             <config>/projects/<project>/<session_id>/subagents/agent-*.jsonl (+ .meta.json ghi agentType).
@@ -17,7 +17,7 @@ import os
 import sys
 
 PROJECT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-EVENTS_DIR = os.path.join(PROJECT_DIR, "outputs", "_events")
+EVENTS_DIR = os.path.join(PROJECT_DIR, "ket_qua", "_nhat_ky")
 USAGE_FIELDS = ("input_tokens", "cache_creation_input_tokens", "cache_read_input_tokens", "output_tokens")
 COLUMN_TITLES = ("Input mới", "Ghi cache", "Đọc cache", "Đầu ra")
 MAIN_AGENT = "main"
@@ -113,12 +113,12 @@ def format_report(session_id, report):
 
 def main():
     parser = argparse.ArgumentParser(description="Đo token theo agent của một phiên Claude Code")
-    parser.add_argument("session", help='session_id, hoặc "latest" = phiên thật mới nhất trong outputs/_events/')
+    parser.add_argument("session", help='session_id, hoặc "latest" = phiên thật mới nhất trong ket_qua/_nhat_ky/')
     parser.add_argument("--json", dest="json_path", help="ghi thêm kết quả ra file JSON")
     args = parser.parse_args()
     session_id = latest_session_id() if args.session == "latest" else args.session
     if not session_id:
-        print("Không tìm thấy phiên nào trong outputs/_events/.", file=sys.stderr)
+        print("Không tìm thấy phiên nào trong ket_qua/_nhat_ky/.", file=sys.stderr)
         return 1
     transcript = find_main_transcript(session_id)
     if not transcript:
@@ -133,4 +133,6 @@ def main():
 
 
 if __name__ == "__main__":
+    for stream in (sys.stdout, sys.stderr):  # Windows mặc định không in được tiếng Việt khi chuyển hướng
+        stream.reconfigure(encoding="utf-8")
     sys.exit(main())

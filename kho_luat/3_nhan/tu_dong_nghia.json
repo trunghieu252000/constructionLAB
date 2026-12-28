@@ -1,0 +1,22 @@
+{
+ "sổ đỏ": ["giấy chứng nhận quyền sử dụng đất"],
+ "sổ hồng": ["giấy chứng nhận quyền sử dụng đất", "quyền sở hữu tài sản gắn liền với đất"],
+ "mua lại dự án": ["chuyển nhượng toàn bộ hoặc một phần dự án bất động sản", "chuyển nhượng dự án"],
+ "mua dự án": ["chuyển nhượng toàn bộ hoặc một phần dự án bất động sản", "chuyển nhượng dự án"],
+ "sang nhượng dự án": ["chuyển nhượng dự án"],
+ "tiền đất": ["tiền sử dụng đất", "tiền thuê đất"],
+ "chuyển mục đích": ["chuyển mục đích sử dụng đất"],
+ "đền bù": ["bồi thường, hỗ trợ, tái định cư"],
+ "giải tỏa": ["bồi thường, hỗ trợ, tái định cư", "thu hồi đất"],
+ "bán nhà trên giấy": ["nhà ở hình thành trong tương lai", "công trình xây dựng hình thành trong tương lai"],
+ "bán trên giấy": ["hình thành trong tương lai"],
+ "đặt cọc": ["tiền đặt cọc", "thu tiền đặt cọc"],
+ "bảo lãnh": ["bảo lãnh nghĩa vụ tài chính"],
+ "chậm triển khai": ["chậm tiến độ sử dụng đất", "không đưa đất vào sử dụng"],
+ "bỏ hoang": ["không đưa đất vào sử dụng"],
+ "chậm nộp": ["tiền chậm nộp", "khoản tiền bổ sung"],
+ "hoàn công": ["nghiệm thu hoàn thành công trình"],
+ "vốn tối thiểu": ["vốn chủ sở hữu", "không thấp hơn 20% tổng vốn đầu tư"],
+ "nhà xã hội": ["nhà ở xã hội"],
+ "mua cổ phần": ["chuyển nhượng cổ phần", "góp vốn, mua cổ phần, mua phần vốn góp"]
+}

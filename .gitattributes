@@ -1,0 +1,3 @@
+# Không đổi ký tự xuống dòng trên Windows: mã băm của bản gốc và bản đọc phải giữ nguyên.
+kho_luat/** -text
+ho_so_du_an/** -text

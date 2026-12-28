@@ -60,6 +60,18 @@ def test_parse_findings_reads_every_block_and_scores_it():
     assert findings["L-02"]["level"] == "TRUNG BÌNH"  # 2 x 3 = 6
 
 
+def test_parse_findings_keeps_legal_basis_and_wrapped_values():
+    text = ('- id: L-01\n  title: "Thế chấp"\n  worst_case: "Ngân hàng phát mãi\n    trước khi sang tên"\n'
+            '  legal_basis: >\n    “phải thực hiện giải chấp”\n    (29/2023/QH15, Điều 40 khoản 1)\n  mitigation: Trả thẳng ngân hàng\n  impact: 4\n')
+
+    finding = parse_findings(text)[0]
+
+    assert finding["worst_case"] == "Ngân hàng phát mãi trước khi sang tên"
+    assert finding["legal_basis"] == "“phải thực hiện giải chấp” (29/2023/QH15, Điều 40 khoản 1)"
+    assert finding["mitigation"] == "Trả thẳng ngân hàng"
+    assert finding["impact"] == 4
+
+
 def test_parse_findings_later_block_with_same_id_wins():
     text = "- id: P-01\n  likelihood: 1\n  impact: 1\n\n- id: P-01\n  likelihood: 5\n  impact: 5\n"
 
@@ -94,19 +106,19 @@ def test_parse_verdict(text, expected):
 
 def test_build_event_marks_main_session_tool_calls_as_main():
     record = hook.build_event({"hook_event_name": "PreToolUse", "session_id": "s1", "tool_name": "Read",
-                               "tool_use_id": "t1", "tool_input": {"file_path": "knowledge_base/INDEX.md"}}, now=1.0)
+                               "tool_use_id": "t1", "tool_input": {"file_path": "kho_luat/INDEX.md"}}, now=1.0)
 
     assert record["agent_type"] == "main"
-    assert record["target"] == "knowledge_base/INDEX.md"
+    assert record["target"] == "kho_luat/INDEX.md"
 
 
 def test_build_event_keeps_subagent_identity_on_tool_calls():
     record = hook.build_event({"hook_event_name": "PreToolUse", "session_id": "s1", "agent_id": "a1",
                                "agent_type": "legal-advisor", "tool_name": "Bash", "tool_use_id": "t2",
-                               "tool_input": {"command": "ls project_data", "description": "Liệt kê"}}, now=1.0)
+                               "tool_input": {"command": "ls ho_so_du_an", "description": "Liệt kê"}}, now=1.0)
 
     assert (record["agent_type"], record["agent_id"]) == ("legal-advisor", "a1")
-    assert record["target"] == "ls project_data"
+    assert record["target"] == "ls ho_so_du_an"
     assert record["description"] == "Liệt kê"
 
 
@@ -140,7 +152,7 @@ def test_build_event_caps_long_text_and_keeps_full_reports():
 def test_events_file_path_sanitizes_session_id(tmp_path):
     path = hook.events_file_path(str(tmp_path), "../../etc/passwd")
 
-    assert os.path.dirname(path) == os.path.join(str(tmp_path), "outputs", "_events")
+    assert os.path.dirname(path) == os.path.join(str(tmp_path), "ket_qua", "_nhat_ky")
     assert os.path.basename(path) == "______etc_passwd.jsonl"
 
 
@@ -151,8 +163,69 @@ def test_main_appends_one_json_line_per_event(tmp_path, monkeypatch):
             {"hook_event_name": "UserPromptSubmit", "session_id": "abc", "prompt": prompt})))
         assert hook.main() == 0
 
-    lines = (tmp_path / "outputs" / "_events" / "abc.jsonl").read_text(encoding="utf-8").splitlines()
+    lines = (tmp_path / "ket_qua" / "_nhat_ky" / "abc.jsonl").read_text(encoding="utf-8").splitlines()
     assert [json.loads(line)["prompt"] for line in lines] == ["câu 1", "câu 2"]
+
+
+def test_append_event_locks_far_from_data_on_windows(tmp_path, monkeypatch):
+    """Giả lập msvcrt: khoá/mở cùng một vị trí ngoài vùng dữ liệu, nội dung vẫn nối vào cuối file."""
+    calls = []
+
+    class FakeMsvcrt:
+        LK_LOCK, LK_UNLCK = "lock", "unlock"
+
+        @staticmethod
+        def locking(fd, mode, size):
+            calls.append((mode, os.lseek(fd, 0, os.SEEK_CUR), size))
+
+    monkeypatch.setattr(hook, "fcntl", None)
+    monkeypatch.setattr(hook, "msvcrt", FakeMsvcrt, raising=False)
+    path = tmp_path / "a.jsonl"
+    hook.append_event(str(path), {"n": 1})
+    hook.append_event(str(path), {"n": 2})
+
+    assert path.read_bytes() == b'{"n": 1}\n{"n": 2}\n'
+    assert calls == [("lock", hook.WINDOWS_LOCK_OFFSET, 1), ("unlock", hook.WINDOWS_LOCK_OFFSET, 1)] * 2
+
+
+def test_open_dashboard_starts_once_and_skips_foreign_port(monkeypatch):
+    import http.server
+    import threading
+
+    import open_dashboard
+
+    # Cổng đầu do chương trình khác chiếm, cổng sau còn trống
+    foreign = http.server.ThreadingHTTPServer((server.HOST, 0), http.server.SimpleHTTPRequestHandler)
+    foreign.RequestHandlerClass.log_message = lambda *args: None
+    threading.Thread(target=foreign.serve_forever, daemon=True).start()
+    with open_dashboard.socket.socket() as probe:
+        probe.bind((server.HOST, 0))
+        free_port = probe.getsockname()[1]
+    monkeypatch.setattr(open_dashboard, "PORTS", [foreign.server_port, free_port])
+    started = []
+    real_start = open_dashboard.start_server
+    monkeypatch.setattr(open_dashboard, "start_server", lambda port: started.append(real_start(port)) or started[-1])
+    try:
+        assert open_dashboard.ensure_server() == free_port
+        assert open_dashboard.ensure_server() == free_port
+        assert len(started) == 1
+    finally:
+        for process in started:
+            process.kill()
+            process.wait()
+        foreign.shutdown()
+        foreign.server_close()
+
+
+def test_hooks_run_without_a_shell():
+    """Hook phải gọi thẳng Python (có args): trên Windows không có Git Bash, hook dạng shell lỗi có thể chặn tool."""
+    with open(os.path.join(PROJECT_DIR, ".claude", "settings.json"), encoding="utf-8") as handle:
+        settings = json.load(handle)
+    hooks = [h for groups in settings["hooks"].values() for g in groups for h in g["hooks"]]
+    assert hooks
+    for entry in hooks:
+        assert entry["command"] == "${CLAUDE_PROJECT_DIR}/.venv/bin/python"
+        assert os.path.isfile(entry["args"][-1].replace("${CLAUDE_PROJECT_DIR}", PROJECT_DIR))
 
 
 def test_main_never_fails_on_bad_input(monkeypatch, capsys):
@@ -170,9 +243,14 @@ def _write_session(events_dir, session_id, records, mtime):
     os.utime(path, (mtime, mtime))
 
 
-def test_list_sessions_newest_first_with_first_prompt(tmp_path):
-    _write_session(tmp_path, "old", [{"event": "UserPromptSubmit", "prompt": "dự án A"}], 100)
-    _write_session(tmp_path, "new", [{"event": "SessionStart"}, {"event": "UserPromptSubmit", "prompt": "dự án B"}], 200)
+REVIEW_EVENT = {"event": "SubagentStart", "agent_type": "legal-advisor"}
+KB_CHECK = {"event": "PreToolUse", "agent_type": "main", "tool_name": "Skill", "target": "kb-indexer"}
+
+
+def test_list_sessions_shows_only_reviews_newest_first(tmp_path):
+    _write_session(tmp_path, "old", [{"event": "UserPromptSubmit", "prompt": "dự án A"}, REVIEW_EVENT], 100)
+    _write_session(tmp_path, "new", [{"event": "SessionStart"}, {"event": "UserPromptSubmit", "prompt": "dự án B"}, KB_CHECK], 200)
+    _write_session(tmp_path, "chat", [{"event": "UserPromptSubmit", "prompt": "legal-advisor là ai?"}, {"event": "Stop", "agent_type": "main"}], 300)
 
     sessions = server.list_sessions(str(tmp_path))
 
@@ -181,8 +259,8 @@ def test_list_sessions_newest_first_with_first_prompt(tmp_path):
 
 
 def test_resolve_session_path_rejects_traversal_and_resolves_latest(tmp_path):
-    _write_session(tmp_path, "a", [], 100)
-    _write_session(tmp_path, "b", [], 200)
+    _write_session(tmp_path, "a", [REVIEW_EVENT], 100)
+    _write_session(tmp_path, "b", [REVIEW_EVENT], 200)
 
     assert server.resolve_session_path("latest", str(tmp_path)).endswith("b.jsonl")
     assert server.resolve_session_path("a", str(tmp_path)).endswith("a.jsonl")
@@ -226,8 +304,27 @@ def test_resolve_static_path_serves_flat_files_only(tmp_path):
     assert server.resolve_static_path("secret.py", str(tmp_path)) is None
 
 
+def test_page_and_its_script_load_over_http():
+    import threading
+    import urllib.error
+    import urllib.request
+
+    httpd = server.ThreadingHTTPServer(("127.0.0.1", 0), server.DashboardHandler)
+    threading.Thread(target=httpd.serve_forever, daemon=True).start()
+    base = "http://127.0.0.1:%d" % httpd.server_address[1]
+    try:
+        for url, filename in (("/", server.INDEX_HTML), ("/static/live-common.js", os.path.join(server.STATIC_DIR, "live-common.js"))):
+            with urllib.request.urlopen(base + url, timeout=5) as response, open(filename, "rb") as handle:
+                assert response.read() == handle.read(), url
+        with pytest.raises(urllib.error.HTTPError):
+            urllib.request.urlopen(base + "/3d", timeout=5)
+    finally:
+        httpd.shutdown()
+        httpd.server_close()
+
+
 def test_static_pages_exist_for_every_route():
-    for path in (server.INDEX_HTML, server.ROOM_3D_HTML, os.path.join(server.STATIC_DIR, "live-common.js")):
+    for path in (server.INDEX_HTML, os.path.join(server.STATIC_DIR, "live-common.js")):
         assert os.path.isfile(path), path
 
 
@@ -238,7 +335,7 @@ def test_every_local_module_imported_by_pages_is_servable():
         with open(os.path.join(server.STATIC_DIR, name), encoding="utf-8") as handle:
             imported.update(regex.findall(r'["\']/static/([A-Za-z0-9_-]+\.js)["\']', handle.read()))
 
-    assert {"live-common.js", "room-3d.js", "office-props.js", "office-hud.js"} <= imported
+    assert imported == {"live-common.js"}
     for name in imported:
         assert server.resolve_static_path(name) is not None, name
 
@@ -250,7 +347,7 @@ def test_main_skips_internal_agent_events_without_agent_type(tmp_path, monkeypat
          "last_assistant_message": "câu trả lời của main"})))
 
     assert hook.main() == 0
-    assert not (tmp_path / "outputs" / "_events" / "abc.jsonl").exists()
+    assert not (tmp_path / "ket_qua" / "_nhat_ky" / "abc.jsonl").exists()
 
 
 def test_internal_agent_detection_keeps_main_and_named_subagents():

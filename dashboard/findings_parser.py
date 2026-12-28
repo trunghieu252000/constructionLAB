@@ -20,7 +20,7 @@ FINDING_START = re.compile(r"^[ \t]*-[ \t]*id:\s*[\"']?([LCFP]-\d+)[\"']?", re.M
 FIELD_LINE = re.compile(r"^\s*([a-z_]+):\s*(.*?)\s*$")
 BLOCK_END = re.compile(r"^\s*(```|#{1,6}\s)")
 VERDICT = re.compile(r"Phán quyết[^\n]*?(NO-GO|CONDITIONAL GO|GO)\b", re.IGNORECASE)
-TEXT_FIELDS = ("domain", "title", "worst_case", "evidence")
+TEXT_FIELDS = ("domain", "title", "description", "worst_case", "evidence", "legal_basis", "mitigation", "deal_protection", "owner")
 INT_FIELDS = ("likelihood", "impact", "financial_exposure_vnd")
 
 
@@ -57,8 +57,22 @@ def _block_lines(text, start):
     return block
 
 
+def _join_wrapped(lines):
+    """Gộp giá trị dài bị xuống dòng (kể cả dạng `key: >` / `key: |`) về một dòng cho mỗi trường."""
+    joined = []
+    for line in lines:
+        if not line.strip():
+            continue
+        if joined and not FIELD_LINE.match(re.sub(r"^\s*-\s*", "", line)):
+            joined[-1] = re.sub(r":\s*[>|][+-]?\s*$", ":", joined[-1]) + " " + line.strip()
+        else:
+            joined.append(line)
+    return joined
+
+
 def _parse_block(lines):
     finding = {}
+    lines = _join_wrapped(lines)
     for index, line in enumerate(lines):
         stripped = re.sub(r"^\s*-\s*", "", line) if index == 0 else line
         match = FIELD_LINE.match(stripped)

@@ -1,6 +1,6 @@
-"""Dashboard realtime cho pipeline thẩm định: đọc outputs/_events/*.jsonl và đẩy qua SSE.
+"""Dashboard realtime cho pipeline thẩm định: đọc ket_qua/_nhat_ky/*.jsonl và đẩy qua SSE.
 
-Chạy:  python3 dashboard/server.py [--port 8765]
+Chạy:  .venv/bin/python dashboard/server.py [--port 8765]
 Mở:    http://127.0.0.1:8765
 
 Chỉ bind 127.0.0.1 (log chứa nguyên văn báo cáo thẩm định). Chỉ dùng stdlib (Python 3.9).
@@ -18,10 +18,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from findings_parser import parse_findings, parse_verdict  # noqa: E402
 
 PROJECT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-EVENTS_DIR = os.path.join(PROJECT_DIR, "outputs", "_events")
+EVENTS_DIR = os.path.join(PROJECT_DIR, "ket_qua", "_nhat_ky")
 STATIC_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "static")
 INDEX_HTML = os.path.join(STATIC_DIR, "index.html")
-ROOM_3D_HTML = os.path.join(STATIC_DIR, "3d.html")
 STATIC_PREFIX = "/static/"
 STATIC_FILE_PATTERN = re.compile(r"^[A-Za-z0-9_-]+\.(js|css|html)$")
 CONTENT_TYPES = {"js": "text/javascript; charset=utf-8", "css": "text/css; charset=utf-8", "html": "text/html; charset=utf-8"}
@@ -31,10 +30,28 @@ TAIL_POLL_SECONDS = 0.4
 KEEPALIVE_SECONDS = 15
 SESSION_ID_PATTERN = re.compile(r"^[A-Za-z0-9_-]+$")
 PROMPT_PREVIEW_CHARS = 120
+# Một phiên là lần thẩm định khi đã kiểm kho luật hoặc đã gọi một trong 5 vai; các phiên hỏi đáp thường không hiện.
+PIPELINE_AGENTS = {"legal-advisor", "construction-qc", "finance-cfo", "project-director", "excel-assistant"}
+_known_reviews = set()
+
+
+def is_review(path):
+    if path in _known_reviews:
+        return True
+    with open(path, encoding="utf-8") as handle:
+        for line in handle:
+            try:
+                record = json.loads(line)
+            except ValueError:
+                continue
+            if record.get("agent_type") in PIPELINE_AGENTS or (record.get("tool_name") == "Skill" and record.get("target") == "kb-indexer"):
+                _known_reviews.add(path)
+                return True
+    return False
 
 
 def list_sessions(events_dir=EVENTS_DIR):
-    """Các phiên có log, mới nhất trước, kèm câu hỏi đầu tiên của User để dễ nhận ra."""
+    """Các lần thẩm định, mới nhất trước, kèm câu hỏi đầu tiên của User để dễ nhận ra."""
     if not os.path.isdir(events_dir):
         return []
     sessions = []
@@ -42,6 +59,8 @@ def list_sessions(events_dir=EVENTS_DIR):
         if not name.endswith(".jsonl"):
             continue
         path = os.path.join(events_dir, name)
+        if not is_review(path):
+            continue
         sessions.append({
             "id": name[: -len(".jsonl")],
             "mtime": os.path.getmtime(path),
@@ -96,10 +115,10 @@ class DashboardHandler(BaseHTTPRequestHandler):
         query = parse_qs(url.query)
         if url.path == "/":
             self._send_file(INDEX_HTML, "text/html; charset=utf-8")
-        elif url.path == "/3d":
-            self._send_file(ROOM_3D_HTML, "text/html; charset=utf-8")
         elif url.path.startswith(STATIC_PREFIX):
             self._send_static(url.path[len(STATIC_PREFIX):])
+        elif url.path == "/api/info":  # open_dashboard.py dùng để nhận ra đúng server của project này
+            self._send_json({"project_dir": PROJECT_DIR})
         elif url.path == "/api/sessions":
             self._send_json(list_sessions())
         elif url.path == "/api/stream":
@@ -144,7 +163,7 @@ class DashboardHandler(BaseHTTPRequestHandler):
         self.end_headers()
         try:
             self._tail(path)
-        except (BrokenPipeError, ConnectionResetError):
+        except ConnectionError:
             return  # trình duyệt đóng tab hoặc đổi phiên
 
     def _tail(self, path):
@@ -192,4 +211,6 @@ def main():
 
 
 if __name__ == "__main__":
+    for stream in (sys.stdout, sys.stderr):  # Windows mặc định không in được tiếng Việt khi chuyển hướng
+        stream.reconfigure(encoding="utf-8")
     main()

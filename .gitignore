@@ -1,4 +1,4 @@
-# Môi trường Python — tự tạo lại bởi .claude/hooks/setup_env.sh, KHÔNG commit
+# Môi trường Python — tự tạo lại bởi .claude/hooks/setup_env.py, KHÔNG commit
 .venv/
 __pycache__/
 .pytest_cache/
@@ -9,9 +9,10 @@ __pycache__/
 # macOS
 .DS_Store
 
-# LƯU Ý: project_data/ và outputs/ CỐ Ý không bị ignore,
-# vì Claude Code on the web chỉ thấy những gì có trong repo.
-# => Repo BẮT BUỘC phải là private.
+# Dữ liệu tạm của cong_cu/kho.py (danh mục Công báo, chỉ mục tìm kiếm), tạo lại được
+.cache/
 
-# Phiên MẪU của dashboard (python3 dashboard/demo_session.py), không phải kết quả thẩm định thật
-outputs/_events/demo-*.jsonl
+# LƯU Ý: ho_so_du_an/ và ket_qua/ không bị ignore. Nếu có đẩy lên GitHub thì repo BẮT BUỘC phải private.
+
+# Nhật ký phiên: chứa nguyên văn trò chuyện và thông tin cá nhân, chỉ giữ trên máy
+ket_qua/_nhat_ky/*.jsonl

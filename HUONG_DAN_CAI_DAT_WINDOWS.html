@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hướng dẫn cài đặt trên Windows</title>
+<style>
+  body { font: 16px/1.6 "Segoe UI", system-ui, sans-serif; color: #1d2733; background: #fff; max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 28px; line-height: 1.25; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 36px 0 8px; padding-top: 16px; border-top: 1px solid #d9dfe6; }
+  li { margin: 6px 0; }
+  a { color: #0b5cad; }
+  code { font: 14px Consolas, Menlo, monospace; background: #eef2f6; padding: 2px 5px; border-radius: 4px; overflow-wrap: anywhere; }
+  pre { background: #eef2f6; padding: 12px 14px; border-radius: 6px; overflow-x: auto; }
+  pre code { padding: 0; background: none; overflow-wrap: normal; }
+  .note { background: #fff6dd; padding: 10px 14px; border-radius: 6px; }
+  .table { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { text-align: left; vertical-align: top; padding: 10px; border-bottom: 1px solid #d9dfe6; }
+  th { background: #eef2f6; }
+  @media print { body { padding: 0; max-width: none; } h2 { break-after: avoid; } tr { break-inside: avoid; } }
+</style>
+</head>
+<body>
+<h1>Cài đặt hệ thống thẩm định M&amp;A bất động sản trên Windows</h1>
+<p>Bước 1 đến 4 chỉ làm một lần trên mỗi máy. Không cần cài git hay Node.js.</p>
+
+<h2>Cần chuẩn bị</h2>
+<ul>
+  <li>Máy Windows 10 hoặc 11, có mạng internet.</li>
+  <li>Tài khoản Claude <strong>trả phí</strong> (Pro, Max, Ultra, Team hoặc Enterprise). Gói miễn phí không dùng được tab Code.</li>
+  <li>Thư mục project <code>building</code> từ máy cũ (khoảng 200 MB, không tính <code>.venv</code>).</li>
+</ul>
+
+<h2>Bước 1. Cài Python 3</h2>
+<ol>
+  <li>Tải bản mới nhất tại <a href="https://www.python.org/downloads/windows/">python.org/downloads/windows</a>.</li>
+  <li>Chạy file vừa tải. Nếu có ô <strong>Add python.exe to PATH</strong> thì đánh dấu vào, rồi cài đặt.</li>
+</ol>
+
+<h2>Bước 2. Cài Claude Desktop</h2>
+<ol>
+  <li>Tải tại <a href="https://claude.com/download">claude.com/download</a> và cài đặt.</li>
+  <li>Mở Claude từ Start menu và đăng nhập.</li>
+</ol>
+
+<h2>Bước 3. Chép project sang máy</h2>
+<ol>
+  <li>Chép cả thư mục <code>building</code> vào ổ <code>C:</code> rồi đổi tên thành <code>constructionAI</code>, để có đường dẫn <code>C:\constructionAI</code>.</li>
+  <li>Kiểm tra: mở <code>C:\constructionAI</code> phải thấy ngay file <code>setup-windows.bat</code> và <code>CLAUDE.md</code>, không bị lồng thêm một thư mục nữa.</li>
+  <li>Kiểm tra có thư mục <code>.claude</code>. Thiếu thư mục này thì 5 agent không hoạt động. Trên Mac nó bị ẩn, nhấn <code>Cmd + Shift + .</code> để hiện.</li>
+</ol>
+<p>Bỏ qua thư mục <code>.venv</code> và file <code>.git</code>, máy mới không cần. Nên chép cả thư mục <code>.cache</code> để lần đầu tra luật không phải chờ tạo lại chỉ mục.</p>
+<p class="note"><strong>Hồ sơ mật.</strong> Thư mục <code>ho_so_du_an</code> và <code>ket_qua</code> chứa thông tin giao dịch. Nên chép bằng USB hoặc ổ cứng, tránh gửi qua dịch vụ công cộng.</p>
+
+<h2>Bước 4. Chạy file cài đặt</h2>
+<ol>
+  <li>Nhấp đúp <code>setup-windows.bat</code>.</li>
+  <li>Nếu Windows hiện cảnh báo bảo vệ máy, kiểm tra đúng là file trong thư mục này, rồi chọn <strong>More info</strong> và <strong>Run anyway</strong>.</li>
+  <li>Chờ đến khi hiện <code>SETUP OK</code>, rồi nhấn phím bất kỳ để đóng.</li>
+</ol>
+
+<h2>Bước 5. Mở project trong Claude</h2>
+<ol>
+  <li>Mở Claude Desktop, chọn tab <strong>Code</strong> ở đầu thanh bên. Tab Chat không chạy được hệ thống này.</li>
+  <li>Ở hàng nút cạnh ô nhập, chọn môi trường trong nhóm <strong>Local</strong>.</li>
+  <li>Bấm nút chọn thư mục, chọn <strong>Open folder…</strong>, rồi chọn <code>C:\constructionAI</code>.</li>
+  <li>Nếu Claude hỏi có tin tưởng thư mục này không, chọn đồng ý.</li>
+</ol>
+
+<h2>Bước 6. Kiểm tra</h2>
+<p>Gõ lần lượt ba câu sau vào ô nhập:</p>
+<div class="table"><table>
+  <tr><th>Gõ câu này</th><th>Kết quả đúng</th></tr>
+  <tr><td>Kiểm tra kho luật còn nguyên vẹn không</td><td>Claude báo số văn bản trong kho và 0 vấn đề, không báo lỗi Python.</td></tr>
+  <tr><td>Điều kiện chuyển nhượng dự án bất động sản là gì?</td><td>Claude trả lời kèm câu trích nguyên văn, số hiệu và Điều luật.</td></tr>
+  <tr><td>Tôi muốn coi agent hoạt động</td><td>Trình duyệt tự mở trang theo dõi agent. Trang có thể gần như trống nếu chưa thẩm định lần nào.</td></tr>
+</table></div>
+<p>Cả ba đều đúng là cài đặt xong.</p>
+
+<h2>Sử dụng hằng ngày</h2>
+<ul>
+  <li><strong>Hỏi một câu lẻ:</strong> cứ gõ câu hỏi, Claude tra kho luật và trả lời có trích dẫn.</li>
+  <li><strong>Thêm dự án mới:</strong> sao chép thư mục <code>ho_so_du_an\_mau_du_an_moi</code>, đổi tên thành tên dự án (không dấu, nối bằng gạch ngang), rồi chép hồ sơ vào các thư mục con. Mỗi dự án một thư mục riêng.</li>
+  <li><strong>Thẩm định:</strong> mô tả dự án cho Claude. Claude sẽ hỏi 3–5 câu trước khi chạy.</li>
+  <li><strong>Xem agent làm việc:</strong> nói "tôi muốn coi agent hoạt động".</li>
+  <li><strong>Lấy kết quả:</strong> file Excel nằm trong <code>ket_qua</code>, theo tên dự án và ngày. Đây là bản nháp, chờ chuyên gia duyệt ở sheet 9.</li>
+  <li><strong>Sao lưu:</strong> định kỳ chép <code>ho_so_du_an</code>, <code>ket_qua</code> và <code>kho_luat</code> sang nơi an toàn. Project không dùng git nên không có bản lưu tự động.</li>
+</ul>
+
+<h2>Khi gặp lỗi</h2>
+<div class="table"><table>
+  <tr><th>Hiện tượng</th><th>Cách xử lý</th></tr>
+  <tr><td><code>Python 3 was not found</code></td><td>Làm lại Bước 1, rồi chạy lại <code>setup-windows.bat</code>.</td></tr>
+  <tr><td><code>SETUP FAILED</code>, có chữ "pip install thất bại"</td><td>Kiểm tra mạng rồi chạy lại. Mạng công ty có thể chặn trang pypi.org, hãy thử mạng khác hoặc hỏi bộ phận IT.</td></tr>
+  <tr><td>Claude báo thiếu <code>.venv</code></td><td>Chạy lại <code>setup-windows.bat</code>.</td></tr>
+  <tr><td>Tab Code yêu cầu nâng cấp</td><td>Tài khoản đang ở gói miễn phí, cần chuyển sang gói trả phí.</td></tr>
+  <tr><td>Claude không biết 5 agent hoặc không theo quy trình</td><td>Kiểm tra đã chọn đúng thư mục <code>C:\constructionAI</code> và có thư mục <code>.claude</code>, rồi mở phiên mới.</td></tr>
+  <tr><td>Claude báo file <code>.doc</code> cần LibreOffice</td><td>Cài LibreOffice tại <a href="https://www.libreoffice.org/download/">libreoffice.org/download</a>. Chỉ cần khi nạp văn bản luật dạng <code>.doc</code> đời cũ.</td></tr>
+  <tr><td>Trang theo dõi không tự mở</td><td>Mở Command Prompt, chạy hai lệnh bên dưới, rồi vào <a href="http://127.0.0.1:8765">http://127.0.0.1:8765</a>. Giữ cửa sổ đó mở trong lúc xem.</td></tr>
+</table></div>
+<pre><code>cd /d C:\constructionAI
+.venv\Scripts\python dashboard\server.py</code></pre>
+<p>Nếu vẫn lỗi, chụp màn hình thông báo rồi gửi vào Claude để được hướng dẫn tiếp.</p>
+</body>
+</html>

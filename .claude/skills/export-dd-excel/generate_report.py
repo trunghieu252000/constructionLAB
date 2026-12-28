@@ -21,6 +21,8 @@ from openpyxl.utils import get_column_letter
 from openpyxl.worksheet.datavalidation import DataValidation
 from openpyxl.worksheet.worksheet import Worksheet
 
+from expert_review import build_review_sheet, has_expert_input
+
 # ---------------------------------------------------------------- constants
 SCORE_CRITICAL = 15
 SCORE_HIGH = 8
@@ -35,6 +37,10 @@ LEVELS = (LEVEL_CRITICAL, LEVEL_HIGH, LEVEL_MEDIUM, LEVEL_LOW)
 
 VALID_DOMAINS = ("Pháp lý", "Kỹ thuật", "Tài chính", "Triển khai")
 VALID_DECISIONS = ("NO-GO", "CONDITIONAL GO", "GO")
+# Mã nội bộ -> chữ hiện cho người đọc (cùng chữ với dashboard). Không để lộ mã GO/NO-GO trong báo cáo.
+DECISION_LABELS = {"NO-GO": "KHÔNG NÊN MUA", "CONDITIONAL GO": "CHỈ MUA NẾU ĐÁP ỨNG ĐIỀU KIỆN", "GO": "TIẾN HÀNH MUA"}
+AGENT_LABELS = {"legal-advisor": "Pháp chế", "construction-qc": "Kỹ sư xây dựng", "finance-cfo": "Tài chính",
+                "project-director": "Giám đốc dự án", "excel-assistant": "Trợ lý"}
 VALID_CONFIDENCE = ("Thấp", "Trung bình", "Cao")
 VALID_CLARIFICATION = ("clarified", "worst_case_ordered")
 VALID_PRIORITIES = ("Cao", "Trung bình", "Thấp")
@@ -43,7 +49,7 @@ DATE_PATTERN = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 SHEET_SUMMARY = "1. Tổng quan"
 SHEET_RISKS = "2. Ma trận rủi ro"
 SHEET_HEATMAP = "3. Bản đồ nhiệt"
-SHEET_BREAKERS = "4. Deal-breakers"
+SHEET_BREAKERS = "4. Điểm chặn giao dịch"
 SHEET_ASSUMPTIONS = "5. Phản biện giả định"
 SHEET_PRICE = "6. Điều chỉnh giá"
 SHEET_REQUESTS = "7. Yêu cầu tài liệu"
@@ -62,9 +68,9 @@ RISK_COLUMNS: Tuple[Tuple[str, str, int], ...] = (
     ("=score", "Điểm", 8),
     ("=level", "Mức độ", 15),
     ("worst_case", "Kịch bản xấu nhất", 45),
-    ("financial_exposure_vnd", "Phơi nhiễm tối đa (VNĐ)", 20),
+    ("financial_exposure_vnd", "Thiệt hại tối đa (VNĐ)", 20),
     ("mitigation", "Xác minh / Giảm thiểu", 45),
-    ("deal_protection", "Bảo vệ trong HĐ (SPA)", 40),
+    ("deal_protection", "Bảo vệ trong hợp đồng", 40),
     ("owner", "Phụ trách", 16),
     ("status", "Trạng thái", 12),
 )
@@ -323,8 +329,8 @@ def _summary_kpis(last_risk_row: int, n_breakers: int) -> List[Tuple[str, Any, b
     kpis: List[Tuple[str, Any, bool]] = [
         (f"Số rủi ro {level}", f'=COUNTIF({level_range},"{level}")', False) for level in LEVELS
     ]
-    kpis.append(("Tổng phơi nhiễm tối đa (VNĐ)", f"=SUM({exposure_range})", True))
-    kpis.append(("Số deal-breakers", n_breakers, False))
+    kpis.append(("Tổng thiệt hại tối đa (VNĐ)", f"=SUM({exposure_range})", True))
+    kpis.append(("Số điểm chặn giao dịch", n_breakers, False))
     return kpis
 
 
@@ -340,7 +346,7 @@ def _write_label_values(ws: Worksheet, start_row: int, pairs: Sequence[Tuple[str
     return row
 
 
-def build_summary_sheet(ws: Worksheet, data: Dict[str, Any], last_risk_row: int) -> None:
+def build_summary_sheet(ws: Worksheet, data: Dict[str, Any], last_risk_row: int, review_status: str) -> None:
     meta, verdict = data["meta"], data["verdict"]
     ws.title = SHEET_SUMMARY
     ws.column_dimensions["A"].width, ws.column_dimensions["B"].width = 34, 110
@@ -350,13 +356,17 @@ def build_summary_sheet(ws: Worksheet, data: Dict[str, Any], last_risk_row: int)
     if meta["clarification_status"] == "worst_case_ordered":
         ws.cell(row=2, column=1, value="⚠ BÁO CÁO CHẠY VỚI GIẢ ĐỊNH RỦI RO CAO NHẤT — dữ kiện thiếu được giả định theo hướng bất lợi nhất")
         ws.cell(row=2, column=1).font = Font(bold=True, color="C00000")
+    ws.cell(row=row, column=1, value="CHUYÊN GIA DUYỆT").font = FONT_BOLD
+    ws.cell(row=row, column=2, value=review_status).font = Font(bold=True, size=12, color="C00000")
+    ws.cell(row=row + 1, column=2, value="Báo cáo do hệ thống AI lập. Chỉ dùng để ra quyết định khi dòng trên ghi ĐÃ ĐƯỢC CHUYÊN GIA DUYỆT (xem sheet 9).")
+    row += 3
     info = [("Vấn đề thẩm định", meta["issue"], False), ("Ngày báo cáo", meta["report_date"], False),
             ("Cấu trúc giao dịch", meta.get("deal_structure", "CHƯA XÁC ĐỊNH"), False),
             ("Bên bán", meta.get("seller", "CHƯA XÁC ĐỊNH"), False),
             ("Giá chào (VNĐ)", meta.get("asking_price_vnd", "CHƯA XÁC ĐỊNH"), "asking_price_vnd" in meta)]
     row = _write_label_values(ws, row, info) + 1
-    ws.cell(row=row, column=1, value="PHÁN QUYẾT").font = FONT_BOLD
-    decision = ws.cell(row=row, column=2, value=f"{verdict['decision']} (độ tin cậy: {verdict['confidence']})")
+    ws.cell(row=row, column=1, value="KẾT LUẬN").font = FONT_BOLD
+    decision = ws.cell(row=row, column=2, value=f"{DECISION_LABELS[verdict['decision']]} (độ tin cậy: {verdict['confidence'].lower()})")
     decision.font, decision.fill = Font(bold=True, size=14, color="FFFFFF"), FILL_BY_DECISION[verdict["decision"]]
     row = _write_label_values(ws, row + 1, [("Tóm tắt", verdict["summary"], False)]) + 1
     conditions = [(f"Điều kiện tiên quyết {i}", c, False) for i, c in enumerate(verdict.get("conditions", []), 1)]
@@ -377,7 +387,7 @@ def build_price_sheet(wb: Workbook, data: Dict[str, Any]) -> None:
     if "asking_price_vnd" in data["meta"]:
         ws.cell(row=total_row + 1, column=1, value="Giá chào của Bên bán").font = FONT_BOLD
         ws.cell(row=total_row + 1, column=2, value=data["meta"]["asking_price_vnd"])
-        ws.cell(row=total_row + 2, column=1, value="Giá trị sau điều chỉnh (worst-case)").font = FONT_BOLD
+        ws.cell(row=total_row + 2, column=1, value="Giá trị sau điều chỉnh (kịch bản xấu nhất)").font = FONT_BOLD
         ws.cell(row=total_row + 2, column=2, value=f"=B{total_row + 1}+B{total_row}").font = FONT_BOLD
     for row in range(2, total_row + 3):
         ws.cell(row=row, column=2).number_format = VND_FORMAT
@@ -386,11 +396,11 @@ def build_price_sheet(wb: Workbook, data: Dict[str, Any]) -> None:
 def build_simple_sheets(wb: Workbook, data: Dict[str, Any]) -> None:
     breakers = [[i, d["item"], d["reason"], d["condition_to_clear"]] for i, d in enumerate(data.get("deal_breakers", []), 1)]
     _write_table(wb.create_sheet(SHEET_BREAKERS), 1,
-                 [("STT", 6), ("Deal-breaker", 40), ("Lý do", 60), ("Điều kiện để gỡ", 60)], breakers)
-    assumptions = [[i, a["assumption"], a["challenge"], a["worst_case"], a.get("agent", "")]
+                 [("STT", 6), ("Điểm chặn giao dịch", 40), ("Lý do", 60), ("Điều kiện để gỡ", 60)], breakers)
+    assumptions = [[i, a["assumption"], a["challenge"], a["worst_case"], AGENT_LABELS.get(a.get("agent", ""), a.get("agent", ""))]
                    for i, a in enumerate(data.get("assumptions_challenged", []), 1)]
     _write_table(wb.create_sheet(SHEET_ASSUMPTIONS), 1,
-                 [("STT", 6), ("Giả định của User", 40), ("Phản biện", 60), ("Kịch bản xấu nhất", 50), ("Agent", 18)],
+                 [("STT", 6), ("Giả định của bên mua", 40), ("Phản biện", 60), ("Kịch bản xấu nhất", 50), ("Người phản biện", 18)],
                  assumptions)
     build_price_sheet(wb, data)
     requests = [[i, r["document"], r["reason"], r["priority"], r.get("status", "Chưa nhận")]
@@ -411,7 +421,8 @@ def build_workbook(data: Dict[str, Any]) -> Workbook:
     last_risk_row = build_risk_sheet(wb, data["risks"])
     build_heatmap_sheet(wb, last_risk_row)
     build_simple_sheets(wb, data)
-    build_summary_sheet(summary, data, last_risk_row)
+    review_status = build_review_sheet(wb, DECISION_LABELS[data["verdict"]["decision"]], data["verdict"]["summary"], sort_risks(data["risks"]), severity_level)
+    build_summary_sheet(summary, data, last_risk_row, review_status)
     wb.calculation.fullCalcOnLoad = True
     return wb
 
@@ -437,6 +448,9 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     try:
         data = json.loads(args.input_json.read_text(encoding="utf-8"))
         workbook = build_workbook(data)
+        if args.output_xlsx.exists() and has_expert_input(args.output_xlsx):
+            print(f"Không ghi đè: {args.output_xlsx} đã có ý kiến chuyên gia. Hãy xuất ra tên hoặc thư mục khác.", file=sys.stderr)
+            return 1
         args.output_xlsx.parent.mkdir(parents=True, exist_ok=True)
         workbook.save(args.output_xlsx)
     except ReportValidationError as exc:
@@ -450,4 +464,6 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
 
 
 if __name__ == "__main__":
+    for stream in (sys.stdout, sys.stderr):  # Windows mặc định không in được tiếng Việt khi chuyển hướng
+        stream.reconfigure(encoding="utf-8")
     sys.exit(main())

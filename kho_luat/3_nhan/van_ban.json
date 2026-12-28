@@ -1,0 +1,1441 @@
+{
+ "06-vbhn-vpqh_2025-02-21": {
+  "agent": [
+   "legal-advisor",
+   "finance-cfo"
+  ],
+  "ban_doc_sha256": "57bb41a3ddfdfeb68635b6970423728d6d716a95bc21781bc005f35c90947c1a",
+  "co_quan": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 0.998,
+   "so_khoi_phuc": 1
+  },
+  "goc": {
+   "06-vbhn-vpqh_2025-02-21.doc": "976e95eff8a63e9ecb79179a547d8071c17ff37551a521973534f9072ef99875",
+   "06-vbhn-vpqh_2025-02-21.pdf": "bd64ed0b976598f88204513418850f5825fa8afce3397d3ce044b1dc0e48b3c4"
+  },
+  "hieu_luc_cong_bao": "",
+  "loai": "Văn bản hợp nhất",
+  "ngay_ban_hanh": "2025-02-21",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-06-vbhn-vpqh-44399.htm",
+  "nhom": "Giao dịch",
+  "so_hieu": "06/VBHN-VPQH",
+  "ten": "Luật Kinh doanh bất động sản",
+  "vai_tro": "hợp nhất",
+  "van_ban_goc": [
+   "29/2023/QH15"
+  ]
+ },
+ "101-2024-nd-cp_2024-07-29": {
+  "agent": [
+   "legal-advisor"
+  ],
+  "ban_doc_sha256": "d922d48c0b0ec3d912e353b9c1ad55c3ce3299c2bf0715c5ad0d380b58cf64db",
+  "co_quan": "CHÍNH PHỦ",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 0.969,
+   "so_khoi_phuc": 70
+  },
+  "goc": {
+   "101-2024-nd-cp_2024-07-29.phan1.doc": "27ae334ea23061456445267ed98388ad29499eed34cf45bfb31f99da82711965",
+   "101-2024-nd-cp_2024-07-29.phan1.pdf": "a10268f7f9b1e45b59a9613a5fadbfa10ca345c834d4a2c17b58d9f429946d5c",
+   "101-2024-nd-cp_2024-07-29.phan2.doc": "8042be4524c203a8c93cb900fd0d9525b1e65aad37b1c46fa92cab46a9ae078d",
+   "101-2024-nd-cp_2024-07-29.phan2.pdf": "6bcf6fb9b61ac64f0e4a950e8c5b4975fe427a57c477f67bfe15629bd18adb6e"
+  },
+  "hieu_luc_cong_bao": "2024-08-01",
+  "loai": "Nghị định",
+  "ngay_ban_hanh": "2024-07-29",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-101-2024-nd-cp-42434.htm",
+  "nhom": "Đất đai",
+  "so_hieu": "101/2024/NĐ-CP",
+  "ten": "Nghị định về đăng ký, cấp Giấy chứng nhận",
+  "vai_tro": "gốc",
+  "van_ban_goc": [
+   "101/2024/NĐ-CP"
+  ]
+ },
+ "102-2024-nd-cp_2024-07-30": {
+  "agent": [
+   "legal-advisor"
+  ],
+  "ban_doc_sha256": "40745031557241d530c6da239a7f643c5668f88df4ed6f5fa2e928d3bfbb13e9",
+  "co_quan": "CHÍNH PHỦ",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 0.933,
+   "so_khoi_phuc": 1
+  },
+  "goc": {
+   "102-2024-nd-cp_2024-07-30.phan1.doc": "e3c56daf3b5d497980284335cd343c68dfb4ced4a22fb0e2848ef411203dbdc4",
+   "102-2024-nd-cp_2024-07-30.phan1.pdf": "c2c866816515c7d2becf2e2701d4469c581efa7ade361eb280ca7cf640cf4569",
+   "102-2024-nd-cp_2024-07-30.phan2.doc": "9838dfa1f5231bf8df846527a5c9b6aaaf6ac3354fd1532ee10b7ae60b3c4c14",
+   "102-2024-nd-cp_2024-07-30.phan2.pdf": "6a5535c981dacd5f99d82293e3672a47197b7b20d0a2d19acbde7e4e0696127f",
+   "102-2024-nd-cp_2024-07-30.phan3.doc": "702a97e999b94007f5d2f12ca7be66e6988caeca5e64d5a24637cfff94a1f32e",
+   "102-2024-nd-cp_2024-07-30.phan3.pdf": "3721836093d9ca3bcb0452f0cca29d14189643d2b9af8492a6440feadbcc1952"
+  },
+  "hieu_luc_cong_bao": "2024-08-01",
+  "loai": "Nghị định",
+  "ngay_ban_hanh": "2024-07-30",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-102-2024-nd-cp-42485.htm",
+  "nhom": "Đất đai",
+  "so_hieu": "102/2024/NĐ-CP",
+  "ten": "Nghị định hướng dẫn Luật Đất đai",
+  "vai_tro": "gốc",
+  "van_ban_goc": [
+   "102/2024/NĐ-CP"
+  ]
+ },
+ "103-2024-nd-cp_2024-07-30": {
+  "agent": [
+   "legal-advisor",
+   "finance-cfo"
+  ],
+  "ban_doc_sha256": "43c37b8e734d07c6169abff0af5b11d25a25d58265dd369e954fee3e768b2268",
+  "co_quan": "CHÍNH PHỦ",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 0.997,
+   "so_khoi_phuc": 2
+  },
+  "goc": {
+   "103-2024-nd-cp_2024-07-30.phan1.doc": "d1a8589866efb58411d52d80ae38a66a4e8299ddb838479d4c7a768b9ccdad72",
+   "103-2024-nd-cp_2024-07-30.phan1.pdf": "2e9f6ca0d923314eae6fe3165353c750c6b6132047b51b123ba6efdede6e5dcf",
+   "103-2024-nd-cp_2024-07-30.phan2.doc": "934495f2f41d874cb4e2ef1f05dcfe8b3033cee6e87d37fc5f57990e7fc9207e",
+   "103-2024-nd-cp_2024-07-30.phan2.pdf": "490ebe14b85fe412581b37d46d368454843a8c6501062c17f306d9f8530ea279"
+  },
+  "hieu_luc_cong_bao": "2024-08-01",
+  "loai": "Nghị định",
+  "ngay_ban_hanh": "2024-07-30",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-103-2024-nd-cp-42499.htm",
+  "nhom": "Đất đai",
+  "so_hieu": "103/2024/NĐ-CP",
+  "ten": "Nghị định về tiền sử dụng đất, tiền thuê đất",
+  "vai_tro": "gốc",
+  "van_ban_goc": [
+   "103/2024/NĐ-CP"
+  ]
+ },
+ "105-2025-nd-cp_2025-05-15": {
+  "agent": [
+   "construction-qc"
+  ],
+  "ban_doc_sha256": "fd40704c78b68d90631ede2b6ae63d94a4f7bbd80f727972e70a13e5628061da",
+  "co_quan": "CHÍNH PHỦ",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 0.998,
+   "so_khoi_phuc": 0
+  },
+  "goc": {
+   "105-2025-nd-cp_2025-05-15.phan1.doc": "71b03829bd03e5ee6cd2e5a4fcde9df5bc45366cedba1d99cb38f64fc0690f68",
+   "105-2025-nd-cp_2025-05-15.phan1.pdf": "9f80546df6c9e4c8162e0d321f4f2297808cb69e39262b7e7e51bde752f38e11",
+   "105-2025-nd-cp_2025-05-15.phan2.doc": "6d045c2fe0bf812b84d6dd789370f4da512ea72f04206f8874b9f5a414a09d8d",
+   "105-2025-nd-cp_2025-05-15.phan2.pdf": "64c8d534a90e8123a25700524f60090c28540b92b0bc41d9e076892af502097f"
+  },
+  "hieu_luc_cong_bao": "2025-07-01",
+  "loai": "Nghị định",
+  "ngay_ban_hanh": "2025-05-15",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-105-2025-nd-cp-44912.htm",
+  "nhom": "PCCC, môi trường",
+  "so_hieu": "105/2025/NĐ-CP",
+  "ten": "Nghị định hướng dẫn Luật PCCC và CNCH",
+  "vai_tro": "gốc",
+  "van_ban_goc": [
+   "105/2025/NĐ-CP"
+  ]
+ },
+ "112-vbhn-vpqh_2026-05-20": {
+  "agent": [
+   "finance-cfo"
+  ],
+  "ban_doc_sha256": "2914e23e99f1b0ffed9b2028945c103878da06241743c82e5fce5fb5f5112d4a",
+  "co_quan": "VĂN PHÒNG QUỐC HỘI",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 1.0,
+   "so_khoi_phuc": 0
+  },
+  "goc": {
+   "112-vbhn-vpqh_2026-05-20.docx": "f29d71b593fce45a8a93cd5ffb384a3fb9ff3a9c1bad624392df0831c4ec80da",
+   "112-vbhn-vpqh_2026-05-20.pdf": "f7283adab325822befe7cf9e232346ba40e47f2d91d28918b2fb2fab4e5fd8e5"
+  },
+  "hieu_luc_cong_bao": "",
+  "loai": "Văn bản hợp nhất",
+  "ngay_ban_hanh": "2026-05-20",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-112-vbhn-vpqh-469595.htm",
+  "nhom": "Thuế, tài chính",
+  "so_hieu": "112/VBHN-VPQH",
+  "ten": "Luật Thuế thu nhập cá nhân (cá nhân bán vốn, bán BĐS)",
+  "vai_tro": "hợp nhất",
+  "van_ban_goc": [
+   "109/2025/QH15"
+  ]
+ },
+ "113-vbhn-vpqh_2026-05-20": {
+  "agent": [
+   "finance-cfo"
+  ],
+  "ban_doc_sha256": "0adefcf8bbcf0d1c1b6ee0c7d34da1ec763ef9d3ae0e50c4b01905a6f03afc7b",
+  "co_quan": "VĂN PHÒNG QUỐC HỘI",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 1.0,
+   "so_khoi_phuc": 0
+  },
+  "goc": {
+   "113-vbhn-vpqh_2026-05-20.docx": "c21b55c03427e86c7a00be2a509bff27c78256bdade192e8c31d0ac272e9b3f5",
+   "113-vbhn-vpqh_2026-05-20.pdf": "132c6da57975fac0d877f10ec0cc65097a15a555b8e8b83937d544ece9798b3e"
+  },
+  "hieu_luc_cong_bao": "",
+  "loai": "Văn bản hợp nhất",
+  "ngay_ban_hanh": "2026-05-20",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-113-vbhn-vpqh-469596.htm",
+  "nhom": "Thuế, tài chính",
+  "so_hieu": "113/VBHN-VPQH",
+  "ten": "Luật Thuế thu nhập doanh nghiệp",
+  "vai_tro": "hợp nhất",
+  "van_ban_goc": [
+   "67/2025/QH15"
+  ]
+ },
+ "114-vbhn-vpqh_2026-05-20": {
+  "agent": [
+   "finance-cfo"
+  ],
+  "ban_doc_sha256": "68f88cd5834c01cd32d5fbd1bb460a102dbfed6043307b76c34347c4e0dc1a5f",
+  "co_quan": "VĂN PHÒNG QUỐC HỘI",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 1.0,
+   "so_khoi_phuc": 0
+  },
+  "goc": {
+   "114-vbhn-vpqh_2026-05-20.docx": "9a0993acc8c40876654287bdc12dc0791168d473b222ee9d26b953966bf28e0a",
+   "114-vbhn-vpqh_2026-05-20.pdf": "3ae9204946aa77c62877c3e5fcbf0186ac226d7e518b649c84c1c983bd08494d"
+  },
+  "hieu_luc_cong_bao": "",
+  "loai": "Văn bản hợp nhất",
+  "ngay_ban_hanh": "2026-05-20",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-114-vbhn-vpqh-469597.htm",
+  "nhom": "Thuế, tài chính",
+  "so_hieu": "114/VBHN-VPQH",
+  "ten": "Luật Thuế giá trị gia tăng",
+  "vai_tro": "hợp nhất",
+  "van_ban_goc": [
+   "48/2024/QH15"
+  ]
+ },
+ "123-2024-nd-cp_2024-10-04": {
+  "agent": [
+   "legal-advisor"
+  ],
+  "ban_doc_sha256": "ee62044c63b57b72490545fe44d7c1ec94d94a425227ce115d4046a999b2f0e3",
+  "co_quan": "CHÍNH PHỦ",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 1.0,
+   "so_khoi_phuc": 4
+  },
+  "goc": {
+   "123-2024-nd-cp_2024-10-04.doc": "710e1d06b1a09d8f55c64000ff9b235c23edafa05d8326f3e7ac231e8b3a5e91",
+   "123-2024-nd-cp_2024-10-04.pdf": "dcd6c295d408db09a1c2f4cdfe705427f50a62c205fca5a5305d33c4b26ce5f3"
+  },
+  "hieu_luc_cong_bao": "2024-10-04",
+  "loai": "Nghị định",
+  "ngay_ban_hanh": "2024-10-04",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-123-2024-nd-cp-42851.htm",
+  "nhom": "Đất đai",
+  "so_hieu": "123/2024/NĐ-CP",
+  "ten": "Nghị định xử phạt vi phạm hành chính về đất đai",
+  "vai_tro": "gốc",
+  "van_ban_goc": [
+   "123/2024/NĐ-CP"
+  ]
+ },
+ "124-2026-vbhn-tt-bxd_2026-09-30": {
+  "agent": [
+   "legal-advisor"
+  ],
+  "ban_doc_sha256": "bf99817303b1d23961010bda8b69468a4710c7699e90b41ee17c897750c89bfd",
+  "co_quan": "BỘ XÂY DỰNG",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 1.0,
+   "so_khoi_phuc": 17
+  },
+  "goc": {
+   "124-2026-vbhn-tt-bxd_2026-09-30.docx": "fe18a40c4530e4f318b0d1cbc5582878af3a75b64c900cab2561873f9e1d29bf",
+   "124-2026-vbhn-tt-bxd_2026-09-30.pdf": "eef4defabbfd19711a07d8c8d17cebc03c248d08eabc0b172073360035f1c985"
+  },
+  "hieu_luc_cong_bao": "",
+  "loai": "Văn bản hợp nhất",
+  "ngay_ban_hanh": "2026-09-30",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-124-2026-vbhn-tt-bxd-470914.htm",
+  "nhom": "Giao dịch",
+  "so_hieu": "124/2026/VBHN-TT-BXD",
+  "ten": "Nghị định hướng dẫn Luật Kinh doanh bất động sản",
+  "vai_tro": "hợp nhất",
+  "van_ban_goc": [
+   "96/2024/NĐ-CP"
+  ]
+ },
+ "142-2026-vbhn-lq-vpqh_2026-09-23": {
+  "agent": [
+   "legal-advisor"
+  ],
+  "ban_doc_sha256": "9ae08aa3058eafd23dd481444ef4631d73289612cf3eccc4aa44883d8c195568",
+  "co_quan": "VĂN PHÒNG QUỐC HỘI",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 1.0,
+   "so_khoi_phuc": 0
+  },
+  "goc": {
+   "142-2026-vbhn-lq-vpqh_2026-09-23.docx": "a0ee3c9fb4cecb23ab77c9ad81786f60b01e4e13f45ab80dbbb0da404c899336",
+   "142-2026-vbhn-lq-vpqh_2026-09-23.pdf": "5fc483d58231848f0a0cca41cc55e94291e93e7b0dcc7d85d3311dd69f73463e"
+  },
+  "hieu_luc_cong_bao": "",
+  "loai": "Văn bản hợp nhất",
+  "ngay_ban_hanh": "2026-09-23",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-142-2026-vbhn-lq-vpqh-470555.htm",
+  "nhom": "Giao dịch",
+  "so_hieu": "142/2026/VBHN-LQ-VPQH",
+  "ten": "Luật Đầu tư",
+  "vai_tro": "hợp nhất",
+  "van_ban_goc": [
+   "143/2025/QH15"
+  ]
+ },
+ "143-2026-vbhn-lq-vpqh_2026-09-23": {
+  "agent": [
+   "finance-cfo",
+   "legal-advisor"
+  ],
+  "ban_doc_sha256": "be96217c7caafc32390be09cf5b656424399d1cc1b54a36ccdcc42bc91c058df",
+  "co_quan": "VĂN PHÒNG QUỐC HỘI",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 1.0,
+   "so_khoi_phuc": 0
+  },
+  "goc": {
+   "143-2026-vbhn-lq-vpqh_2026-09-23.docx": "0092cc188a87a2eea5bfb245cf1b92f356f279a8f26fd5e787b145b4ba3e9e87",
+   "143-2026-vbhn-lq-vpqh_2026-09-23.pdf": "3105ac1ab7c72262e776064b257ba20bb77c560b33534da2c4d8dd578a9dd57b"
+  },
+  "hieu_luc_cong_bao": "",
+  "loai": "Văn bản hợp nhất",
+  "ngay_ban_hanh": "2026-09-23",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-143-2026-vbhn-lq-vpqh-470556.htm",
+  "nhom": "Thuế, tài chính",
+  "so_hieu": "143/2026/VBHN-LQ-VPQH",
+  "ten": "Luật Các tổ chức tín dụng (bảo lãnh, xử lý tài sản bảo đảm)",
+  "vai_tro": "hợp nhất",
+  "van_ban_goc": [
+   "32/2024/QH15"
+  ]
+ },
+ "146-2026-vbhn-lq-vpqh_2026-09-23": {
+  "agent": [
+   "legal-advisor",
+   "construction-qc"
+  ],
+  "ban_doc_sha256": "08cea9ace343c811daa566b5f6e7ae08be1ec1e17b26394e8fa607a6bac7cfde",
+  "co_quan": "VĂN PHÒNG QUỐC HỘI",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 1.0,
+   "so_khoi_phuc": 0
+  },
+  "goc": {
+   "146-2026-vbhn-lq-vpqh_2026-09-23.docx": "734b065805c9c9c6b35212263f0d02b989daef41cd7871fb616390b64b495c62",
+   "146-2026-vbhn-lq-vpqh_2026-09-23.pdf": "e854ae30c32b91c9f17f90403870b5b721ecce894669e1e4e1d934c591a829d8"
+  },
+  "hieu_luc_cong_bao": "",
+  "loai": "Văn bản hợp nhất",
+  "ngay_ban_hanh": "2026-09-23",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-146-2026-vbhn-lq-vpqh-470559.htm",
+  "nhom": "Xây dựng",
+  "so_hieu": "146/2026/VBHN-LQ-VPQH",
+  "ten": "Luật Xây dựng",
+  "vai_tro": "hợp nhất",
+  "van_ban_goc": [
+   "135/2025/QH15"
+  ]
+ },
+ "147-2026-nd-cp_2026-05-07": {
+  "agent": [
+   "legal-advisor"
+  ],
+  "ban_doc_sha256": "49253c97e1476a7684ac019ac6fb772c5be609e0d50a90d0163ac1edc9116d83",
+  "co_quan": "CHÍNH PHỦ",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 1.0,
+   "so_khoi_phuc": 14
+  },
+  "goc": {
+   "147-2026-nd-cp_2026-05-07.docx": "d549acb875ad39100af3f76e4fff19591a7fad33ac31fdf345d4eba457cdff9f",
+   "147-2026-nd-cp_2026-05-07.pdf": "de527fbd7db2b41ffd6464447e11a909f3cdf7f8a8f3c6f248f27d69f2254485"
+  },
+  "hieu_luc_cong_bao": "2026-05-07",
+  "loai": "Nghị định",
+  "ngay_ban_hanh": "2026-05-07",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-147-2026-nd-cp-469496.htm",
+  "nhom": "Gỡ vướng",
+  "so_hieu": "147/2026/NĐ-CP",
+  "ten": "Nghị định hướng dẫn tháo gỡ dự án tồn đọng, kéo dài",
+  "vai_tro": "gốc",
+  "van_ban_goc": [
+   "147/2026/NĐ-CP"
+  ]
+ },
+ "151-2025-nd-cp_2025-06-12": {
+  "agent": [
+   "legal-advisor"
+  ],
+  "ban_doc_sha256": "ac8d5a0b0893af8ea886b4a1ec874d0bbe3cf4d59ed11ceb72ac3e874c047d4b",
+  "co_quan": "CHÍNH PHỦ",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 0.863,
+   "so_khoi_phuc": 26
+  },
+  "goc": {
+   "151-2025-nd-cp_2025-06-12.phan1.doc": "17b6c304473101df3dbf0a5caab5e49889af02695222b904116b3572a318ba16",
+   "151-2025-nd-cp_2025-06-12.phan1.pdf": "f1afcacdcb141daf0c3ff0a933950333b86d6ac29eba078f573ac4fb3897181e",
+   "151-2025-nd-cp_2025-06-12.phan2.doc": "cd3fb4bc61ca9299143fc11ff01904bd49e4ffa62fb2b9a42a846cb425afbec7",
+   "151-2025-nd-cp_2025-06-12.phan2.pdf": "a0950e474b71766e70bd86e562bcd8ac5cd355c455d83fa6ec28c11b15ba5e02",
+   "151-2025-nd-cp_2025-06-12.phan3.doc": "86546e49dc1fd7a8b7389d241646292c47a5841728026aa7463fcfa2e6cb1ead",
+   "151-2025-nd-cp_2025-06-12.phan3.pdf": "51413960183c657fe20276f8f6d1c51a4e12780b836e32ea5941c25cbf8f065c"
+  },
+  "hieu_luc_cong_bao": "2025-07-01",
+  "loai": "Nghị định",
+  "ngay_ban_hanh": "2025-06-12",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-151-2025-nd-cp-45191.htm",
+  "nhom": "Đất đai",
+  "so_hieu": "151/2025/NĐ-CP",
+  "ten": "Quy định về phân định thẩm quyền của chính quyền địa phương 02 cấp, phân quyền, phân cấp trong lĩnh vực đất đai.",
+  "vai_tro": "sửa đổi",
+  "van_ban_goc": [
+   "102/2024/NĐ-CP",
+   "71/2024/NĐ-CP"
+  ]
+ },
+ "157-2026-vbhn-lq-vpqh_2026-09-28": {
+  "agent": [
+   "legal-advisor"
+  ],
+  "ban_doc_sha256": "a284a0858de7202a98e5e10a671435df93d7ec1021190df8ebdb48d7ba6fc7fd",
+  "co_quan": "VĂN PHÒNG QUỐC HỘI",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 1.0,
+   "so_khoi_phuc": 0
+  },
+  "goc": {
+   "157-2026-vbhn-lq-vpqh_2026-09-28.docx": "512033d78fb8e7f4f86876016f90ceb336b99bf858041302f86b27b6c7ba0780",
+   "157-2026-vbhn-lq-vpqh_2026-09-28.pdf": "4f357a170b864621eec264f327643f4dd5f205c4cef69bb9a28ce801cf07852c"
+  },
+  "hieu_luc_cong_bao": "",
+  "loai": "Văn bản hợp nhất",
+  "ngay_ban_hanh": "2026-09-28",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-157-2026-vbhn-lq-vpqh-470654.htm",
+  "nhom": "Quy hoạch",
+  "so_hieu": "157/2026/VBHN-LQ-VPQH",
+  "ten": "Luật Quy hoạch đô thị và nông thôn",
+  "vai_tro": "hợp nhất",
+  "van_ban_goc": [
+   "47/2024/QH15"
+  ]
+ },
+ "162-2026-vbhn-lq-vpqh_2026-09-29": {
+  "agent": [
+   "finance-cfo"
+  ],
+  "ban_doc_sha256": "2027e05471448a22ff88e4d0e0fb50b2dd84979e2913c5bcb0d32ee4c81138aa",
+  "co_quan": "VĂN PHÒNG QUỐC HỘI",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 0.999,
+   "so_khoi_phuc": 0
+  },
+  "goc": {
+   "162-2026-vbhn-lq-vpqh_2026-09-29.docx": "930f7541295bb507a0973e0ba25f66788f9bf00b8943fe5192f53a04f832070c",
+   "162-2026-vbhn-lq-vpqh_2026-09-29.pdf": "21018430dd2863821fdba6e17343a15c063e10ef57e3a2d9f0a759f3d1ce375f"
+  },
+  "hieu_luc_cong_bao": "",
+  "loai": "Văn bản hợp nhất",
+  "ngay_ban_hanh": "2026-09-29",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-162-2026-vbhn-lq-vpqh-470659.htm",
+  "nhom": "Thuế, tài chính",
+  "so_hieu": "162/2026/VBHN-LQ-VPQH",
+  "ten": "Luật Quản lý thuế",
+  "vai_tro": "hợp nhất",
+  "van_ban_goc": [
+   "108/2025/QH15"
+  ]
+ },
+ "171-2024-qh15_2024-11-30": {
+  "agent": [
+   "legal-advisor"
+  ],
+  "ban_doc_sha256": "d7ec155374472102cda0d682de847ca97f3713ba8b74b49d7d06356322d49a63",
+  "co_quan": "QUỐC HỘI",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 1.0,
+   "so_khoi_phuc": 2
+  },
+  "goc": {
+   "171-2024-qh15_2024-11-30.doc": "8a0d541abaaabcae1f87da46aa69ed6c949502043378c281fc7b92fa03c86ba9",
+   "171-2024-qh15_2024-11-30.pdf": "938df8ee407cc5a3700a59e98eebbd0e2ed82e176b5742de883542453f4b9ad4"
+  },
+  "hieu_luc_cong_bao": "2025-04-01",
+  "loai": "Nghị quyết",
+  "ngay_ban_hanh": "2024-11-30",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-171-2024-qh15-43485.htm",
+  "nhom": "Gỡ vướng",
+  "so_hieu": "171/2024/QH15",
+  "ten": "Nghị quyết thí điểm nhà ở thương mại qua thỏa thuận nhận quyền sử dụng đất",
+  "vai_tro": "gốc",
+  "van_ban_goc": [
+   "171/2024/QH15"
+  ]
+ },
+ "175-2024-nd-cp_2024-12-30": {
+  "agent": [
+   "legal-advisor"
+  ],
+  "ban_doc_sha256": "7ef27822f160ddb181cb941feef76fd16bb296102ed312a00d05c44ba5200735",
+  "co_quan": "CHÍNH PHỦ",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 0.992,
+   "so_khoi_phuc": 1
+  },
+  "goc": {
+   "175-2024-nd-cp_2024-12-30.phan1.doc": "1bb5e480cebe383c64e3fee85c0ae2062b1dc810ea7ebcaf8a37d77d6dcc4f20",
+   "175-2024-nd-cp_2024-12-30.phan1.pdf": "a0d336449f8f06a62fab23dd61af819e2ef81fb6fe45ca8a95520112c3135272",
+   "175-2024-nd-cp_2024-12-30.phan2.doc": "127627a2eb0ee44907623026fd113b29eac21199c53dca61d7a9a41ed41c9f4d",
+   "175-2024-nd-cp_2024-12-30.phan2.pdf": "4ceccd7b9e13863692314e8933f34d42cbd357cd8e0fc0dc3aba48b3d7393501",
+   "175-2024-nd-cp_2024-12-30.phan3.doc": "22faa972ee0110d7326196bd2eddac77c7b6a2ea381758b8bf766d0aad8c5a6f",
+   "175-2024-nd-cp_2024-12-30.phan3.pdf": "1d0a0cf1d458d44ba6ac0d61e0613c24b503f8c10ca93e9467a4a9201452068c"
+  },
+  "hieu_luc_cong_bao": "2024-12-30",
+  "loai": "Nghị định",
+  "ngay_ban_hanh": "2024-12-30",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-175-2024-nd-cp-43738.htm",
+  "nhom": "Đất đai",
+  "so_hieu": "175/2024/NĐ-CP",
+  "ten": "Quy định chi tiết một số điều và biện pháp thi hành Luật Xây dựng về quản lý hoạt động xây dựng.",
+  "vai_tro": "sửa đổi",
+  "van_ban_goc": [
+   "102/2024/NĐ-CP"
+  ]
+ },
+ "18-vbhn-btc_2026-06-04": {
+  "agent": [
+   "finance-cfo"
+  ],
+  "ban_doc_sha256": "7ad0d11f759bc30a6d888902588c0834db7f87416b6b55c2e3475fd6ab27dc45",
+  "co_quan": "BỘ TÀI CHÍNH",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 1.0,
+   "so_khoi_phuc": 0
+  },
+  "goc": {
+   "18-vbhn-btc_2026-06-04.docx": "67655ce570e181b1356bfc3822eec7570e43fd99f4104ad00c6e5e889964bb96",
+   "18-vbhn-btc_2026-06-04.pdf": "93b0eba68e5dfc6d500246a0b0d1402f77bcd4ee8c8fb31a207d0d0b54cff66e"
+  },
+  "hieu_luc_cong_bao": "",
+  "loai": "Văn bản hợp nhất",
+  "ngay_ban_hanh": "2026-06-04",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-18-vbhn-btc-469709.htm",
+  "nhom": "Thuế, tài chính",
+  "so_hieu": "18/VBHN-BTC",
+  "ten": "Nghị định hướng dẫn Luật Thuế giá trị gia tăng",
+  "vai_tro": "hợp nhất",
+  "van_ban_goc": [
+   "181/2025/NĐ-CP"
+  ]
+ },
+ "18-vbhn-bxd_2026-03-24": {
+  "agent": [
+   "legal-advisor"
+  ],
+  "ban_doc_sha256": "9295aaedc3a0dc9e9e56b95e3e3c1b0e227b90362320301124b3d3e862585fd0",
+  "co_quan": "BỘ XÂY DỰNG",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 0.968,
+   "so_khoi_phuc": 30
+  },
+  "goc": {
+   "18-vbhn-bxd_2026-03-24.docx": "f1b9685b784232b927807c366512b259700f985813300b0ee3a85cbe9e723773",
+   "18-vbhn-bxd_2026-03-24.pdf": "1128dbe655d3107cb701cdb8c6691e0915db66cec29da1d01f473dd370f595ef"
+  },
+  "hieu_luc_cong_bao": "",
+  "loai": "Văn bản hợp nhất",
+  "ngay_ban_hanh": "2026-03-24",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-18-vbhn-bxd-469223.htm",
+  "nhom": "Quy hoạch",
+  "so_hieu": "18/VBHN-BXD",
+  "ten": "Nghị định hướng dẫn Luật Quy hoạch đô thị và nông thôn",
+  "vai_tro": "hợp nhất",
+  "van_ban_goc": [
+   "178/2025/NĐ-CP"
+  ]
+ },
+ "19-vbhn-btc_2026-06-04": {
+  "agent": [
+   "finance-cfo"
+  ],
+  "ban_doc_sha256": "605d59fc9584b027d5e8927df3b4c497856da50f6a73d38388533f5e19b4bd2e",
+  "co_quan": "BỘ TÀI CHÍNH",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 1.0,
+   "so_khoi_phuc": 0
+  },
+  "goc": {
+   "19-vbhn-btc_2026-06-04.docx": "e1194ed2eda3a7b5312c3ab629ce7876908ab9f263e0c1cf04e826cefe02c2c4",
+   "19-vbhn-btc_2026-06-04.pdf": "de729307737a720f08e770907e08ddaec887660dfdecac995368582ee883aefe"
+  },
+  "hieu_luc_cong_bao": "",
+  "loai": "Văn bản hợp nhất",
+  "ngay_ban_hanh": "2026-06-04",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-19-vbhn-btc-469710.htm",
+  "nhom": "Thuế, tài chính",
+  "so_hieu": "19/VBHN-BTC",
+  "ten": "Nghị định hướng dẫn Luật Thuế thu nhập doanh nghiệp",
+  "vai_tro": "hợp nhất",
+  "van_ban_goc": [
+   "320/2025/NĐ-CP"
+  ]
+ },
+ "200-2026-nd-cp_2026-06-05": {
+  "agent": [
+   "finance-cfo"
+  ],
+  "ban_doc_sha256": "cea29242dae7f5c9e11987ab3342856fa5186a1bf3638491ab63db574555a9d2",
+  "co_quan": "CHÍNH PHỦ",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 0.948,
+   "so_khoi_phuc": 22
+  },
+  "goc": {
+   "200-2026-nd-cp_2026-06-05.docx": "1b99b911225c8ac917ee7512c7cbff7f4ffca0325857e103836a81e3c5ab67f4",
+   "200-2026-nd-cp_2026-06-05.pdf": "77c3d91ddf189c0849a2a5d5a31dedd840ba76a272c0ea68f1ff6d153b6daa91"
+  },
+  "hieu_luc_cong_bao": "2026-06-05",
+  "loai": "Nghị định",
+  "ngay_ban_hanh": "2026-06-05",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-200-2026-nd-cp-469728.htm",
+  "nhom": "Thuế, tài chính",
+  "so_hieu": "200/2026/NĐ-CP",
+  "ten": "Nghị định về trái phiếu doanh nghiệp riêng lẻ",
+  "vai_tro": "gốc",
+  "van_ban_goc": [
+   "200/2026/NĐ-CP"
+  ]
+ },
+ "206-2026-nd-cp_2026-06-15": {
+  "agent": [
+   "construction-qc",
+   "finance-cfo"
+  ],
+  "ban_doc_sha256": "796a2461aaf1adef82638e212d1740ae856ce5a45162f78919d2def3a09d77c0",
+  "co_quan": "CHÍNH PHỦ",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 1.0,
+   "so_khoi_phuc": 0
+  },
+  "goc": {
+   "206-2026-nd-cp_2026-06-15.docx": "6f349c89ecb8b11b21a3b307bac517138e8c2fbf554adb801bd01abbc6488505",
+   "206-2026-nd-cp_2026-06-15.pdf": "192fb765707161049a931284e0e7ce8bf7c0147a58a2226f743195f80b918ee4"
+  },
+  "hieu_luc_cong_bao": "2026-07-01",
+  "loai": "Nghị định",
+  "ngay_ban_hanh": "2026-06-15",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-206-2026-nd-cp-469768.htm",
+  "nhom": "Xây dựng",
+  "so_hieu": "206/2026/NĐ-CP",
+  "ten": "Nghị định về quản lý chi phí đầu tư xây dựng",
+  "vai_tro": "gốc",
+  "van_ban_goc": [
+   "206/2026/NĐ-CP"
+  ]
+ },
+ "207-2026-nd-cp_2026-06-15": {
+  "agent": [
+   "construction-qc"
+  ],
+  "ban_doc_sha256": "0526c5f863f28f738052f0350193667c9339d1089e9a12b161fab0c52282f84d",
+  "co_quan": "CHÍNH PHỦ",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 0.999,
+   "so_khoi_phuc": 0
+  },
+  "goc": {
+   "207-2026-nd-cp_2026-06-15.docx": "d668d85d93ad4ea5140f838b3aae6ca09d1cb51c0527ba1a032ef0239c101836",
+   "207-2026-nd-cp_2026-06-15.pdf": "91201d6b7890212e62f11d1ad978a6e4355501ab8c65e359cc5f17eca0e09f36"
+  },
+  "hieu_luc_cong_bao": "2026-07-01",
+  "loai": "Nghị định",
+  "ngay_ban_hanh": "2026-06-15",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-207-2026-nd-cp-469769.htm",
+  "nhom": "Xây dựng",
+  "so_hieu": "207/2026/NĐ-CP",
+  "ten": "Nghị định về quản lý chất lượng, thi công, bảo trì",
+  "vai_tro": "gốc",
+  "van_ban_goc": [
+   "207/2026/NĐ-CP"
+  ]
+ },
+ "21-vbhn-bxd_2026-03-30": {
+  "agent": [
+   "legal-advisor"
+  ],
+  "ban_doc_sha256": "a2f553394f8997db61aef3e320d3810792c05cf9262883729a6a591574568486",
+  "co_quan": "BỘ XÂY DỰNG",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 0.999,
+   "so_khoi_phuc": 146
+  },
+  "goc": {
+   "21-vbhn-bxd_2026-03-30.docx": "a7fa6e8af966416b09ed024ff9b30b034d370df94ddb6731d80337c274e99cd4",
+   "21-vbhn-bxd_2026-03-30.pdf": "f18feff6b844010aeda4018d7a54278f767f167e5a514a608fbea7b59334d1fa"
+  },
+  "hieu_luc_cong_bao": "",
+  "loai": "Văn bản hợp nhất",
+  "ngay_ban_hanh": "2026-03-30",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-21-vbhn-bxd-469298.htm",
+  "nhom": "Nhà ở",
+  "so_hieu": "21/VBHN-BXD",
+  "ten": "Nghị định hướng dẫn Luật Nhà ở",
+  "vai_tro": "hợp nhất",
+  "van_ban_goc": [
+   "95/2024/NĐ-CP"
+  ]
+ },
+ "210-2026-nd-cp_2026-06-15": {
+  "agent": [
+   "construction-qc",
+   "legal-advisor"
+  ],
+  "ban_doc_sha256": "fdf4434d223f70c549ec7e3b37ff2e5859dcdf80ab78900614835a78225de1aa",
+  "co_quan": "CHÍNH PHỦ",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 0.998,
+   "so_khoi_phuc": 0
+  },
+  "goc": {
+   "210-2026-nd-cp_2026-06-15.docx": "ce634954bc74fcaff067c2a2bedb8ae91b4d6afc43b86f48397791def29b0d96",
+   "210-2026-nd-cp_2026-06-15.pdf": "5fe57223ad276cb7222a8c91efe559d01a143b813cff06b0854b5496c6cedcf3"
+  },
+  "hieu_luc_cong_bao": "2026-07-01",
+  "loai": "Nghị định",
+  "ngay_ban_hanh": "2026-06-15",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-210-2026-nd-cp-469772.htm",
+  "nhom": "Xây dựng",
+  "so_hieu": "210/2026/NĐ-CP",
+  "ten": "Nghị định về hợp đồng xây dựng",
+  "vai_tro": "gốc",
+  "van_ban_goc": [
+   "210/2026/NĐ-CP"
+  ]
+ },
+ "212-2026-nd-cp_2026-06-17": {
+  "agent": [
+   "legal-advisor"
+  ],
+  "ban_doc_sha256": "f36174d61b6bddf79ac387850e5b6b5ea16c1f50888c1f3dbbb4a7a3ca2f043d",
+  "co_quan": "CHÍNH PHỦ",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 1.0,
+   "so_khoi_phuc": 0
+  },
+  "goc": {
+   "212-2026-nd-cp_2026-06-17.docx": "877fcff31291197d322bc190838f3f332102cb06fac949f928098b395a9746be",
+   "212-2026-nd-cp_2026-06-17.pdf": "29e0f70d36e5379700870c861bd0ad3f82288bc1b21a6f25d596265075e193f8"
+  },
+  "hieu_luc_cong_bao": "2026-07-01",
+  "loai": "Nghị định",
+  "ngay_ban_hanh": "2026-06-17",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-212-2026-nd-cp-469791.htm",
+  "nhom": "Quy hoạch",
+  "so_hieu": "212/2026/NĐ-CP",
+  "ten": "Quy định về điều kiện năng lực hoạt động xây dựng, Hệ thống thông tin, Cơ sở dữ liệu quốc gia về hoạt động xây dựng",
+  "vai_tro": "sửa đổi",
+  "van_ban_goc": [
+   "178/2025/NĐ-CP"
+  ]
+ },
+ "217-2026-nd-cp_2026-06-19": {
+  "agent": [
+   "legal-advisor",
+   "construction-qc"
+  ],
+  "ban_doc_sha256": "ecc54221bd033d020cafb9112c13c3514483403d3e9169a1cc2f0d2370248eae",
+  "co_quan": "CHÍNH PHỦ",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 1.0,
+   "so_khoi_phuc": 0
+  },
+  "goc": {
+   "217-2026-nd-cp_2026-06-19.docx": "9642e9bf0175d6e905f2decade0ab17b60fdec8896000cf7a9df116c722947f8",
+   "217-2026-nd-cp_2026-06-19.pdf": "26e5e7c936f25d74c16d19233999e6d209ef23d07a552af79f7523fb31ff98bc"
+  },
+  "hieu_luc_cong_bao": "2026-07-01",
+  "loai": "Nghị định",
+  "ngay_ban_hanh": "2026-06-19",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-217-2026-nd-cp-469819.htm",
+  "nhom": "Xây dựng",
+  "so_hieu": "217/2026/NĐ-CP",
+  "ten": "Nghị định về quản lý hoạt động xây dựng",
+  "vai_tro": "gốc",
+  "van_ban_goc": [
+   "178/2025/NĐ-CP",
+   "217/2026/NĐ-CP",
+   "105/2025/NĐ-CP"
+  ]
+ },
+ "226-2025-nd-cp_2025-08-15": {
+  "agent": [
+   "legal-advisor"
+  ],
+  "ban_doc_sha256": "30b392a385f77c1361ba67a97d39325c773e9d42e0702346b515e34eba2b6f1f",
+  "co_quan": "CHÍNH PHỦ",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 1.0,
+   "so_khoi_phuc": 12
+  },
+  "goc": {
+   "226-2025-nd-cp_2025-08-15.doc": "a84c6f02ba7d26269c630e38ecef44106b46c8f99221db9bfacd1225386ab563",
+   "226-2025-nd-cp_2025-08-15.pdf": "a5ffd2aa04a7571ea1c7a238888a6fd968273ad9ff2b19d46358f9c787069bf2"
+  },
+  "hieu_luc_cong_bao": "2025-08-15",
+  "loai": "Nghị định",
+  "ngay_ban_hanh": "2025-08-15",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-226-2025-nd-cp-45839.htm",
+  "nhom": "Đất đai",
+  "so_hieu": "226/2025/NĐ-CP",
+  "ten": "Sửa đổi, bổ sung một số điều của các nghị định quy định chi tiết thi hành Luật Đất đai.",
+  "vai_tro": "sửa đổi",
+  "van_ban_goc": [
+   "102/2024/NĐ-CP",
+   "71/2024/NĐ-CP",
+   "88/2024/NĐ-CP",
+   "101/2024/NĐ-CP"
+  ]
+ },
+ "24-vbhn-bxd_2026-05-18": {
+  "agent": [
+   "legal-advisor",
+   "finance-cfo"
+  ],
+  "ban_doc_sha256": "89b78c617cd316758fa21dab071803ecb682e4940b9585cc59b030f2ecd94f93",
+  "co_quan": "BỘ XÂY DỰNG",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 1.0,
+   "so_khoi_phuc": 0
+  },
+  "goc": {
+   "24-vbhn-bxd_2026-05-18.docx": "27e580d8184439b8b65677c2087436472b2a129011e7ea7716489e5b0440bbbf",
+   "24-vbhn-bxd_2026-05-18.pdf": "c23e4b5c62dac2114593a3fe93c6bec849282650adf4a5eb9a5072036f0d2a01"
+  },
+  "hieu_luc_cong_bao": "",
+  "loai": "Văn bản hợp nhất",
+  "ngay_ban_hanh": "2026-05-18",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-24-vbhn-bxd-469592.htm",
+  "nhom": "Nhà ở",
+  "so_hieu": "24/VBHN-BXD",
+  "ten": "Nghị định về nhà ở xã hội",
+  "vai_tro": "hợp nhất",
+  "van_ban_goc": [
+   "100/2024/NĐ-CP"
+  ]
+ },
+ "253-2026-nd-cp_2026-06-30": {
+  "agent": [
+   "finance-cfo"
+  ],
+  "ban_doc_sha256": "eb264019a38965b4199ff610e3e988aaf430892c2388848bb385e365dc753d5b",
+  "co_quan": "CHÍNH PHỦ",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 1.0,
+   "so_khoi_phuc": 0
+  },
+  "goc": {
+   "253-2026-nd-cp_2026-06-30.docx": "f06f180951c274777b12fbab15287dc08ea23b09074e41a9eccc29ed09007b6a",
+   "253-2026-nd-cp_2026-06-30.pdf": "91242e366d3c3a4e874314534b100a0d1c077e21b0a9244243f5a187d4b56412"
+  },
+  "hieu_luc_cong_bao": "2026-07-01",
+  "loai": "Nghị định",
+  "ngay_ban_hanh": "2026-06-30",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-253-2026-nd-cp-469959.htm",
+  "nhom": "Thuế, tài chính",
+  "so_hieu": "253/2026/NĐ-CP",
+  "ten": "Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thuế thu nhập cá nhân",
+  "vai_tro": "sửa đổi",
+  "van_ban_goc": [
+   "181/2025/NĐ-CP"
+  ]
+ },
+ "281-2026-nd-cp_2026-07-13": {
+  "agent": [
+   "legal-advisor"
+  ],
+  "ban_doc_sha256": "f41f167aef6b24d155d0689faecbd5d4cb8a531a888d33febc23639e1ac080ac",
+  "co_quan": "CHÍNH PHỦ",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 1.0,
+   "so_khoi_phuc": 1
+  },
+  "goc": {
+   "281-2026-nd-cp_2026-07-13.docx": "b51c8ec43dc0278ec02f0d00f80cce6d6dda26258792103233ce7641ad5d3597",
+   "281-2026-nd-cp_2026-07-13.pdf": "f23df5fda631428c213aa5edb38d0fa05f23877c972dc07474559f06fd67889f"
+  },
+  "hieu_luc_cong_bao": "2026-08-31",
+  "loai": "Nghị định",
+  "ngay_ban_hanh": "2026-07-13",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-281-2026-nd-cp-470093.htm",
+  "nhom": "Đất đai",
+  "so_hieu": "281/2026/NĐ-CP",
+  "ten": "Sửa đổi, bổ sung một số điều của Nghị định số 123/2024/NĐ-CP ngày 04 tháng 10 năm 2024 của Chính phủ quy định về xử phạt vi phạm hành chính trong lĩnh vực đất đai",
+  "vai_tro": "sửa đổi",
+  "van_ban_goc": [
+   "123/2024/NĐ-CP"
+  ]
+ },
+ "29-2026-vbhn-nd-btc_2026-08-28": {
+  "agent": [
+   "legal-advisor"
+  ],
+  "ban_doc_sha256": "8273f6f568e8393bdc498c2a29ad1a5ccf70e017ba2cf9fff90e2bd51950ca0b",
+  "co_quan": "BỘ TÀI CHÍNH",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 1.0,
+   "so_khoi_phuc": 0
+  },
+  "goc": {
+   "29-2026-vbhn-nd-btc_2026-08-28.docx": "f9723d41f611dd68e7710d9dcc8b0019df2147dfb59c1f01fe992826bc9340cf",
+   "29-2026-vbhn-nd-btc_2026-08-28.pdf": "2b34ffa2f9e799a834e5fcda4990d6668727e80cc50f20c1b76f5649afde1e85"
+  },
+  "hieu_luc_cong_bao": "",
+  "loai": "Văn bản hợp nhất",
+  "ngay_ban_hanh": "2026-08-28",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-29-2026-vbhn-nd-btc-470413.htm",
+  "nhom": "Giao dịch",
+  "so_hieu": "29/2026/VBHN-NĐ-BTC",
+  "ten": "Nghị định về đăng ký doanh nghiệp",
+  "vai_tro": "hợp nhất",
+  "van_ban_goc": [
+   "168/2025/NĐ-CP"
+  ]
+ },
+ "291-2025-nd-cp_2025-11-06": {
+  "agent": [
+   "legal-advisor",
+   "finance-cfo"
+  ],
+  "ban_doc_sha256": "a6faed33a09542ebe94baebac99705246425db8f0940044404a2e74cba33b5c2",
+  "co_quan": "CHÍNH PHỦ",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 0.966,
+   "so_khoi_phuc": 0
+  },
+  "goc": {
+   "291-2025-nd-cp_2025-11-06.doc": "5df4b02efcdda34fbc615845d7ae437712f59c1ad420487f2aed8b78c24679de",
+   "291-2025-nd-cp_2025-11-06.pdf": "d3467e19beba1368e09ffb8dd1bdcfe53f66cb9b1e17a75e8f91b62dc316a287"
+  },
+  "hieu_luc_cong_bao": "2025-11-06",
+  "loai": "Nghị định",
+  "ngay_ban_hanh": "2025-11-06",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-291-2025-nd-cp-46567.htm",
+  "nhom": "Đất đai",
+  "so_hieu": "291/2025/NĐ-CP",
+  "ten": "Sửa đổi, bổ sung một số điều của Nghị định số 103/2024/NĐ-CP ngày 30 tháng 7 năm 2024 của Chính phủ quy định về tiền sử dụng đất, tiền thuê đất và Nghị định số 104/2024/NĐ-CP ngày 31 tháng 7 năm 2024 của Chính phủ quy định về Quỹ phát triển đất.",
+  "vai_tro": "sửa đổi",
+  "van_ban_goc": [
+   "103/2024/NĐ-CP"
+  ]
+ },
+ "339-2026-nd-cp_2026-08-26": {
+  "agent": [
+   "legal-advisor",
+   "construction-qc"
+  ],
+  "ban_doc_sha256": "6d7b25baaf562095fb4b0b1ab31e24e4bdb3b8c76754522796e3bbd8a90f1751",
+  "co_quan": "CHÍNH PHỦ",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 1.0,
+   "so_khoi_phuc": 0
+  },
+  "goc": {
+   "339-2026-nd-cp_2026-08-26.docx": "0966f344e9ccf7be7285296b21dac24bcaea3a1b8ccb3e9a49b005e1413642bc",
+   "339-2026-nd-cp_2026-08-26.pdf": "f2662c0d6f18f4c3667025bad6aba239dd3cab3e50e0cf9be55b3aaeb7ee56e1"
+  },
+  "hieu_luc_cong_bao": "2026-08-26",
+  "loai": "Nghị định",
+  "ngay_ban_hanh": "2026-08-26",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-339-2026-nd-cp-470389.htm",
+  "nhom": "Xây dựng",
+  "so_hieu": "339/2026/NĐ-CP",
+  "ten": "Nghị định xử phạt trong xây dựng, nhà ở, kinh doanh BĐS",
+  "vai_tro": "gốc",
+  "van_ban_goc": [
+   "339/2026/NĐ-CP"
+  ]
+ },
+ "347-2026-nd-cp_2026-09-08": {
+  "agent": [
+   "legal-advisor",
+   "construction-qc"
+  ],
+  "ban_doc_sha256": "dff8506fd80c3bc36e5b1b54db5de6fff67e0944b0cd5a8ce243cd2fee981c23",
+  "co_quan": "CHÍNH PHỦ",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 1.0,
+   "so_khoi_phuc": 0
+  },
+  "goc": {
+   "347-2026-nd-cp_2026-09-08.docx": "499201c8ea9dd8ae5cd043095789f07f21dd80625410fc9813a314990b865189",
+   "347-2026-nd-cp_2026-09-08.pdf": "fa2c19f075274ed1dbaf638dc5ad0f47279459b57a05ae86c7b2fe67800a1bb0"
+  },
+  "hieu_luc_cong_bao": "2026-09-15",
+  "loai": "Nghị định",
+  "ngay_ban_hanh": "2026-09-08",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-347-2026-nd-cp-470418.htm",
+  "nhom": "Xây dựng",
+  "so_hieu": "347/2026/NĐ-CP",
+  "ten": "Sửa đổi, bổ sung một số điều của Nghị định số 169/2025/NĐ-CP ngày 30 tháng 6 năm 2025 của Chính phủ quy định hoạt động khoa học, công nghệ, đổi mới sáng tạo và sản phẩm, dịch vụ về dữ liệu; Nghị định số 105/2025/NĐ-CP ngày 15 tháng 5 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ; Nghị định số 106/2025/NĐ-CP ngày 15 tháng 5 năm 2025 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực phòng cháy, chữa cháy và cứu nạn, cứu hộ; Nghị định số 282/2025/NĐ-CP ngày 30 tháng 10 năm 2025 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực an ninh, trật tự, an toàn xã hội; phòng, chống tệ nạn xã hội; phòng, chống bạo lực gia đình",
+  "vai_tro": "sửa đổi",
+  "van_ban_goc": [
+   "217/2026/NĐ-CP",
+   "206/2026/NĐ-CP",
+   "105/2025/NĐ-CP"
+  ]
+ },
+ "421-2026-nd-cp_2026-11-26": {
+  "agent": [
+   "finance-cfo"
+  ],
+  "ban_doc_sha256": "744240f1a5fe7d350d0bbbc91d4a1d96ffe527ac402c146cd81fdc1ab662d0cd",
+  "co_quan": "CHÍNH PHỦ",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 1.0,
+   "so_khoi_phuc": 0
+  },
+  "goc": {
+   "421-2026-nd-cp_2026-11-26.docx": "f678d33ef830058f978a2db3459e2f2f835ed099f5e8963317e7561180d5a451",
+   "421-2026-nd-cp_2026-11-26.pdf": "b867fa14555754986d48c0c40796058bd733960e712cd8f228626422ea400f36"
+  },
+  "hieu_luc_cong_bao": "2026-11-26",
+  "loai": "Nghị định",
+  "ngay_ban_hanh": "2026-11-26",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-421-2026-nd-cp-471997.htm",
+  "nhom": "Thuế, tài chính",
+  "so_hieu": "421/2026/NĐ-CP",
+  "ten": "Thay thế Phụ lục II ban hành kèm theo Nghị định số 181/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ quy định chi tiết thi hành một số điều của Luật Thuế giá trị gia tăng được sửa đổi, bổ sung bởi Nghị định số 359/2025/NĐ-CP và Nghị định số 144/2026/NĐ-CP",
+  "vai_tro": "sửa đổi",
+  "van_ban_goc": [
+   "181/2025/NĐ-CP"
+  ]
+ },
+ "44-vbhn-vpqh_2026-03-16": {
+  "agent": [
+   "legal-advisor",
+   "finance-cfo"
+  ],
+  "ban_doc_sha256": "368cf022c4ba1f08d07d3db9929f43f410f876ec1b52128d891ed2f8e09edb05",
+  "co_quan": "VĂN PHÒNG QUỐC HỘI",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 1.0,
+   "so_khoi_phuc": 0
+  },
+  "goc": {
+   "44-vbhn-vpqh_2026-03-16.docx": "499a41f513721479d998bf8b8f39a7cca96498822ebf470ec63676ff56b047c7",
+   "44-vbhn-vpqh_2026-03-16.pdf": "53a9fd698dcc8a303661a86d3222b8a16bd21fb14b50c97a34d56765705db00e"
+  },
+  "hieu_luc_cong_bao": "",
+  "loai": "Văn bản hợp nhất",
+  "ngay_ban_hanh": "2026-03-16",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-44-vbhn-vpqh-469129.htm",
+  "nhom": "Đất đai",
+  "so_hieu": "44/VBHN-VPQH",
+  "ten": "Luật Đất đai",
+  "vai_tro": "hợp nhất",
+  "van_ban_goc": [
+   "31/2024/QH15"
+  ]
+ },
+ "49-2026-nd-cp_2026-01-31": {
+  "agent": [
+   "legal-advisor"
+  ],
+  "ban_doc_sha256": "a846d89eab4dbf62d9ea67edcfe79250c46a4bbdb8b8cacf7d5a14f6808a09ac",
+  "co_quan": "CHÍNH PHỦ",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 1.0,
+   "so_khoi_phuc": 25
+  },
+  "goc": {
+   "49-2026-nd-cp_2026-01-31.docx": "a72408b18c562f22cf9b2da63506ec1f7aa187f98894a3e64c092a413cd2c62d",
+   "49-2026-nd-cp_2026-01-31.pdf": "c9fe6b704a7a7992895fbaf58979ad2dbcdda596ea6490716fa75cc5fa951f4c"
+  },
+  "hieu_luc_cong_bao": "2026-01-31",
+  "loai": "Nghị định",
+  "ngay_ban_hanh": "2026-01-31",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-49-2026-nd-cp-468908.htm",
+  "nhom": "Gỡ vướng",
+  "so_hieu": "49/2026/NĐ-CP",
+  "ten": "Nghị định hướng dẫn Nghị quyết 254/2025/QH15",
+  "vai_tro": "gốc",
+  "van_ban_goc": [
+   "102/2024/NĐ-CP",
+   "71/2024/NĐ-CP",
+   "88/2024/NĐ-CP",
+   "101/2024/NĐ-CP",
+   "49/2026/NĐ-CP"
+  ]
+ },
+ "50-2026-nd-cp_2026-01-31": {
+  "agent": [
+   "finance-cfo"
+  ],
+  "ban_doc_sha256": "f19979c6c19c72d2c01682477c53b714c36530a2ad456899367272fd0d71ee9c",
+  "co_quan": "CHÍNH PHỦ",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 1.0,
+   "so_khoi_phuc": 0
+  },
+  "goc": {
+   "50-2026-nd-cp_2026-01-31.docx": "af3a693fe806ebc69886c8e54d5eab29733feacf751fc3f71ff510dfd1031dd4",
+   "50-2026-nd-cp_2026-01-31.pdf": "9f73d956804e0d64cb73a6dab2c8fc52e618599e8044cf743571ab582009ed9e"
+  },
+  "hieu_luc_cong_bao": "2026-01-31",
+  "loai": "Nghị định",
+  "ngay_ban_hanh": "2026-01-31",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-50-2026-nd-cp-468912.htm",
+  "nhom": "Gỡ vướng",
+  "so_hieu": "50/2026/NĐ-CP",
+  "ten": "Nghị định hướng dẫn Nghị quyết 254/2025/QH15 (tiền sử dụng đất, tiền thuê đất)",
+  "vai_tro": "gốc",
+  "van_ban_goc": [
+   "103/2024/NĐ-CP",
+   "50/2026/NĐ-CP"
+  ]
+ },
+ "58-vbhn-vpqh_2026-03-23": {
+  "agent": [
+   "construction-qc"
+  ],
+  "ban_doc_sha256": "34d73467205bf6157a986f056e75c27568864cc6591707a27f8061b437ad62f6",
+  "co_quan": "VĂN PHÒNG QUỐC HỘI",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 1.0,
+   "so_khoi_phuc": 0
+  },
+  "goc": {
+   "58-vbhn-vpqh_2026-03-23.docx": "0e55fddb8937fab2776d103fe7d90abf544e9adaff516aa3e989d1deb1d49c44",
+   "58-vbhn-vpqh_2026-03-23.pdf": "4baee8c12ccfe54c9ecf4655c7f602471f5e6833c884f5c9adc15026f6990aab"
+  },
+  "hieu_luc_cong_bao": "",
+  "loai": "Văn bản hợp nhất",
+  "ngay_ban_hanh": "2026-03-23",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-58-vbhn-vpqh-469188.htm",
+  "nhom": "PCCC, môi trường",
+  "so_hieu": "58/VBHN-VPQH",
+  "ten": "Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ",
+  "vai_tro": "hợp nhất",
+  "van_ban_goc": [
+   "55/2024/QH15"
+  ]
+ },
+ "67-vbhn-vpqh_2025-08-15": {
+  "agent": [
+   "legal-advisor",
+   "finance-cfo"
+  ],
+  "ban_doc_sha256": "f2129143c6398ece31524d4583c96dfce79b3a7d59c0a6bda4329c3217ed5f6d",
+  "co_quan": "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 0.974,
+   "so_khoi_phuc": 0
+  },
+  "goc": {
+   "67-vbhn-vpqh_2025-08-15.phan1.doc": "fa997c8412c95f1af6d61d50c07ec08bd12e77ff2aa8fccc4a2b1f081fd4a60f",
+   "67-vbhn-vpqh_2025-08-15.phan1.pdf": "32523c2925b8710d3cdc1a85af36d6a36a6c2a8ecb8192264f36d8e104820aaf",
+   "67-vbhn-vpqh_2025-08-15.phan2.doc": "b91b62cf1c15cf25bf7649fd17c6766a217f3267cc3c6d56c3728cfa21fbb3c7",
+   "67-vbhn-vpqh_2025-08-15.phan2.pdf": "e284ab3ffc28f13570293d551fc569be2284db0928208e664690eb3968d6b0da"
+  },
+  "hieu_luc_cong_bao": "",
+  "loai": "Văn bản hợp nhất",
+  "ngay_ban_hanh": "2025-08-15",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-67-vbhn-vpqh-45865.htm",
+  "nhom": "Giao dịch",
+  "so_hieu": "67/VBHN-VPQH",
+  "ten": "Luật Doanh nghiệp",
+  "vai_tro": "hợp nhất",
+  "van_ban_goc": [
+   "59/2020/QH14"
+  ]
+ },
+ "71-2024-nd-cp_2024-06-27": {
+  "agent": [
+   "finance-cfo"
+  ],
+  "ban_doc_sha256": "adef20a2dd3520e25c9970a8fa4506d706589f206dee8e8bf3b0ae4a94d85513",
+  "co_quan": "CHÍNH PHỦ",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 0.999,
+   "so_khoi_phuc": 2
+  },
+  "goc": {
+   "71-2024-nd-cp_2024-06-27.doc": "12c5ca0aeeae0da703efa6bc24583cf0f5f46deba4b0dcafc490eafd91ea112e",
+   "71-2024-nd-cp_2024-06-27.pdf": "8a3c787a8346a0b1dd2cd06398a91270a11375416ebfe6c80bf465757719ed4c"
+  },
+  "hieu_luc_cong_bao": "2025-01-01",
+  "loai": "Nghị định",
+  "ngay_ban_hanh": "2024-06-27",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-71-2024-nd-cp-42155.htm",
+  "nhom": "Đất đai",
+  "so_hieu": "71/2024/NĐ-CP",
+  "ten": "Nghị định về giá đất",
+  "vai_tro": "gốc",
+  "van_ban_goc": [
+   "71/2024/NĐ-CP"
+  ]
+ },
+ "79-vbhn-vpqh_2026-03-26": {
+  "agent": [
+   "legal-advisor"
+  ],
+  "ban_doc_sha256": "308599a777aa5789493e07683a1721bf55f1eacf27b632d3497bcd9fed3971c3",
+  "co_quan": "VĂN PHÒNG QUỐC HỘI",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 1.0,
+   "so_khoi_phuc": 0
+  },
+  "goc": {
+   "79-vbhn-vpqh_2026-03-26.docx": "57889200d36ccd995b62bac71b0195984b66d85a73036561e249b946bda841b9",
+   "79-vbhn-vpqh_2026-03-26.pdf": "3d1d5f070accd0646983c9733bd87043f601785547469130d04420eba2a76964"
+  },
+  "hieu_luc_cong_bao": "",
+  "loai": "Văn bản hợp nhất",
+  "ngay_ban_hanh": "2026-03-26",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-79-vbhn-vpqh-469209.htm",
+  "nhom": "Nhà ở",
+  "so_hieu": "79/VBHN-VPQH",
+  "ten": "Luật Nhà ở",
+  "vai_tro": "hợp nhất",
+  "van_ban_goc": [
+   "27/2023/QH15"
+  ]
+ },
+ "88-2024-nd-cp_2024-07-15": {
+  "agent": [
+   "legal-advisor"
+  ],
+  "ban_doc_sha256": "a73fdc1e704bdd41fe80b7b5431e8fadeb913b5f0598ffb15e30053398376096",
+  "co_quan": "CHÍNH PHỦ",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 0.998,
+   "so_khoi_phuc": 33
+  },
+  "goc": {
+   "88-2024-nd-cp_2024-07-15.doc": "0f267765dc5a618a6e1145ca4f28ac3c65742a24856495e31f9c905983de3499",
+   "88-2024-nd-cp_2024-07-15.pdf": "a5721e26bb7079e107c4e1bc2eda9474f4f9bb416219fa0db55e779139ebe94f"
+  },
+  "hieu_luc_cong_bao": "2024-08-01",
+  "loai": "Nghị định",
+  "ngay_ban_hanh": "2024-07-15",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-88-2024-nd-cp-42343.htm",
+  "nhom": "Đất đai",
+  "so_hieu": "88/2024/NĐ-CP",
+  "ten": "Nghị định về bồi thường, hỗ trợ, tái định cư",
+  "vai_tro": "gốc",
+  "van_ban_goc": [
+   "88/2024/NĐ-CP"
+  ]
+ },
+ "96-2026-nd-cp_2026-03-31": {
+  "agent": [
+   "legal-advisor"
+  ],
+  "ban_doc_sha256": "5bf422e4e8330f0dc90238853558d1478292e790fed0f3eaf3ca0fa793d0a575",
+  "co_quan": "CHÍNH PHỦ",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 1.0,
+   "so_khoi_phuc": 0
+  },
+  "goc": {
+   "96-2026-nd-cp_2026-03-31.docx": "e513d79f907379e75971e4c941847eddc8cdd1fa83f0dab92280399581cc8243",
+   "96-2026-nd-cp_2026-03-31.pdf": "e8549d59dff9a19b89d76d2d381b57b29799ce20f2df4d9e29bf4ebb8f18f86f"
+  },
+  "hieu_luc_cong_bao": "2026-03-31",
+  "loai": "Nghị định",
+  "ngay_ban_hanh": "2026-03-31",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-96-2026-nd-cp-469246.htm",
+  "nhom": "Giao dịch",
+  "so_hieu": "96/2026/NĐ-CP",
+  "ten": "Nghị định hướng dẫn Luật Đầu tư",
+  "vai_tro": "gốc",
+  "van_ban_goc": [
+   "96/2026/NĐ-CP"
+  ]
+ },
+ "98-vbhn-vpqh_2026-04-10": {
+  "agent": [
+   "legal-advisor",
+   "construction-qc"
+  ],
+  "ban_doc_sha256": "a4f8ab71dc846c5bf93a54224660dad7f0f5f78aa1ab74765c5a6d6d6bdc12c1",
+  "co_quan": "VĂN PHÒNG QUỐC HỘI",
+  "doi_chieu_pdf": {
+   "dieu_chi_co_o_pdf": [],
+   "dieu_chua_xac_nhan": [],
+   "khop": 0.998,
+   "so_khoi_phuc": 0
+  },
+  "goc": {
+   "98-vbhn-vpqh_2026-04-10.docx": "1802942456fc4133728226d078d55132461e5c92ec068f043c823346df091dea",
+   "98-vbhn-vpqh_2026-04-10.pdf": "9eb2a4b73bbc4fc2d5ec8a6367c850aa63c2912ddaf86dba867398e46b349955"
+  },
+  "hieu_luc_cong_bao": "",
+  "loai": "Văn bản hợp nhất",
+  "ngay_ban_hanh": "2026-04-10",
+  "ngay_nap": "2026-12-24",
+  "nguon": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-98-vbhn-vpqh-469382.htm",
+  "nhom": "PCCC, môi trường",
+  "so_hieu": "98/VBHN-VPQH",
+  "ten": "Luật Bảo vệ môi trường",
+  "vai_tro": "hợp nhất",
+  "van_ban_goc": [
+   "72/2020/QH14"
+  ]
+ }
+}

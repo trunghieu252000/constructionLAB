@@ -4,23 +4,30 @@
 Đăng ký trong .claude/settings.json cho: SessionStart, UserPromptSubmit, PreToolUse,
 PostToolUse, SubagentStart, SubagentStop, Stop (chạy async, không chặn phiên).
 
-Đầu ra: outputs/_events/<session_id>.jsonl, mỗi dòng 1 sự kiện đã rút gọn.
-Chỉ dùng stdlib, tương thích Python 3.9 (python3 hệ thống macOS) vì hook có thể chạy
-trước khi .venv được tạo. Lỗi được in ra stderr nhưng luôn exit 0 để không làm hỏng phiên.
+Đầu ra: ket_qua/_nhat_ky/<session_id>.jsonl, mỗi dòng 1 sự kiện đã rút gọn.
+Chỉ dùng stdlib, tương thích Python 3.9, chạy trên macOS/Linux/Windows. Lỗi được in ra stderr nhưng luôn exit 0 để không làm hỏng phiên.
 """
-import fcntl
 import json
 import os
 import re
 import sys
 import time
 
-EVENTS_SUBDIR = os.path.join("outputs", "_events")
+try:
+    import fcntl
+except ImportError:  # Windows
+    fcntl = None
+    import msvcrt
+
+EVENTS_SUBDIR = os.path.join("ket_qua", "_nhat_ky")
 TEXT_CAP = 4000  # ký tự, cho prompt / lệnh / kết quả tool thông thường
 REPORT_CAP = 200000  # ký tự, cho báo cáo nguyên văn của agent (cần để bóc phát hiện rủi ro)
 SAFE_SESSION_ID = re.compile(r"[^A-Za-z0-9_-]")
 AGENT_TOOL_NAMES = ("Agent", "Task")
+SHELL_TOOL_NAMES = ("Bash", "PowerShell")  # Windows không có Git Bash thì Claude Code dùng PowerShell
 MAIN_AGENT = "main"
+# Khoá của Windows chặn cả việc đọc vùng bị khoá, nên khoá 1 byte ở xa cuối file để dashboard vẫn đọc được
+WINDOWS_LOCK_OFFSET = 1 << 30
 
 # Trường đại diện của tool_input để hiển thị "đang làm gì" trên dashboard
 TOOL_TARGET_KEYS = ("file_path", "path", "command", "pattern", "url", "query", "skill", "notebook_path")
@@ -70,7 +77,7 @@ def _tool_fields(payload, event):
         if is_agent_call:
             fields["description"] = tool_input.get("description")
             fields["prompt"] = _cap(tool_input.get("prompt"))
-        elif tool_name == "Bash":
+        elif tool_name in SHELL_TOOL_NAMES:
             fields["description"] = tool_input.get("description")
         return fields
 
@@ -124,16 +131,33 @@ def events_file_path(project_dir, session_id):
     return os.path.join(project_dir, EVENTS_SUBDIR, safe_id + ".jsonl")
 
 
+def _lock(handle):
+    if fcntl:
+        fcntl.flock(handle, fcntl.LOCK_EX)
+        return
+    os.lseek(handle.fileno(), WINDOWS_LOCK_OFFSET, os.SEEK_SET)
+    msvcrt.locking(handle.fileno(), msvcrt.LK_LOCK, 1)
+
+
+def _unlock(handle):
+    if fcntl:
+        fcntl.flock(handle, fcntl.LOCK_UN)
+        return
+    os.lseek(handle.fileno(), WINDOWS_LOCK_OFFSET, os.SEEK_SET)
+    msvcrt.locking(handle.fileno(), msvcrt.LK_UNLCK, 1)
+
+
 def append_event(path, record):
     """Ghi 1 dòng, khoá file vì 3 agent ở bước [2] chạy song song cùng ghi."""
     os.makedirs(os.path.dirname(path), exist_ok=True)
     line = json.dumps(record, ensure_ascii=False) + "\n"
-    with open(path, "a", encoding="utf-8") as handle:
-        fcntl.flock(handle, fcntl.LOCK_EX)
+    with open(path, "a", encoding="utf-8", newline="\n") as handle:
+        _lock(handle)
         try:
             handle.write(line)
+            handle.flush()  # ghi xuống file trước khi nhả khoá
         finally:
-            fcntl.flock(handle, fcntl.LOCK_UN)
+            _unlock(handle)
 
 
 def main():

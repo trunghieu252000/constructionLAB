@@ -1,0 +1,480 @@
+{
+ "van_ban": [
+  {
+   "nhom": "Giao dịch",
+   "so_hieu": "29/2023/QH15",
+   "ten": "Luật Kinh doanh bất động sản",
+   "agent": [
+    "legal-advisor",
+    "finance-cfo"
+   ],
+   "hop_nhat": "Luật Kinh doanh bất động sản",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "Giao dịch",
+   "so_hieu": "96/2024/NĐ-CP",
+   "ten": "Nghị định hướng dẫn Luật Kinh doanh bất động sản",
+   "agent": [
+    "legal-advisor"
+   ],
+   "hop_nhat": "Nghị định quy định chi tiết một số điều của Luật Kinh doanh bất động sản",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "Giao dịch",
+   "so_hieu": "143/2025/QH15",
+   "ten": "Luật Đầu tư",
+   "agent": [
+    "legal-advisor"
+   ],
+   "hop_nhat": "Luật Đầu tư",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "Giao dịch",
+   "so_hieu": "96/2026/NĐ-CP",
+   "ten": "Nghị định hướng dẫn Luật Đầu tư",
+   "agent": [
+    "legal-advisor"
+   ],
+   "hop_nhat": "",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "Giao dịch",
+   "so_hieu": "59/2020/QH14",
+   "ten": "Luật Doanh nghiệp",
+   "agent": [
+    "legal-advisor",
+    "finance-cfo"
+   ],
+   "hop_nhat": "Luật Doanh nghiệp",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "Giao dịch",
+   "so_hieu": "168/2025/NĐ-CP",
+   "ten": "Nghị định về đăng ký doanh nghiệp",
+   "agent": [
+    "legal-advisor"
+   ],
+   "hop_nhat": "Nghị định về đăng ký doanh nghiệp",
+   "uu_tien": "TB"
+  },
+  {
+   "nhom": "Giao dịch",
+   "so_hieu": "91/2015/QH13",
+   "ten": "Bộ luật Dân sự",
+   "agent": [
+    "legal-advisor"
+   ],
+   "hop_nhat": "Bộ luật Dân sự",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "Giao dịch",
+   "so_hieu": "21/2021/NĐ-CP",
+   "ten": "Nghị định về bảo đảm thực hiện nghĩa vụ (thế chấp, cầm cố)",
+   "agent": [
+    "legal-advisor"
+   ],
+   "hop_nhat": "",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "Đất đai",
+   "so_hieu": "31/2024/QH15",
+   "ten": "Luật Đất đai",
+   "agent": [
+    "legal-advisor",
+    "finance-cfo"
+   ],
+   "hop_nhat": "Luật Đất đai",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "Đất đai",
+   "so_hieu": "102/2024/NĐ-CP",
+   "ten": "Nghị định hướng dẫn Luật Đất đai",
+   "agent": [
+    "legal-advisor"
+   ],
+   "hop_nhat": "Nghị định quy định chi tiết thi hành một số điều của Luật Đất đai",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "Đất đai",
+   "so_hieu": "103/2024/NĐ-CP",
+   "ten": "Nghị định về tiền sử dụng đất, tiền thuê đất",
+   "agent": [
+    "legal-advisor",
+    "finance-cfo"
+   ],
+   "hop_nhat": "Nghị định quy định về tiền sử dụng đất, tiền thuê đất",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "Đất đai",
+   "so_hieu": "71/2024/NĐ-CP",
+   "ten": "Nghị định về giá đất",
+   "agent": [
+    "finance-cfo"
+   ],
+   "hop_nhat": "Nghị định quy định về giá đất",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "Đất đai",
+   "so_hieu": "88/2024/NĐ-CP",
+   "ten": "Nghị định về bồi thường, hỗ trợ, tái định cư",
+   "agent": [
+    "legal-advisor"
+   ],
+   "hop_nhat": "Nghị định quy định về bồi thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "Đất đai",
+   "so_hieu": "101/2024/NĐ-CP",
+   "ten": "Nghị định về đăng ký, cấp Giấy chứng nhận",
+   "agent": [
+    "legal-advisor"
+   ],
+   "hop_nhat": "",
+   "uu_tien": "TB"
+  },
+  {
+   "nhom": "Đất đai",
+   "so_hieu": "123/2024/NĐ-CP",
+   "ten": "Nghị định xử phạt vi phạm hành chính về đất đai",
+   "agent": [
+    "legal-advisor"
+   ],
+   "hop_nhat": "",
+   "uu_tien": "TB"
+  },
+  {
+   "nhom": "Gỡ vướng",
+   "so_hieu": "254/2025/QH15",
+   "ten": "Nghị quyết tháo gỡ khó khăn trong thi hành Luật Đất đai",
+   "agent": [
+    "legal-advisor",
+    "finance-cfo"
+   ],
+   "hop_nhat": "",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "Gỡ vướng",
+   "so_hieu": "49/2026/NĐ-CP",
+   "ten": "Nghị định hướng dẫn Nghị quyết 254/2025/QH15",
+   "agent": [
+    "legal-advisor"
+   ],
+   "hop_nhat": "",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "Gỡ vướng",
+   "so_hieu": "50/2026/NĐ-CP",
+   "ten": "Nghị định hướng dẫn Nghị quyết 254/2025/QH15 (tiền sử dụng đất, tiền thuê đất)",
+   "agent": [
+    "finance-cfo"
+   ],
+   "hop_nhat": "",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "Gỡ vướng",
+   "so_hieu": "171/2024/QH15",
+   "ten": "Nghị quyết thí điểm nhà ở thương mại qua thỏa thuận nhận quyền sử dụng đất",
+   "agent": [
+    "legal-advisor"
+   ],
+   "hop_nhat": "",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "Gỡ vướng",
+   "so_hieu": "29/2026/QH16",
+   "ten": "Nghị quyết về dự án tồn đọng, kéo dài",
+   "agent": [
+    "legal-advisor"
+   ],
+   "hop_nhat": "",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "Gỡ vướng",
+   "so_hieu": "147/2026/NĐ-CP",
+   "ten": "Nghị định hướng dẫn tháo gỡ dự án tồn đọng, kéo dài",
+   "agent": [
+    "legal-advisor"
+   ],
+   "hop_nhat": "",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "Nhà ở",
+   "so_hieu": "27/2023/QH15",
+   "ten": "Luật Nhà ở",
+   "agent": [
+    "legal-advisor"
+   ],
+   "hop_nhat": "Luật Nhà ở",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "Nhà ở",
+   "so_hieu": "95/2024/NĐ-CP",
+   "ten": "Nghị định hướng dẫn Luật Nhà ở",
+   "agent": [
+    "legal-advisor"
+   ],
+   "hop_nhat": "Nghị định quy định chi tiết một số điều của Luật Nhà ở",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "Nhà ở",
+   "so_hieu": "100/2024/NĐ-CP",
+   "ten": "Nghị định về nhà ở xã hội",
+   "agent": [
+    "legal-advisor",
+    "finance-cfo"
+   ],
+   "hop_nhat": "Nghị định quy định chi tiết một số điều của Luật Nhà ở về phát triển và quản lý nhà ở xã hội",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "Quy hoạch",
+   "so_hieu": "47/2024/QH15",
+   "ten": "Luật Quy hoạch đô thị và nông thôn",
+   "agent": [
+    "legal-advisor"
+   ],
+   "hop_nhat": "Luật Quy hoạch đô thị và nông thôn",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "Quy hoạch",
+   "so_hieu": "178/2025/NĐ-CP",
+   "ten": "Nghị định hướng dẫn Luật Quy hoạch đô thị và nông thôn",
+   "agent": [
+    "legal-advisor"
+   ],
+   "hop_nhat": "Nghị định quy định chi tiết một số điều của Luật Quy hoạch đô thị và nông thôn",
+   "uu_tien": "TB"
+  },
+  {
+   "nhom": "Xây dựng",
+   "so_hieu": "135/2025/QH15",
+   "ten": "Luật Xây dựng",
+   "agent": [
+    "legal-advisor",
+    "construction-qc"
+   ],
+   "hop_nhat": "Luật Xây dựng",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "Xây dựng",
+   "so_hieu": "217/2026/NĐ-CP",
+   "ten": "Nghị định về quản lý hoạt động xây dựng",
+   "agent": [
+    "legal-advisor",
+    "construction-qc"
+   ],
+   "hop_nhat": "",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "Xây dựng",
+   "so_hieu": "207/2026/NĐ-CP",
+   "ten": "Nghị định về quản lý chất lượng, thi công, bảo trì",
+   "agent": [
+    "construction-qc"
+   ],
+   "hop_nhat": "",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "Xây dựng",
+   "so_hieu": "206/2026/NĐ-CP",
+   "ten": "Nghị định về quản lý chi phí đầu tư xây dựng",
+   "agent": [
+    "construction-qc",
+    "finance-cfo"
+   ],
+   "hop_nhat": "",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "Xây dựng",
+   "so_hieu": "210/2026/NĐ-CP",
+   "ten": "Nghị định về hợp đồng xây dựng",
+   "agent": [
+    "construction-qc",
+    "legal-advisor"
+   ],
+   "hop_nhat": "",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "Xây dựng",
+   "so_hieu": "339/2026/NĐ-CP",
+   "ten": "Nghị định xử phạt trong xây dựng, nhà ở, kinh doanh BĐS",
+   "agent": [
+    "legal-advisor",
+    "construction-qc"
+   ],
+   "hop_nhat": "",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "PCCC, môi trường",
+   "so_hieu": "55/2024/QH15",
+   "ten": "Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ",
+   "agent": [
+    "construction-qc"
+   ],
+   "hop_nhat": "Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "PCCC, môi trường",
+   "so_hieu": "105/2025/NĐ-CP",
+   "ten": "Nghị định hướng dẫn Luật PCCC và CNCH",
+   "agent": [
+    "construction-qc"
+   ],
+   "hop_nhat": "",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "PCCC, môi trường",
+   "so_hieu": "72/2020/QH14",
+   "ten": "Luật Bảo vệ môi trường",
+   "agent": [
+    "legal-advisor",
+    "construction-qc"
+   ],
+   "hop_nhat": "Luật Bảo vệ môi trường",
+   "uu_tien": "TB"
+  },
+  {
+   "nhom": "PCCC, môi trường",
+   "so_hieu": "08/2022/NĐ-CP",
+   "ten": "Nghị định hướng dẫn Luật Bảo vệ môi trường",
+   "agent": [
+    "legal-advisor",
+    "construction-qc"
+   ],
+   "hop_nhat": "",
+   "uu_tien": "TB"
+  },
+  {
+   "nhom": "Thuế, tài chính",
+   "so_hieu": "67/2025/QH15",
+   "ten": "Luật Thuế thu nhập doanh nghiệp",
+   "agent": [
+    "finance-cfo"
+   ],
+   "hop_nhat": "Luật Thuế thu nhập doanh nghiệp",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "Thuế, tài chính",
+   "so_hieu": "320/2025/NĐ-CP",
+   "ten": "Nghị định hướng dẫn Luật Thuế thu nhập doanh nghiệp",
+   "agent": [
+    "finance-cfo"
+   ],
+   "hop_nhat": "Nghị định quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thuế thu nhập doanh nghiệp",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "Thuế, tài chính",
+   "so_hieu": "48/2024/QH15",
+   "ten": "Luật Thuế giá trị gia tăng",
+   "agent": [
+    "finance-cfo"
+   ],
+   "hop_nhat": "Luật Thuế giá trị gia tăng",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "Thuế, tài chính",
+   "so_hieu": "181/2025/NĐ-CP",
+   "ten": "Nghị định hướng dẫn Luật Thuế giá trị gia tăng",
+   "agent": [
+    "finance-cfo"
+   ],
+   "hop_nhat": "Nghị định quy định chi tiết thi hành một số điều của Luật Thuế giá trị gia tăng",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "Thuế, tài chính",
+   "so_hieu": "108/2025/QH15",
+   "ten": "Luật Quản lý thuế",
+   "agent": [
+    "finance-cfo"
+   ],
+   "hop_nhat": "Luật Quản lý thuế",
+   "uu_tien": "Cao"
+  },
+  {
+   "nhom": "Thuế, tài chính",
+   "so_hieu": "109/2025/QH15",
+   "ten": "Luật Thuế thu nhập cá nhân (cá nhân bán vốn, bán BĐS)",
+   "agent": [
+    "finance-cfo"
+   ],
+   "hop_nhat": "Luật Thuế thu nhập cá nhân",
+   "uu_tien": "TB"
+  },
+  {
+   "nhom": "Thuế, tài chính",
+   "so_hieu": "32/2024/QH15",
+   "ten": "Luật Các tổ chức tín dụng (bảo lãnh, xử lý tài sản bảo đảm)",
+   "agent": [
+    "finance-cfo",
+    "legal-advisor"
+   ],
+   "hop_nhat": "Luật Các tổ chức tín dụng",
+   "uu_tien": "TB"
+  },
+  {
+   "nhom": "Thuế, tài chính",
+   "so_hieu": "200/2026/NĐ-CP",
+   "ten": "Nghị định về trái phiếu doanh nghiệp riêng lẻ",
+   "agent": [
+    "finance-cfo"
+   ],
+   "hop_nhat": "",
+   "uu_tien": "TB"
+  }
+ ],
+ "tu_khoa_moi": [
+  "đất đai",
+  "sử dụng đất",
+  "giá đất",
+  "thuê đất",
+  "nhà ở",
+  "bất động sản",
+  "khu đô thị",
+  "Luật Đầu tư",
+  "Luật Doanh nghiệp",
+  "Luật Xây dựng",
+  "hoạt động xây dựng",
+  "đầu tư xây dựng",
+  "chất lượng công trình",
+  "quy hoạch đô thị",
+  "phòng cháy",
+  "thuế thu nhập",
+  "thuế giá trị gia tăng",
+  "quản lý thuế",
+  "trái phiếu",
+  "tồn đọng"
+ ]
+}
