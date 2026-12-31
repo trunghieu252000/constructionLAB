@@ -313,7 +313,8 @@ def test_page_and_its_script_load_over_http():
     threading.Thread(target=httpd.serve_forever, daemon=True).start()
     base = "http://127.0.0.1:%d" % httpd.server_address[1]
     try:
-        for url, filename in (("/", server.INDEX_HTML), ("/static/live-common.js", os.path.join(server.STATIC_DIR, "live-common.js"))):
+        for url, filename in (("/", server.INDEX_HTML), ("/static/live-common.js", os.path.join(server.STATIC_DIR, "live-common.js")),
+                              ("/static/3d.html", os.path.join(server.STATIC_DIR, "3d.html"))):
             with urllib.request.urlopen(base + url, timeout=5) as response, open(filename, "rb") as handle:
                 assert response.read() == handle.read(), url
         with pytest.raises(urllib.error.HTTPError):
@@ -335,7 +336,7 @@ def test_every_local_module_imported_by_pages_is_servable():
         with open(os.path.join(server.STATIC_DIR, name), encoding="utf-8") as handle:
             imported.update(regex.findall(r'["\']/static/([A-Za-z0-9_-]+\.js)["\']', handle.read()))
 
-    assert imported == {"live-common.js"}
+    assert imported == {"live-common.js", "room-3d.js", "office-props.js", "three-module.js", "three-core.js"}
     for name in imported:
         assert server.resolve_static_path(name) is not None, name
 

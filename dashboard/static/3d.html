@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hội đồng thẩm định · 3D</title>
+<style>
+  :root { --bg: #e4ddd0; --panel: #ffffff; --line: #d9dee3; --text: #1c2026; --muted: #5d6572; --running: #2f6fde; --done: #1d7f4c; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body { height: 100dvh; }
+  body { display: flex; flex-direction: column; background: var(--bg); color: var(--text); font: 13px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  header { display: flex; align-items: center; gap: 12px; padding: 10px 18px; border-bottom: 1px solid var(--line); background: var(--panel); flex-wrap: wrap; }
+  h1 { font-size: 15px; margin: 0; font-weight: 600; }
+  a { color: var(--running); }
+  .spacer { flex: 1; }
+  .muted { color: var(--muted); }
+  select { font: inherit; padding: 4px 6px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); color: var(--text); width: min(320px, 100%); }
+  #scene { position: relative; flex: 1; min-height: 0; overflow: hidden; }
+  #scene canvas { display: block; position: absolute; inset: 0; }
+  #error { padding: 24px; }
+  .tag { position: absolute; left: 0; top: 0; padding: 4px 10px; border: 1px solid var(--line); border-top: 3px solid var(--c); border-radius: 8px; background: var(--panel); box-shadow: 0 2px 8px rgba(0, 0, 0, .18); text-align: center; white-space: nowrap; }
+  .tag b { display: block; }
+  .tag.running span { color: var(--running); }
+  .tag.done span { color: var(--done); }
+  .tag.idle span { color: var(--muted); }
+  @media (max-width: 700px) {
+    header { padding: 8px 12px; gap: 4px 10px; }
+    .tag { padding: 2px 6px; font-size: 11px; line-height: 1.3; }
+  }
+  @media (max-height: 500px) {
+    header { padding: 4px 12px; }
+    .tag { padding: 1px 6px; font-size: 10px; line-height: 1.25; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Hội đồng thẩm định</h1>
+  <span id="status" class="muted">đang kết nối…</span>
+  <strong id="step"></strong>
+  <span class="spacer"></span>
+  <a href="/">Xem dạng bảng</a>
+  <select id="session" aria-label="Lần thẩm định"><option value="auto">Mới nhất</option></select>
+</header>
+<div id="scene"></div>
+<script type="module" src="/static/room-3d.js"></script>
+</body>
+</html>
